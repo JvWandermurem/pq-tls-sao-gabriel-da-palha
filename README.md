@@ -10,7 +10,9 @@ com **criptografia pós-quântica** (ML-KEM) no TLS, além de outros indicadores
 
 ![Visão geral do relatório](docs/prints/01-visao-geral-claro.png)
 
-*Os prints em `docs/prints/` usam **dados de exemplo** (fictícios), gerados para desenvolver a interface.*
+*Prints com os **dados reais** da coleta de 4 de dezembro de 2026. A medição foi feita de uma rede corporativa com proxy
+de inspeção TLS, então o HTTPS da maioria dos sites aparece como interceptado (fora das estatísticas); o TLS do e-mail
+(porta 25), o DNS e as fontes públicas são medições diretas. Veja [Limitações](#limitações).*
 
 ## Perguntas
 
@@ -123,7 +125,7 @@ Sem `resultados.json`, a visualização abre os dados de exemplo e avisa no topo
 | ![Proteção pós-quântica](docs/prints/04-protecao-pos-quantica-claro.png) | ![Mapa e tabela](docs/prints/10-mapa-tabela-escuro.png) |
 | ![Filtro cruzado](docs/prints/08-filtro-cruzado-mapa-tabela-claro.png) | ![Painel de detalhe](docs/prints/09-painel-detalhe-claro.png) |
 
-Todos os prints, claro/escuro e celular, estão em [`docs/prints/`](docs/prints/).
+Todos os prints (dados reais, claro/escuro e celular) estão em [`docs/prints/`](docs/prints/).
 
 ## Referências
 

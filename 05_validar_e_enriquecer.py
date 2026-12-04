@@ -321,7 +321,8 @@ def data_iso(s):
 # ---------------------------------------------------------------- base do CNPJ
 def carrega_base(caminho):
     """Base do passo 1 (completa) ou, se ela ainda não existe, o cache bruto dos Estabelecimentos (parcial)."""
-    base = {'raizes': set(), 'por_cnpj': {}, 'email_raizes': defaultdict(set), 'completa': False, 'origem': None}
+    base = {'raizes': set(), 'raizes_matriz': set(), 'por_cnpj': {}, 'email_raizes': defaultdict(set),
+            'completa': False, 'origem': None}
     linhas = []
     if os.path.exists(caminho):
         with open(caminho, encoding='utf-8', newline='') as f:
@@ -344,6 +345,8 @@ def carrega_base(caminho):
         if len(c) != 14:
             continue
         base['raizes'].add(c[:8])
+        if l.get('matriz_filial') == 'matriz':
+            base['raizes_matriz'].add(c[:8])
         base['por_cnpj'][c] = l
         email = (l.get('email') or '').strip().lower()
         if '@' in email:
@@ -1012,6 +1015,15 @@ def valida(ctx, base, rdap_raiz, rdap_bloco, sinais):
                 else 'host compartilhado (vários clientes) da plataforma')
         add('fornecedor_compartilhado', f'{tipo} {ctx["fornecedor"]}: o TLS medido é o do fornecedor', 0)
 
+    # --- escopo: organização de fora com só uma filial/agência no município (BB, Caixa, cooperativas de
+    #     crédito, Correios, operadoras, inclusive .gov.br federais como a Caixa). O domínio pode ser dela, mas não é local:
+    #     fica fora das estatísticas do município (status nao_confirmado com resumo explícito).
+    filial_externa = bool(ctx['cnpj'] and not ctx['gov_municipio'] and not ctx['fornecedor'] and base['completa']
+                          and ctx['cnpj'][:8] not in base['raizes_matriz'])
+    if filial_externa:
+        add('filial_rede_externa', 'a organização só tem filial/agência no município; a matriz e o domínio são '
+                                   'de outra cidade (rede regional ou nacional): fora do escopo local', 0)
+
     # --- status
     pontos = sum(e['peso'] for e in ev)
     fortes_pos = [e for e in ev if e['peso'] >= FORTE]
@@ -1028,6 +1040,11 @@ def valida(ctx, base, rdap_raiz, rdap_bloco, sinais):
         status = 'provavel'
     else:
         status = 'nao_confirmado'
+    if filial_externa and status in ('confirmado', 'provavel'):
+        status = 'nao_confirmado'
+        ev.sort(key=lambda e: (-abs(e['peso']), e['tipo']))
+        return {'status': status, 'pontuacao': pontos, 'evidencias': ev,
+                'resumo': 'domínio da rede (matriz fora do município): só uma filial/agência aqui, fora do escopo local'}
     ev.sort(key=lambda e: (-abs(e['peso']), e['tipo']))
     principais = [e['tipo'] for e in ev if e['peso']][:3]
     resumo = {

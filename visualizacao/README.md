@@ -115,4 +115,4 @@ de `enriquecimento` pode ser `null`; a figura correspondente indica a falta.
 
 ## Capturas
 
-Telas de referência em `../docs/prints/` (geradas com Edge headless sobre os dados de exemplo).
+Telas em `../docs/prints/`, geradas com Edge headless sobre os dados reais da coleta de 4/12/2026.

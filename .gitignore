@@ -11,3 +11,4 @@ visualizacao/dist/
 visualizacao/public/resultados.json
 __pycache__/
 pqscan/pqscan-linux
+visualizacao/public/empresas_mapa.json

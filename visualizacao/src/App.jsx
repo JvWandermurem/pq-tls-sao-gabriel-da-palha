@@ -139,25 +139,14 @@ function AlertaInterceptacao({ dados, dominios }) {
   const interceptados = dominios.filter((d) => d._status === 'interceptado');
   const global = dados.ponto_de_medicao?.interceptacao_detectada === true;
   if (!global && interceptados.length === 0) return null;
+  const diretos = dominios.filter((d) => d._status === 'ok').length;
+  // Nota curta: a lista de domínios interceptados fica na tabela (filtro "status"), não no topo da página.
   return (
-    <div className="alerta" role="alert">
-      <p className="alerta-titulo">
-        {global ? 'Resultados inválidos: a medição passou por um proxy que inspeciona TLS' : 'Interceptação de TLS em parte dos domínios'}
-        <Nota n={3} />
-      </p>
-      <p>
-        {global
-          ? 'Quem respondeu aos handshakes foi o proxy, não os servidores reais. Nenhum número desta página descreve os sites medidos — repita a coleta de outra rede.'
-          : `Em ${interceptados.length} domínio(s) quem respondeu foi um proxy de inspeção TLS, não o servidor real. Esses domínios ficam fora das estatísticas de criptografia; trate os demais com cautela.`}
-      </p>
-      {interceptados.length > 0 && (
-        <p className="alerta-lista">
-          {interceptados.map((d) => (
-            <code key={d.dominio}>{d.dominio}</code>
-          ))}
-        </p>
-      )}
-    </div>
+    <p className="escopo escopo-aviso" role="note">
+      <strong>HTTPS de {fmtN(interceptados.length)} domínio(s) interceptado por proxy na rede de medição</strong>
+      <Nota n={3} /> — ficam fora das estatísticas de TLS dos sites. São medições diretas: {fmtN(diretos)} site(s) com HTTPS
+      sem proxy, o TLS do e-mail (porta 25), o DNS e o enriquecimento passivo.
+    </p>
   );
 }
 

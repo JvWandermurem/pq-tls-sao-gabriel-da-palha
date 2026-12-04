@@ -131,9 +131,51 @@ MARCAS_WEBMAIL_RE = re.compile(r'^(g?mail|gmai|gmial|gamil|gmeil|gmal|hotmai|hot
                             r'hotmaill|yahoo|yaho|outlook|outllok|outlok|bol|uol|terra|icloud|live)$')
 
 
+EMAIL_GRATUITO |= {'slmail.me', 'simplelogin.com', 'duck.com', 'hey.com', 'gmail.co', 'hotmail.co'}
+# Marcas longas o bastante para comparar por distância de edição sem pegar nomes de empresas por acaso.
+MARCAS_WEBMAIL = ('gmail', 'hotmail', 'outlook', 'yahoo', 'icloud', 'googlemail', 'bol', 'uol', 'live', 'terra')
+
+
+def distancia(a, b):
+    """Distância de Damerau-Levenshtein (com transposição de vizinhos), suficiente para nomes curtos."""
+    d = [[0] * (len(b) + 1) for _ in range(len(a) + 1)]
+    for i in range(len(a) + 1):
+        d[i][0] = i
+    for j in range(len(b) + 1):
+        d[0][j] = j
+    for i in range(1, len(a) + 1):
+        for j in range(1, len(b) + 1):
+            c = 0 if a[i - 1] == b[j - 1] else 1
+            d[i][j] = min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + c)
+            if i > 1 and j > 1 and a[i - 1] == b[j - 2] and a[i - 2] == b[j - 1]:
+                d[i][j] = min(d[i][j], d[i - 2][j - 2] + 1)
+    return d[-1][-1]
+
+
+def email_digitado_errado(dom):
+    """gmaail.com, gmil.com, hotimail.com, oltlook.com, iahoo.com.br, gmail.co... (erros no cadastro do CNPJ).
+    Só compara com marcas de 5+ letras e aceita no máximo 1 erro (inserção, troca, remoção ou transposição),
+    para não descartar empresas reais de nome parecido (ex.: hotelmail ≠ hotmail)."""
+    rot = dom.split('.')[0]
+    for m in MARCAS_WEBMAIL:
+        if len(m) < 5 or rot == m:
+            continue
+        if distancia(rot, m) <= 1:
+            return True
+    return False
+
+
+def dominio_lixo(dom):
+    """com.com, net.com, aaaaa.com, teste.com: preenchimento inválido do campo de e-mail."""
+    rot = dom.split('.')[0]
+    return (rot in ('com', 'net', 'org', 'www', 'email', 'mail', 'teste', 'test', 'nao', 'naotem', 'sem', 'x', 'xx')
+            or bool(re.fullmatch(r'(.)\1{2,}', rot)) or len(rot) < 2)
+
+
 def email_gratuito(dom):
     rot, _, suf = dom.partition('.')
-    return dom in EMAIL_GRATUITO or (suf in ('com', 'com.br', 'net', 'net.br', 'br') and bool(MARCAS_WEBMAIL_RE.match(rot)))
+    return (dom in EMAIL_GRATUITO or rot in MARCAS_WEBMAIL
+            or (suf in ('com', 'com.br', 'net', 'net.br', 'br') and bool(MARCAS_WEBMAIL_RE.match(rot))))
 
 REDES_SOCIAIS = ('facebook.com', 'fb.com', 'fb.me', 'instagram.com', 'instagr.am', 'whatsapp.com', 'wa.me',
                  'twitter.com', 'x.com', 'youtube.com', 'youtu.be', 'flickr.com', 'linkedin.com', 'tiktok.com',
@@ -292,6 +334,12 @@ def fonte_cnpj(col, caminho, minimo_contabil):
         dom = registravel(host)
         if email_gratuito(dom) or host in EMAIL_GRATUITO:
             col.descarta(dom, 'email_gratuito', 'cnpj_email')
+            continue
+        if email_digitado_errado(dom):
+            col.descarta(dom, 'email_digitado_errado', 'cnpj_email', l['cnpj'])
+            continue
+        if dominio_lixo(dom):
+            col.descarta(dom, 'email_invalido', 'cnpj_email', l['cnpj'])
             continue
         por_dominio[dom].append(l)
 
