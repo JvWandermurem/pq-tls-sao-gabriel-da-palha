@@ -579,11 +579,12 @@ async fn escaneia(ctx: Arc<Ctx>, http: Arc<Http>, linha: Linha, sem_http: bool) 
     let tls13 = ["-tls1_3"];
     let so_pq = ["-tls1_3", "-groups", &GRUPOS_PQ.join(":")].map(String::from);
     let so_pq_ref: Vec<&str> = so_pq.iter().map(|s| s.as_str()).collect();
-    let legado = ["-cipher", "DEFAULT:@SECLEVEL=0"];
+    let tls10 = ["-tls1", "-cipher", "DEFAULT:@SECLEVEL=0"];
+    let tls11 = ["-tls1_1", "-cipher", "DEFAULT:@SECLEVEL=0"];
     let (pq, v10, v11, v12, v13, site) = tokio::join!(
         sonda(&ctx, &host, &so_pq_ref),
-        sonda(&ctx, &host, &[&["-tls1"][..], &legado[..]].concat()),
-        sonda(&ctx, &host, &[&["-tls1_1"][..], &legado[..]].concat()),
+        sonda(&ctx, &host, &tls10),
+        sonda(&ctx, &host, &tls11),
         sonda(&ctx, &host, &["-tls1_2"]),
         sonda(&ctx, &host, &tls13),
         async {
