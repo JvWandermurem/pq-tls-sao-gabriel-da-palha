@@ -24,7 +24,7 @@ Uso:
   python 02_descobrir_dominios.py --crtsh                  # + subdomínios do crt.sh (lento)
   python 02_descobrir_dominios.py --sem-osm --cnpj outro.csv --saida dados/teste.csv
 """
-import argparse, csv, os, re, socket, sys, threading, time, unicodedata
+import argparse, csv, json, os, re, socket, sys, threading, time, unicodedata
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urljoin, urlparse, unquote
@@ -393,9 +393,13 @@ def classifica_externo(col, fonte, entidade_portal, url, host):
         col.add(reg, fonte, CONSORCIOS[reg], '', 'publico', 'consorcio_publico', peso=1)
         return
     alvo_url = sem_acento(unquote(url))
-    if tem_token(reg):
+    outro_portal = {registravel(urlparse(u).hostname): (e, c) for u, e, c in PORTAIS.values()}
+    if reg in outro_portal:                              # a Prefeitura linkando a Câmara e vice-versa
+        ent, cat = outro_portal[reg]
+        col.add(reg, fonte, ent, '', 'publico', cat, peso=1)
+    elif tem_token(reg):
         # domínio próprio de órgão municipal (defesacivilsgp.com.br) ou portal municipal .es.gov.br
-        ent = entidade_por_nome(host) or entidade_portal
+        ent = entidade_por_nome(host) or f'Órgão municipal de São Gabriel da Palha ({reg})'
         cat = 'camara' if 'camara' in reg else 'orgao_municipal'
         col.add(reg, fonte, ent, '', 'publico', cat, peso=1)
     elif tem_token(host) or (tem_token(alvo_url) and termina_em(host, FORNECEDORES_SISTEMAS)):
@@ -564,43 +568,70 @@ def fonte_osm(col, tentativas=2):
 
 
 # ---------------------------------------------------------------- fonte 4: crt.sh
-def consulta_crtsh(dominio, timeout, tentativas=3):
-    """Nomes nos certificados de *.dominio; tenta só os válidos e depois todos (o crt.sh dá 502 e timeout à toa)."""
+def baixa_com_prazo(url, prazo):
+    """GET com prazo TOTAL: o crt.sh às vezes manda bytes a conta-gotas e o timeout de leitura nunca estoura."""
+    fim = time.monotonic() + prazo
+    with requests.get(url, timeout=(15, 30), stream=True, headers={'User-Agent': UA}) as r:
+        if r.status_code != 200:
+            raise requests.HTTPError(f'HTTP {r.status_code}')
+        partes = []
+        for pedaco in r.iter_content(64 * 1024):
+            partes.append(pedaco)
+            if time.monotonic() > fim:
+                raise TimeoutError(f'passou de {prazo}s')
+        return b''.join(partes)
+
+
+def consulta_crtsh(dominio, timeout, tentativas=2):
+    """Nomes nos certificados de *.dominio, ou None se o crt.sh não respondeu (ele dá 502 e timeout à toa).
+
+    Primeiro só os certificados válidos; se vier lista vazia, tenta com os expirados. Lista vazia com
+    JSON válido é resposta definitiva (domínio sem certificado registrado), não falha.
+    """
     for t in range(tentativas):
+        respondeu, nomes = False, set()
         for extra in ('&exclude=expired', ''):
             try:
-                r = requests.get(f'https://crt.sh/?q=%25.{dominio}&output=json{extra}', timeout=timeout,
-                                 headers={'User-Agent': UA})
-                if r.status_code != 200:
-                    continue
-                nomes = {n.strip().lower().lstrip('*.') for e in r.json() for n in e.get('name_value', '').split()}
-                nomes = {n for n in nomes if n == dominio or n.endswith('.' + dominio)}
-                if nomes:
-                    return nomes
-            except (requests.RequestException, ValueError):
-                pass
+                dados = json.loads(baixa_com_prazo(f'https://crt.sh/?q=%25.{dominio}&output=json{extra}', timeout))
+            except (requests.RequestException, ValueError, TimeoutError):
+                continue
+            respondeu = True
+            nomes = {n.strip().lower().lstrip('*.') for e in dados for n in e.get('name_value', '').split()}
+            nomes = {n for n in nomes if n == dominio or n.endswith('.' + dominio)}
+            if nomes:
+                return nomes
+        if respondeu:
+            return nomes
         time.sleep(5 * (t + 1))
     return None
 
 
-def fonte_crtsh(col, maximo_privados, timeout):
-    publicos = [r for r in col.reg.values() if r['setor'] == 'publico' and tem_token(r['dominio'])
-                and r['dominio'] == registravel(r['dominio'])]
+def fonte_crtsh(col, maximo_privados, timeout, orcamento):
+    """Consulta um domínio de cada vez (o crt.sh é lento e derruba quem abusa), dentro de um orçamento de tempo."""
+    publicos = [r for r in col.reg.values() if r['setor'] == 'publico' and r['dominio'] == registravel(r['dominio'])
+                and (tem_token(r['dominio']) or r['dominio'].endswith('.gov.br'))]
     privados = [r for r in col.reg.values() if r['setor'] != 'publico' and r['dominio'] == registravel(r['dominio'])]
     privados.sort(key=lambda r: (-r['peso'], r['dominio']))
     alvos = publicos + privados[:maximo_privados]
-    print(f'  crt.sh: consultando {len(alvos)} domínios ({len(publicos)} públicos), um de cada vez')
+    print(f'  crt.sh: até {len(alvos)} domínios ({len(publicos)} públicos), orçamento de {orcamento}s', flush=True)
     ok = falhas = novos = 0
-    for r in alvos:
+    t0 = time.time()
+    for i, r in enumerate(alvos):
+        if time.time() - t0 > orcamento:
+            print(f'  crt.sh: orçamento de tempo esgotado; {len(alvos) - i} domínios ficaram sem consulta')
+            falhas += len(alvos) - i
+            break
         nomes = consulta_crtsh(r['dominio'], timeout)
         time.sleep(1.5)
         if nomes is None:
             falhas += 1
+            print(f'    {r["dominio"]}: sem resposta', flush=True)
             continue
         ok += 1
-        for n in sorted(nomes - {r['dominio']}):
-            primeiro = n.split('.')[0]
-            if primeiro in SUB_CPANEL or n == 'www.' + r['dominio']:
+        subs = sorted(nomes - {r['dominio']})
+        print(f'    {r["dominio"]}: {len(subs)} nomes', flush=True)
+        for n in subs:
+            if n.split('.')[0] in SUB_CPANEL:
                 col.descarta(n, 'subdominio_cpanel_ou_www', 'crtsh', r['dominio'])
                 continue
             if n not in col.reg:
@@ -695,6 +726,8 @@ def resumo(col, estados, saida, saida_desc):
 
 
 def main():
+    if not sys.stdout.isatty():                          # saída redirecionada no Windows: evita cp1252
+        sys.stdout.reconfigure(encoding='utf-8', errors='replace', line_buffering=True)
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     ap.add_argument('--cnpj', default=os.path.join(AQUI, 'dados', 'cnpj_sao_gabriel_da_palha.csv'),
                     help='CSV do passo 1 (padrão: dados/cnpj_sao_gabriel_da_palha.csv)')
@@ -705,14 +738,13 @@ def main():
     ap.add_argument('--crtsh', action='store_true', help='busca subdomínios no crt.sh (lento e instável)')
     ap.add_argument('--crtsh-max', type=int, default=40, help='máximo de domínios privados consultados no crt.sh')
     ap.add_argument('--crtsh-timeout', type=int, default=60, help='timeout (s) de cada consulta ao crt.sh')
+    ap.add_argument('--crtsh-orcamento', type=int, default=900, help='tempo total máximo (s) gasto no crt.sh')
     ap.add_argument('--max-paginas', type=int, default=60, help='páginas lidas por portal (home + um nível)')
     ap.add_argument('--atraso', type=float, default=0.5, help='pausa (s) depois de cada página baixada')
     ap.add_argument('--minimo-contabil', type=int, default=3,
                     help='raízes de CNPJ distintas com o mesmo domínio para tratá-lo como escritório contábil')
     ap.add_argument('--trabalhadores-dns', type=int, default=32)
     a = ap.parse_args()
-    if not sys.stdout.isatty():                          # saída redirecionada no Windows: evita cp1252
-        sys.stdout.reconfigure(encoding='utf-8', errors='replace')
     saida_desc = os.path.join(os.path.dirname(os.path.abspath(a.saida)), 'dominios_descartados.csv')
     if os.path.basename(a.saida) != 'dominios.csv':
         saida_desc = os.path.splitext(a.saida)[0] + '_descartados.csv'
@@ -744,14 +776,19 @@ def main():
             estados['osm'] = fonte_osm(col)
         except Exception as e:
             estados['osm'] = f'falhou ({type(e).__name__}: {e})'
-    if a.crtsh:
-        print('Fonte: crt.sh')
-        estados['crtsh'] = fonte_crtsh(col, a.crtsh_max, a.crtsh_timeout)
-    else:
-        estados['crtsh'] = 'pulada (use --crtsh)'
 
     print(f'Conferindo DNS de {len(col.reg)} candidatos...')
     col = filtra_dns(col, a.trabalhadores_dns)
+    if a.crtsh:                                          # só quem resolve vale a consulta ao crt.sh
+        print('Fonte: crt.sh')
+        try:
+            estados['crtsh'] = fonte_crtsh(col, a.crtsh_max, a.crtsh_timeout, a.crtsh_orcamento)
+        except Exception as e:
+            estados['crtsh'] = f'falhou ({type(e).__name__}: {e})'
+        print(f'Conferindo DNS de {len(col.reg)} candidatos (com os subdomínios do crt.sh)...')
+        col = filtra_dns(col, a.trabalhadores_dns)
+    else:
+        estados['crtsh'] = 'pulada (use --crtsh)'
     grava(col, a.saida, saida_desc)
     resumo(col, estados, a.saida, saida_desc)
 

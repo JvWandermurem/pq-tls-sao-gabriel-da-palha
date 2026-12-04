@@ -10,3 +10,4 @@ visualizacao/node_modules/
 visualizacao/dist/
 visualizacao/public/resultados.json
 __pycache__/
+pqscan/pqscan-linux

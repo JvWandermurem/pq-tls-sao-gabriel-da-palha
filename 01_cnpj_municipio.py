@@ -122,17 +122,32 @@ def main():
     zips = os.path.join(dados, 'zips', mes)
     os.makedirs(zips, exist_ok=True)
 
-    # 1) Estabelecimentos do município
+    # 1) Estabelecimentos do município. Cada arquivo filtrado vira um cache em dados/filtrado/<mes>/, para
+    #    que um reinício não precise baixar de novo o que já foi processado.
+    cache = os.path.join(dados, 'filtrado', mes)
+    os.makedirs(cache, exist_ok=True)
     achados = []
     for nome in sorted(k for k in arquivos if k.startswith('Estabelecimentos')):
+        arq_cache = os.path.join(cache, f'{nome}.{a.municipio_tom}.csv')
+        if os.path.exists(arq_cache):
+            with open(arq_cache, encoding='utf-8', newline='') as f:
+                doc = list(csv.DictReader(f))
+            achados += doc
+            print(f'  {nome}: {len(doc)} estabelecimentos (cache)', flush=True)
+            continue
         destino = os.path.join(zips, nome)
         print(f'  baixando {nome} ({arquivos[nome] / 1e6:.0f} MB)', flush=True)
         baixa(s, f'{mes}/{nome}', arquivos[nome], destino, a.conexoes)
-        antes = len(achados)
-        for l in linhas_zip(destino):
-            if len(l) >= 28 and l[20] == a.municipio_tom and l[19] == a.uf and (a.incluir_inativos or l[5] == '02'):
-                achados.append(dict(zip(EST, l)))
-        print(f'  {nome}: {len(achados) - antes} estabelecimentos do município', flush=True)
+        doc = [dict(zip(EST, l)) for l in linhas_zip(destino)
+               if len(l) >= 28 and l[20] == a.municipio_tom and l[19] == a.uf
+               and (a.incluir_inativos or l[5] == '02')]
+        with open(arq_cache + '.tmp', 'w', encoding='utf-8', newline='') as f:
+            w = csv.DictWriter(f, EST)
+            w.writeheader()
+            w.writerows(doc)
+        os.replace(arq_cache + '.tmp', arq_cache)
+        achados += doc
+        print(f'  {nome}: {len(doc)} estabelecimentos do município', flush=True)
         if not a.manter_zips:
             os.remove(destino)
 
@@ -156,7 +171,8 @@ def main():
 
     saida = os.path.join(dados, f'cnpj_{a.nome}.csv')
     campos = ['cnpj', 'razao_social', 'nome_fantasia', 'natureza_juridica', 'natureza_descricao', 'setor',
-              'cnae_principal', 'matriz_filial', 'inicio_atividade', 'bairro', 'email', 'porte']
+              'cnae_principal', 'matriz_filial', 'inicio_atividade', 'logradouro', 'numero', 'complemento',
+              'bairro', 'cep', 'email', 'porte']
     with open(saida, 'w', newline='', encoding='utf-8') as f:
         w = csv.DictWriter(f, campos)
         w.writeheader()
@@ -177,7 +193,11 @@ def main():
                 'cnae_principal': e['cnae_principal'],
                 'matriz_filial': 'matriz' if e['matriz_filial'] == '1' else 'filial',
                 'inicio_atividade': e['inicio_atividade'],
+                'logradouro': ' '.join(x for x in (e['tipo_logradouro'], e['logradouro']) if x).strip(),
+                'numero': e['numero'],
+                'complemento': e['complemento'],
                 'bairro': e['bairro'],
+                'cep': e['cep'],
                 'email': e['email'].strip().lower(),
                 'porte': emp.get('porte', ''),
             })

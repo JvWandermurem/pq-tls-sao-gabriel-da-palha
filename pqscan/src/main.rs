@@ -73,6 +73,9 @@ struct Args {
     /// Não consulta o ASN dos IPs (ip-api.com)
     #[arg(long)]
     sem_asn: bool,
+    /// Não testa o TLS dos servidores de e-mail (STARTTLS na porta 25)
+    #[arg(long)]
+    sem_email: bool,
     /// Não faz as verificações HTTP (redirecionamento, HSTS)
     #[arg(long)]
     sem_http: bool,
@@ -138,6 +141,60 @@ struct Registro {
     hospedagem: Hospedagem,
     site: Site,
     tls: Tls,
+    passivo: Passivo,
+}
+
+/// Informações coletadas sem sondar nada além do que um navegador ou resolvedor DNS já faria.
+#[derive(Serialize, Default)]
+struct Passivo {
+    dns: DnsPassivo,
+    http: HttpPassivo,
+    /// TLS do servidor de e-mail (STARTTLS na porta 25) dos dois MX de maior prioridade.
+    email_tls: Vec<EmailTls>,
+}
+
+#[derive(Serialize, Default, Clone)]
+struct EmailTls {
+    mx: String,
+    /// true = anunciou e completou STARTTLS; false = não oferece STARTTLS; null = não deu para testar
+    starttls: Option<bool>,
+    pq_suporta: Option<bool>,
+    grupo_negociado: Option<String>,
+    versao: Option<String>,
+    cifra: Option<String>,
+    erro: Option<String>,
+}
+
+#[derive(Serialize, Default)]
+struct DnsPassivo {
+    mx: Vec<String>,
+    provedor_email: Option<String>,
+    spf: Option<String>,
+    dmarc: Option<String>,
+    dmarc_politica: Option<String>,
+    caa: Vec<String>,
+    ns: Vec<String>,
+    provedor_dns: Option<String>,
+    ipv6: bool,
+    /// Há registro DS na zona-pai (a zona é assinada e a cadeia DNSSEC existe).
+    dnssec: bool,
+    mta_sts: Option<String>,
+    tls_rpt: Option<String>,
+    dkim_seletores: Vec<String>,
+    /// Qualificador do mecanismo "all" do SPF: -all (rígido), ~all/?all (fraco), +all (crítico).
+    spf_qualificador: Option<String>,
+}
+
+#[derive(Serialize, Default)]
+struct HttpPassivo {
+    server: Option<String>,
+    x_powered_by: Option<String>,
+    hsts: bool,
+    csp: bool,
+    x_frame_options: bool,
+    x_content_type_options: bool,
+    referrer_policy: bool,
+    alpn: Option<String>,
 }
 
 #[derive(Serialize, Default)]
@@ -211,6 +268,7 @@ struct Sonda {
     sigalg: Option<String>,
     nao_depois: Option<String>,
     interceptado: bool,
+    alpn: Option<String>,
     erro: Option<String>,
 }
 
@@ -219,6 +277,7 @@ struct Ctx {
     cafile: Option<String>,
     timeout: Duration,
     sem: Semaphore,
+    dns: Resolvedor,
 }
 
 fn re(p: &str) -> Regex {
@@ -243,6 +302,7 @@ regex_static!(re_cadeia, r"(?m)^ *(\d+) s:(.*)\n *i:(.*)\n(?: *a:(.*)\n)?(?: *v:
 regex_static!(re_erro_ssl, r"error:[0-9A-Fa-f]+:[^:]*:[^:]*:([^:\n]+)");
 regex_static!(re_cn, r"CN *= *([^,/]+)");
 regex_static!(re_o, r"O *= *([^,/]+)");
+regex_static!(re_alpn, r"ALPN protocol: *(\S+)");
 
 fn normaliza_grupo(temp: &str) -> String {
     // "X25519, 253 bits" | "ECDH, prime256v1, 256 bits" | "DH, 2048 bits"
@@ -276,6 +336,7 @@ fn analisa(saida: &str) -> Sonda {
     s.assinatura = re_assin().captures(saida).map(|c| c[1].to_string());
     s.digest = re_digest().captures(saida).map(|c| c[1].to_string());
     s.verificacao = re_verif().captures(saida).map(|c| c[1].trim().to_string());
+    s.alpn = re_alpn().captures(saida).map(|c| c[1].to_string());
     let mut cadeia_texto = String::new();
     for (i, c) in re_cadeia().captures_iter(saida).enumerate() {
         cadeia_texto.push_str(&c[2]);
@@ -405,11 +466,15 @@ fn decompoe_suite(suite: &str) -> (Option<String>, Option<String>) {
 }
 
 async fn sonda(ctx: &Ctx, host: &str, extra: &[&str]) -> Sonda {
+    sonda_em(ctx, host, 443, extra).await
+}
+
+async fn sonda_em(ctx: &Ctx, host: &str, porta: u16, extra: &[&str]) -> Sonda {
     let _vez = ctx.sem.acquire().await.expect("semáforo");
     let mut cmd = Command::new(&ctx.openssl);
     cmd.arg("s_client")
         .arg("-connect")
-        .arg(format!("{host}:443"))
+        .arg(format!("{host}:{porta}"))
         .arg("-servername")
         .arg(host);
     if let Some(ca) = &ctx.cafile {
@@ -467,8 +532,9 @@ impl Http {
         }
     }
 
-    async fn verifica(&self, host: &str, https_ok: bool) -> Site {
+    async fn verifica(&self, host: &str, https_ok: bool) -> (Site, HttpPassivo) {
         let mut site = Site::default();
+        let mut cab = HttpPassivo::default();
         if let Ok(r) = self.sem_redirect.get(format!("http://{host}/")).send().await {
             let destino = r.headers().get("location").and_then(|v| v.to_str().ok()).unwrap_or("");
             site.http_redireciona_https =
@@ -482,15 +548,218 @@ impl Http {
                 site.ok = true;
                 site.http_status = Some(r.status().as_u16());
                 site.url_final = Some(r.url().to_string());
-                site.hsts = r
-                    .headers()
-                    .get("strict-transport-security")
-                    .and_then(|v| v.to_str().ok())
-                    .map(String::from);
+                let h = r.headers();
+                let texto = |k: &str| h.get(k).and_then(|v| v.to_str().ok()).map(|s| s.chars().take(200).collect::<String>());
+                site.hsts = texto("strict-transport-security");
+                cab.server = texto("server");
+                cab.x_powered_by = texto("x-powered-by");
+                cab.hsts = site.hsts.is_some();
+                cab.csp = h.contains_key("content-security-policy");
+                cab.x_frame_options = h.contains_key("x-frame-options");
+                cab.x_content_type_options = h.contains_key("x-content-type-options");
+                cab.referrer_policy = h.contains_key("referrer-policy");
             }
         }
-        site
+        (site, cab)
     }
+}
+
+// ---------------------------------------------------------------- DNS passivo (MX, SPF, DMARC, CAA, NS, AAAA)
+
+type Resolvedor = hickory_resolver::TokioAsyncResolver;
+
+fn novo_resolvedor() -> Resolvedor {
+    let mut opts = hickory_resolver::config::ResolverOpts::default();
+    opts.timeout = Duration::from_secs(5);
+    opts.attempts = 2;
+    hickory_resolver::TokioAsyncResolver::tokio_from_system_conf().unwrap_or_else(|_| {
+        hickory_resolver::TokioAsyncResolver::tokio(hickory_resolver::config::ResolverConfig::default(), opts)
+    })
+}
+
+/// Sobe a árvore de nomes (a.b.c.com.br → b.c.com.br → c.com.br) até achar registros; para em 2 rótulos.
+fn ancestrais(nome: &str) -> Vec<String> {
+    // Não sobe até sufixos públicos (com.br, gov.br, es.gov.br...): o NS deles não é do domínio.
+    const SUFIXOS: [&str; 12] = ["com.br", "gov.br", "es.gov.br", "org.br", "net.br", "edu.br", "ind.br",
+        "adv.br", "med.br", "eng.br", "coop.br", "srv.br"];
+    let rotulos: Vec<&str> = nome.trim_end_matches('.').split('.').collect();
+    (0..rotulos.len().saturating_sub(1))
+        .map(|i| rotulos[i..].join("."))
+        .filter(|n| !SUFIXOS.contains(&n.as_str()))
+        .collect()
+}
+
+fn sufixo(host: &str, n: usize) -> String {
+    let r: Vec<&str> = host.trim_end_matches('.').split('.').collect();
+    r[r.len().saturating_sub(n)..].join(".")
+}
+
+fn classifica_email(mx: &[String], dominio: &str) -> Option<String> {
+    let primeiro = mx.first()?.to_lowercase();
+    let tabela = [
+        ("google.com", "Google Workspace"), ("googlemail.com", "Google Workspace"),
+        ("outlook.com", "Microsoft 365"), ("hostinger", "Hostinger"), ("locaweb", "Locaweb"),
+        ("kinghost", "KingHost"), ("hostgator", "HostGator"), ("uolhost", "UOL Host"), ("uol.com.br", "UOL Host"),
+        ("zoho", "Zoho"), ("titan.email", "Titan"), ("secureserver.net", "GoDaddy"), ("umbler", "Umbler"),
+        ("skymail", "Skymail"), ("mailgun", "Mailgun"), ("amazonaws", "Amazon SES/WorkMail"),
+    ];
+    if let Some((_, p)) = tabela.iter().find(|(k, _)| primeiro.contains(k)) {
+        return Some(p.to_string());
+    }
+    let base = dominio.trim_start_matches("www.");
+    if primeiro.trim_end_matches('.').ends_with(base) {
+        return Some("próprio".into());
+    }
+    Some(format!("outro: {}", sufixo(&primeiro, 3)))
+}
+
+fn classifica_dns(ns: &[String]) -> Option<String> {
+    let primeiro = ns.first()?.to_lowercase();
+    let tabela = [
+        ("cloudflare", "Cloudflare"), ("awsdns", "AWS Route 53"), ("dns-parking", "Hostinger"),
+        ("hostinger", "Hostinger"), ("dns.br", "Registro.br"), ("hostgator", "HostGator"), ("locaweb", "Locaweb"),
+        ("azure-dns", "Azure DNS"), ("googledomains", "Google"), ("ns-cloud", "Google Cloud DNS"),
+        ("kinghost", "KingHost"), ("domaincontrol", "GoDaddy"), ("uolhost", "UOL Host"), ("es.gov.br", "Governo do ES (PRODEST)"),
+    ];
+    tabela
+        .iter()
+        .find(|(k, _)| primeiro.contains(k))
+        .map(|(_, p)| p.to_string())
+        .or_else(|| Some(sufixo(&primeiro, 3)))
+}
+
+async fn dns_passivo(r: &Resolvedor, dominio: &str, host: &str) -> DnsPassivo {
+    let base = dominio.trim_start_matches("www.").to_string();
+    let mut d = DnsPassivo::default();
+    let dmarc_nome = format!("_dmarc.{base}");
+    let sts_nome = format!("_mta-sts.{base}");
+    let rpt_nome = format!("_smtp._tls.{base}");
+    let (mx, txt, dmarc, aaaa, sts, rpt) = tokio::join!(
+        r.mx_lookup(base.as_str()),
+        r.txt_lookup(base.as_str()),
+        r.txt_lookup(dmarc_nome.as_str()),
+        r.ipv6_lookup(host),
+        r.txt_lookup(sts_nome.as_str()),
+        r.txt_lookup(rpt_nome.as_str()),
+    );
+    let junta_txt = |t: &hickory_resolver::proto::rr::rdata::TXT| {
+        t.txt_data().iter().map(|b| String::from_utf8_lossy(b).into_owned()).collect::<String>()
+    };
+    if let Ok(t) = sts {
+        d.mta_sts = t.iter().map(junta_txt).find(|s| s.to_lowercase().starts_with("v=stsv1"));
+    }
+    if let Ok(t) = rpt {
+        d.tls_rpt = t
+            .iter()
+            .map(junta_txt)
+            .find(|s| s.to_lowercase().starts_with("v=tlsrptv1"))
+            .map(|s| s.split(';').next().unwrap_or("").to_string()); // sem o rua= (endereços)
+    }
+    // DNSSEC: um DS publicado para o domínio (a zona-pai aponta para a chave dele).
+    if let Ok(ds) = r.lookup(base.as_str(), hickory_resolver::proto::rr::RecordType::DS).await {
+        d.dnssec = ds.iter().next().is_some();
+    }
+    // DKIM: os seletores mais comuns (o seletor real não é público; isto é uma amostra, não prova de ausência).
+    const SELETORES: [&str; 14] = ["google", "selector1", "selector2", "default", "dkim", "k1", "k2", "mail",
+        "s1", "s2", "smtp", "zoho", "titan1", "hostingermail-a"];
+    let consultas = SELETORES.iter().map(|s| {
+        let nome = format!("{s}._domainkey.{base}");
+        async move {
+            let ok = match r.txt_lookup(nome.as_str()).await {
+                Ok(t) => t.iter().map(junta_txt).any(|v| v.contains("p=") || v.to_lowercase().contains("v=dkim1")),
+                Err(_) => false,
+            };
+            (s.to_string(), ok)
+        }
+    });
+    d.dkim_seletores = join_all(consultas).await.into_iter().filter(|(_, ok)| *ok).map(|(s, _)| s).collect();
+    if let Ok(mx) = mx {
+        let mut v: Vec<(u16, String)> =
+            mx.iter().map(|m| (m.preference(), m.exchange().to_utf8().trim_end_matches('.').to_string())).collect();
+        v.sort();
+        d.mx = v.into_iter().map(|(_, h)| h).collect();
+    }
+    d.provedor_email = classifica_email(&d.mx, &base);
+    let junta = |t: &hickory_resolver::proto::rr::rdata::TXT| {
+        t.txt_data().iter().map(|b| String::from_utf8_lossy(b).into_owned()).collect::<String>()
+    };
+    if let Ok(txt) = txt {
+        d.spf = txt.iter().map(junta).find(|s| s.to_lowercase().starts_with("v=spf1"));
+    }
+    d.spf_qualificador = d.spf.as_deref().and_then(qualificador_spf);
+    if let Ok(t) = dmarc {
+        d.dmarc = t.iter().map(junta).find(|s| s.to_lowercase().starts_with("v=dmarc1"));
+        d.dmarc_politica = d.dmarc.as_deref().and_then(|s| {
+            s.split(';').map(|p| p.trim()).find(|p| p.to_lowercase().starts_with("p=")).map(|p| p[2..].trim().to_lowercase())
+        });
+    }
+    d.ipv6 = aaaa.map(|a| a.iter().next().is_some()).unwrap_or(false);
+    // NS e CAA herdam dos ancestrais (o CAA segue a árvore, RFC 8659).
+    for nome in ancestrais(host) {
+        if d.ns.is_empty() {
+            if let Ok(ns) = r.ns_lookup(nome.as_str()).await {
+                d.ns = ns.iter().map(|n| n.0.to_utf8().trim_end_matches('.').to_string()).collect();
+                d.ns.sort();
+            }
+        }
+        if d.caa.is_empty() {
+            if let Ok(caa) = r.lookup(nome.as_str(), hickory_resolver::proto::rr::RecordType::CAA).await {
+                d.caa = caa.iter().map(|x| x.to_string()).collect();
+            }
+        }
+        if !d.ns.is_empty() && !d.caa.is_empty() {
+            break;
+        }
+    }
+    d.provedor_dns = classifica_dns(&d.ns);
+    d
+}
+
+/// "v=spf1 include:_spf.google.com ~all" → "~all"; sem mecanismo all, o padrão é neutro ("?all").
+fn qualificador_spf(spf: &str) -> Option<String> {
+    let ultimo = spf.split_whitespace().rev().find(|t| t.trim_start_matches(['-', '~', '?', '+']).eq_ignore_ascii_case("all"));
+    Some(match ultimo {
+        Some(t) if t.starts_with('-') => "-all".into(),
+        Some(t) if t.starts_with('~') => "~all".into(),
+        Some(t) if t.starts_with('?') => "?all".into(),
+        Some(_) => "+all".into(), // "all" sem prefixo é "+all"
+        None if spf.contains("redirect=") => return None,
+        None => "?all".into(),
+    })
+}
+
+// ---------------------------------------------------------------- TLS do e-mail (STARTTLS, porta 25)
+
+/// Testa cada MX uma única vez: muitos domínios dividem o mesmo MX (Google, Locaweb...).
+async fn email_tls(ctx: &Ctx, mx: &str) -> EmailTls {
+    let mut e = EmailTls { mx: mx.to_string(), ..Default::default() };
+    let base = ["-starttls", "smtp", "-groups", GRUPOS_ARTIGO];
+    let so_pq = GRUPOS_PQ.join(":");
+    let pq = ["-starttls", "smtp", "-tls1_3", "-groups", so_pq.as_str()];
+    let (s, p) = tokio::join!(sonda_em(ctx, mx, 25, &base), sonda_em(ctx, mx, 25, &pq));
+    if s.ok {
+        e.starttls = Some(true);
+        e.versao = s.protocolo.clone();
+        e.cifra = s.cifra.clone();
+        e.grupo_negociado = s.grupo.clone();
+        e.pq_suporta = Some(p.ok);
+        if s.interceptado {
+            e.erro = Some("interceptado por proxy".into());
+        }
+    } else {
+        let erro = s.erro.clone().unwrap_or_default();
+        // O openssl avisa quando o servidor não anuncia STARTTLS no EHLO.
+        if erro.to_lowercase().contains("starttls") {
+            e.starttls = Some(false);
+            e.pq_suporta = Some(false);
+        }
+        e.erro = Some(if erro == "timeout" || erro.contains("errno") || erro.contains("refused") {
+            format!("porta 25 inacessível desta rede ({erro})")
+        } else {
+            erro
+        });
+    }
+    e
 }
 
 // ---------------------------------------------------------------- um domínio inteiro
@@ -565,10 +834,11 @@ async fn escaneia(ctx: Arc<Ctx>, http: Arc<Http>, linha: Linha, sem_http: bool) 
         return reg;
     }
     let host = reg.host_testado.clone();
+    reg.passivo.dns = dns_passivo(&ctx.dns, &dominio, &host).await;
 
     let Some(p) = principal else {
         if !sem_http {
-            reg.site = http.verifica(&host, false).await;
+            reg.site = http.verifica(&host, false).await.0;
         }
         reg.tls.status = if reg.site.ok { "sem_https".into() } else { "falha".into() };
         reg.tls.erro = ultimo_erro;
@@ -576,7 +846,7 @@ async fn escaneia(ctx: Arc<Ctx>, http: Arc<Http>, linha: Linha, sem_http: bool) 
     };
 
     // Sondas complementares, todas em paralelo.
-    let tls13 = ["-tls1_3"];
+    let tls13 = ["-tls1_3", "-alpn", "h2,http/1.1"];
     let so_pq = ["-tls1_3", "-groups", &GRUPOS_PQ.join(":")].map(String::from);
     let so_pq_ref: Vec<&str> = so_pq.iter().map(|s| s.as_str()).collect();
     let tls10 = ["-tls1", "-cipher", "DEFAULT:@SECLEVEL=0"];
@@ -589,13 +859,16 @@ async fn escaneia(ctx: Arc<Ctx>, http: Arc<Http>, linha: Linha, sem_http: bool) 
         sonda(&ctx, &host, &tls13),
         async {
             if sem_http {
-                Site::default()
+                (Site::default(), HttpPassivo::default())
             } else {
                 http.verifica(&host, true).await
             }
         }
     );
+    let (site, mut cab_http) = site;
+    cab_http.alpn = v13.alpn.clone();
     reg.site = site;
+    reg.passivo.http = cab_http;
 
     let mut aceitos = vec![];
     if pq.ok {
@@ -707,6 +980,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
         cafile: a.cafile.clone(),
         timeout: Duration::from_secs(a.timeout),
         sem: Semaphore::new(a.openssl_paralelos),
+        dns: novo_resolvedor(),
     });
     let http = Arc::new(Http::novo(Duration::from_secs(a.timeout)));
 
@@ -767,6 +1041,26 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
         })
     });
     let mut registros: Vec<Registro> = join_all(tarefas).await.into_iter().filter_map(Result::ok).collect();
+
+    if !a.sem_email {
+        // Dois MX de maior prioridade por domínio; cada MX é testado uma vez só.
+        let mxs: BTreeSet<String> = registros.iter().flat_map(|r| r.passivo.dns.mx.iter().take(2).cloned()).collect();
+        eprintln!("Testando STARTTLS em {} servidores de e-mail (porta 25)...", mxs.len());
+        let resultados = join_all(mxs.into_iter().map(|mx| {
+            let ctx = ctx.clone();
+            async move { (mx.clone(), email_tls(&ctx, &mx).await) }
+        }))
+        .await;
+        let mapa: BTreeMap<String, EmailTls> = resultados.into_iter().collect();
+        let bloqueada = !mapa.is_empty()
+            && mapa.values().all(|e| e.erro.as_deref().is_some_and(|x| x.starts_with("porta 25 inacessível")));
+        if bloqueada {
+            eprintln!("!!! A porta 25 parece bloqueada nesta rede: o TLS do e-mail ficará indeterminado.");
+        }
+        for r in registros.iter_mut() {
+            r.passivo.email_tls = r.passivo.dns.mx.iter().take(2).filter_map(|m| mapa.get(m).cloned()).collect();
+        }
+    }
 
     if !a.sem_asn {
         let ips: BTreeSet<String> = registros.iter().flat_map(|r| r.dns.ips.iter().cloned()).collect();
@@ -851,6 +1145,15 @@ mod testes {
             (Some("EC P-256".into()), Some("ecdsa-with-SHA256".into())));
         assert_eq!(analisa_pkey("PKEY: RSA, 2048 (bit); sigalg: sha256WithRSAEncryption"),
             (Some("RSA 2048".into()), Some("sha256WithRSAEncryption".into())));
+    }
+
+    #[test]
+    fn spf() {
+        assert_eq!(qualificador_spf("v=spf1 include:_spf.google.com ~all").as_deref(), Some("~all"));
+        assert_eq!(qualificador_spf("v=spf1 a mx -all").as_deref(), Some("-all"));
+        assert_eq!(qualificador_spf("v=spf1 a mx all").as_deref(), Some("+all"));
+        assert_eq!(qualificador_spf("v=spf1 +all").as_deref(), Some("+all"));
+        assert_eq!(qualificador_spf("v=spf1 redirect=_spf.x.com"), None);
     }
 
     #[test]
