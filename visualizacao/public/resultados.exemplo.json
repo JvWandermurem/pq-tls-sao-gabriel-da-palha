@@ -67,6 +67,133 @@
         "cifra_simetrica": "AES-256-GCM",
         "hash": "SHA384",
         "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      },
+      "localizacao": {
+        "lat": -19.017605,
+        "lon": -40.536542,
+        "endereco": null,
+        "bairro": "CENTRO",
+        "precisao": "bairro"
+      },
+      "validacao": {
+        "status": "confirmado",
+        "pontuacao": 100,
+        "evidencias": [
+          {
+            "tipo": "dominio_oficial_gov",
+            "detalhe": "Domínio .gov.br/.leg.br de órgão do município",
+            "peso": 50
+          },
+          {
+            "tipo": "link_portal_oficial",
+            "detalhe": "Link a partir do portal da prefeitura (exemplo)",
+            "peso": 35
+          },
+          {
+            "tipo": "pagina_cita_municipio",
+            "detalhe": "Página cita \"São Gabriel da Palha\" (exemplo)",
+            "peso": 15
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 13,
+          "emissores": {
+            "Google Trust Services": 11
+          },
+          "primeiro": "2019-01-15",
+          "ultimo": "2026-11-20",
+          "subdominios": []
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": "Drupal",
+          "cms_versao": "7.98",
+          "bibliotecas": [
+            {
+              "nome": "Font Awesome",
+              "versao": "4.7.0",
+              "desatualizada": false
+            }
+          ],
+          "rastreadores": [
+            "Google Analytics",
+            "Meta Pixel",
+            "Hotjar"
+          ],
+          "cookies": {
+            "total": 0,
+            "sem_secure": 0,
+            "sem_httponly": 0,
+            "sem_samesite": 0
+          },
+          "conteudo_misto": false,
+          "security_txt": false,
+          "politica_privacidade": false,
+          "banner_cookies": false
+        },
+        "rdap": {
+          "criado": "2005-03-10",
+          "expira": null,
+          "dias_para_expirar": null,
+          "status": [
+            "active"
+          ],
+          "titular": "pessoa_juridica"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443,
+            2083,
+            143
+          ],
+          "cves_total": 0,
+          "tags": []
+        },
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "1999-01-01",
+          "capturas_aprox": 2227
+        },
+        "erros": [
+          "wayback: tempo esgotado (exemplo)"
+        ]
+      },
+      "passivo": {
+        "dns": {
+          "mx": [],
+          "provedor_email": null,
+          "spf": null,
+          "dmarc": null,
+          "dmarc_politica": null,
+          "caa": [],
+          "ns": [
+            "ns1.provedor-a.example"
+          ],
+          "provedor_dns": "Provedor regional A (exemplo)",
+          "ipv6": false,
+          "dnssec": false,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [],
+          "spf_qualificador": null
+        },
+        "http": {
+          "server": "Apache/2.4.29 (Ubuntu)",
+          "x_powered_by": "PHP/5.6.40",
+          "hsts": false,
+          "csp": false,
+          "x_frame_options": true,
+          "x_content_type_options": false,
+          "referrer_policy": false,
+          "alpn": "http/1.1"
+        },
+        "email_tls": []
       }
     },
     {
@@ -86,8 +213,8 @@
       "dns": {
         "ok": true,
         "ips": [
-          "192.0.2.173",
-          "192.0.2.131"
+          "192.0.2.225",
+          "192.0.2.213"
         ]
       },
       "hospedagem": {
@@ -100,7 +227,7 @@
         "http_status": 200,
         "url_final": "https://camarasgp.es.gov.br/",
         "http_redireciona_https": true,
-        "hsts": "max-age=31536000"
+        "hsts": null
       },
       "tls": {
         "status": "ok",
@@ -110,8 +237,8 @@
           "chave": "EC P-256",
           "assinatura": "ecdsa-with-SHA256",
           "hash_assinatura": "SHA256",
-          "valido_ate": "2027-02-11",
-          "dias_restantes": 69,
+          "valido_ate": "2026-12-31",
+          "dias_restantes": 27,
           "verificacao": "ok"
         },
         "assinatura_handshake": "ecdsa_secp256r1_sha256",
@@ -131,6 +258,151 @@
         "cifra_simetrica": "AES-256-GCM",
         "hash": "SHA384",
         "cifra_tls12": "ECDHE-ECDSA-AES256-GCM-SHA384"
+      },
+      "localizacao": {
+        "lat": -19.018624,
+        "lon": -40.537331,
+        "endereco": null,
+        "bairro": "CENTRO",
+        "precisao": "bairro"
+      },
+      "validacao": {
+        "status": "confirmado",
+        "pontuacao": 100,
+        "evidencias": [
+          {
+            "tipo": "dominio_oficial_gov",
+            "detalhe": "Domínio .gov.br/.leg.br de órgão do município",
+            "peso": 50
+          },
+          {
+            "tipo": "link_portal_oficial",
+            "detalhe": "Link a partir do portal da prefeitura (exemplo)",
+            "peso": 35
+          },
+          {
+            "tipo": "pagina_cita_municipio",
+            "detalhe": "Página cita \"São Gabriel da Palha\" (exemplo)",
+            "peso": 15
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 36,
+          "emissores": {
+            "Google Trust Services": 29,
+            "DigiCert": 7
+          },
+          "primeiro": "2017-06-15",
+          "ultimo": "2026-11-20",
+          "subdominios": []
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": "Joomla",
+          "cms_versao": "3.10.12",
+          "bibliotecas": [
+            {
+              "nome": "jQuery",
+              "versao": "3.7.1",
+              "desatualizada": false
+            }
+          ],
+          "rastreadores": [],
+          "cookies": {
+            "total": 5,
+            "sem_secure": 3,
+            "sem_httponly": 2,
+            "sem_samesite": 1
+          },
+          "conteudo_misto": false,
+          "security_txt": true,
+          "politica_privacidade": false,
+          "banner_cookies": true
+        },
+        "rdap": {
+          "criado": "2005-03-10",
+          "expira": null,
+          "dias_para_expirar": null,
+          "status": [
+            "active"
+          ],
+          "titular": "pessoa_juridica"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443
+          ],
+          "cves_total": 4,
+          "tags": []
+        },
+        "reputacao": {
+          "listado": true,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2001-02-01",
+          "capturas_aprox": 2330
+        },
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com"
+          ],
+          "provedor_email": "Google Workspace",
+          "spf": "v=spf1 include:_spf.google.com ~all",
+          "dmarc": "v=DMARC1; p=quarantine; rua=mailto:dmarc@exemplo.example",
+          "dmarc_politica": "quarantine",
+          "caa": [],
+          "ns": [
+            "ada.ns.cloudflare.com",
+            "bob.ns.cloudflare.com"
+          ],
+          "provedor_dns": "Cloudflare",
+          "ipv6": true,
+          "dnssec": false,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [
+            "selector1"
+          ],
+          "spf_qualificador": "~all"
+        },
+        "http": {
+          "server": null,
+          "x_powered_by": null,
+          "hsts": false,
+          "csp": false,
+          "x_frame_options": false,
+          "x_content_type_options": true,
+          "referrer_policy": true,
+          "alpn": "h2"
+        },
+        "email_tls": [
+          {
+            "mx": "aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          },
+          {
+            "mx": "alt1.aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          }
+        ]
       }
     },
     {
@@ -148,7 +420,7 @@
       "dns": {
         "ok": true,
         "ips": [
-          "198.51.100.250"
+          "198.51.100.68"
         ]
       },
       "hospedagem": {
@@ -160,7 +432,7 @@
         "ok": true,
         "http_status": 200,
         "url_final": "https://es-saogabrieldapalha-pm-nfs.cloud.el.com.br/",
-        "http_redireciona_https": true,
+        "http_redireciona_https": false,
         "hsts": null
       },
       "tls": {
@@ -171,8 +443,8 @@
           "chave": "RSA 2048",
           "assinatura": "sha256WithRSAEncryption",
           "hash_assinatura": "SHA256",
-          "valido_ate": "2027-06-20",
-          "dias_restantes": 198,
+          "valido_ate": "2027-10-27",
+          "dias_restantes": 327,
           "verificacao": "ok"
         },
         "assinatura_handshake": "rsa_pss_rsae_sha256",
@@ -190,6 +462,136 @@
         "cifra_simetrica": "AES-256-GCM",
         "hash": "SHA384",
         "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      },
+      "localizacao": {
+        "lat": -19.018508,
+        "lon": -40.535623,
+        "endereco": null,
+        "bairro": "CENTRO",
+        "precisao": "bairro"
+      },
+      "validacao": {
+        "status": "provavel",
+        "pontuacao": 30,
+        "evidencias": [
+          {
+            "tipo": "link_portal_oficial",
+            "detalhe": "Link a partir do portal da prefeitura (exemplo)",
+            "peso": 35
+          },
+          {
+            "tipo": "pagina_cita_municipio",
+            "detalhe": "Página cita \"São Gabriel da Palha\" (exemplo)",
+            "peso": 15
+          },
+          {
+            "tipo": "fornecedor_compartilhado",
+            "detalhe": "Hospedado em sistema de fornecedor usado por vários órgãos (exemplo)",
+            "peso": -20
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 25,
+          "emissores": {
+            "Let's Encrypt": 20
+          },
+          "primeiro": "2019-09-15",
+          "ultimo": "2026-11-20",
+          "subdominios": []
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": "Drupal",
+          "cms_versao": "7.98",
+          "bibliotecas": [
+            {
+              "nome": "jQuery",
+              "versao": "3.7.1",
+              "desatualizada": false
+            }
+          ],
+          "rastreadores": [
+            "Google Analytics",
+            "Google Tag Manager"
+          ],
+          "cookies": {
+            "total": 0,
+            "sem_secure": 0,
+            "sem_httponly": 0,
+            "sem_samesite": 0
+          },
+          "conteudo_misto": false,
+          "security_txt": false,
+          "politica_privacidade": false,
+          "banner_cookies": false
+        },
+        "rdap": {
+          "criado": "2019-05-02",
+          "expira": "2027-09-09",
+          "dias_para_expirar": 279,
+          "status": [
+            "active"
+          ],
+          "titular": "pessoa_fisica"
+        },
+        "internetdb": null,
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2001-03-01",
+          "capturas_aprox": 1486
+        },
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [
+            "mail.exemplo.example"
+          ],
+          "provedor_email": "próprio",
+          "spf": null,
+          "dmarc": "v=DMARC1; p=none; rua=mailto:dmarc@exemplo.example",
+          "dmarc_politica": "none",
+          "caa": [],
+          "ns": [
+            "ns-1.awsdns-01.org",
+            "ns-2.awsdns-02.com"
+          ],
+          "provedor_dns": "Amazon Route 53",
+          "ipv6": false,
+          "dnssec": false,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [
+            "selector1"
+          ],
+          "spf_qualificador": null
+        },
+        "http": {
+          "server": "nginx",
+          "x_powered_by": null,
+          "hsts": false,
+          "csp": true,
+          "x_frame_options": false,
+          "x_content_type_options": true,
+          "referrer_policy": false,
+          "alpn": "h2"
+        },
+        "email_tls": [
+          {
+            "mx": "mail.exemplo.example",
+            "starttls": true,
+            "pq_suporta": false,
+            "grupo_negociado": "secp384r1",
+            "versao": "TLSv1.2",
+            "cifra": "ECDHE-RSA-AES256-GCM-SHA384",
+            "erro": null
+          }
+        ]
       }
     },
     {
@@ -207,7 +609,7 @@
       "dns": {
         "ok": true,
         "ips": [
-          "192.0.2.65"
+          "192.0.2.7"
         ]
       },
       "hospedagem": {
@@ -230,8 +632,8 @@
           "chave": "RSA 2048",
           "assinatura": "sha256WithRSAEncryption",
           "hash_assinatura": "SHA256",
-          "valido_ate": "2027-06-17",
-          "dias_restantes": 195,
+          "valido_ate": "2027-07-24",
+          "dias_restantes": 232,
           "verificacao": "ok"
         },
         "assinatura_handshake": "rsa_pkcs1_sha256",
@@ -248,6 +650,141 @@
         "cifra_simetrica": "AES-128-GCM",
         "hash": "SHA256",
         "cifra_tls12": "ECDHE-RSA-AES128-GCM-SHA256"
+      },
+      "localizacao": {
+        "lat": -19.016402,
+        "lon": -40.536341,
+        "endereco": null,
+        "bairro": "CENTRO",
+        "precisao": "bairro"
+      },
+      "validacao": {
+        "status": "provavel",
+        "pontuacao": 30,
+        "evidencias": [
+          {
+            "tipo": "link_portal_oficial",
+            "detalhe": "Link a partir do portal da prefeitura (exemplo)",
+            "peso": 35
+          },
+          {
+            "tipo": "pagina_cita_municipio",
+            "detalhe": "Página cita \"São Gabriel da Palha\" (exemplo)",
+            "peso": 15
+          },
+          {
+            "tipo": "fornecedor_compartilhado",
+            "detalhe": "Hospedado em sistema de fornecedor usado por vários órgãos (exemplo)",
+            "peso": -20
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 38,
+          "emissores": {
+            "DigiCert": 31
+          },
+          "primeiro": "2023-08-15",
+          "ultimo": "2026-11-20",
+          "subdominios": []
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": "Drupal",
+          "cms_versao": "7.98",
+          "bibliotecas": [
+            {
+              "nome": "Bootstrap",
+              "versao": "3.3.7",
+              "desatualizada": true
+            }
+          ],
+          "rastreadores": [
+            "Meta Pixel",
+            "Hotjar"
+          ],
+          "cookies": {
+            "total": 0,
+            "sem_secure": 0,
+            "sem_httponly": 0,
+            "sem_samesite": 0
+          },
+          "conteudo_misto": false,
+          "security_txt": false,
+          "politica_privacidade": true,
+          "banner_cookies": true
+        },
+        "rdap": {
+          "criado": "2023-05-02",
+          "expira": "2027-02-22",
+          "dias_para_expirar": 80,
+          "status": [
+            "active"
+          ],
+          "titular": "pessoa_fisica"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443,
+            2083
+          ],
+          "cves_total": 21,
+          "tags": []
+        },
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2016-04-01",
+          "capturas_aprox": 1419
+        },
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [
+            "exemplo-com.mail.protection.outlook.com"
+          ],
+          "provedor_email": "Microsoft 365",
+          "spf": "v=spf1 include:spf.protection.outlook.com -all",
+          "dmarc": "v=DMARC1; p=quarantine; rua=mailto:dmarc@exemplo.example",
+          "dmarc_politica": "quarantine",
+          "caa": [],
+          "ns": [
+            "ns1-01.azure-dns.com"
+          ],
+          "provedor_dns": "Azure DNS",
+          "ipv6": false,
+          "dnssec": false,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [],
+          "spf_qualificador": "-all"
+        },
+        "http": {
+          "server": "Microsoft-IIS/10.0",
+          "x_powered_by": "ASP.NET",
+          "hsts": true,
+          "csp": false,
+          "x_frame_options": false,
+          "x_content_type_options": true,
+          "referrer_policy": false,
+          "alpn": "h2"
+        },
+        "email_tls": [
+          {
+            "mx": "exemplo-com.mail.protection.outlook.com",
+            "starttls": true,
+            "pq_suporta": false,
+            "grupo_negociado": "X25519",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          }
+        ]
       }
     },
     {
@@ -265,7 +802,7 @@
       "dns": {
         "ok": true,
         "ips": [
-          "192.0.2.113"
+          "192.0.2.56"
         ]
       },
       "hospedagem": {
@@ -278,7 +815,7 @@
         "http_status": 200,
         "url_final": "https://iprevsaogabrieldapalha-es.portaltp.com.br/",
         "http_redireciona_https": true,
-        "hsts": "max-age=15552000"
+        "hsts": null
       },
       "tls": {
         "status": "ok",
@@ -288,8 +825,8 @@
           "chave": "RSA 2048",
           "assinatura": "sha256WithRSAEncryption",
           "hash_assinatura": "SHA256",
-          "valido_ate": "2027-11-03",
-          "dias_restantes": 334,
+          "valido_ate": "2027-10-26",
+          "dias_restantes": 326,
           "verificacao": "ok"
         },
         "assinatura_handshake": "rsa_pkcs1_sha256",
@@ -306,6 +843,150 @@
         "cifra_simetrica": "AES-128-GCM",
         "hash": "SHA256",
         "cifra_tls12": "ECDHE-RSA-AES128-GCM-SHA256"
+      },
+      "localizacao": {
+        "lat": -19.017857,
+        "lon": -40.538231,
+        "endereco": null,
+        "bairro": "CENTRO",
+        "precisao": "bairro"
+      },
+      "validacao": {
+        "status": "provavel",
+        "pontuacao": 30,
+        "evidencias": [
+          {
+            "tipo": "link_portal_oficial",
+            "detalhe": "Link a partir do portal da prefeitura (exemplo)",
+            "peso": 35
+          },
+          {
+            "tipo": "pagina_cita_municipio",
+            "detalhe": "Página cita \"São Gabriel da Palha\" (exemplo)",
+            "peso": 15
+          },
+          {
+            "tipo": "fornecedor_compartilhado",
+            "detalhe": "Hospedado em sistema de fornecedor usado por vários órgãos (exemplo)",
+            "peso": -20
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 8,
+          "emissores": {
+            "Google Trust Services": 7
+          },
+          "primeiro": "2017-07-15",
+          "ultimo": "2026-11-20",
+          "subdominios": []
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": "WordPress",
+          "cms_versao": "6.6.2",
+          "bibliotecas": [
+            {
+              "nome": "Font Awesome",
+              "versao": "4.7.0",
+              "desatualizada": false
+            },
+            {
+              "nome": "Bootstrap",
+              "versao": "3.3.7",
+              "desatualizada": true
+            }
+          ],
+          "rastreadores": [
+            "Meta Pixel"
+          ],
+          "cookies": {
+            "total": 0,
+            "sem_secure": 0,
+            "sem_httponly": 0,
+            "sem_samesite": 0
+          },
+          "conteudo_misto": false,
+          "security_txt": false,
+          "politica_privacidade": true,
+          "banner_cookies": false
+        },
+        "rdap": {
+          "criado": "2017-05-02",
+          "expira": "2027-04-21",
+          "dias_para_expirar": 138,
+          "status": [
+            "active"
+          ],
+          "titular": "desconhecido"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443
+          ],
+          "cves_total": 24,
+          "tags": [
+            "cdn"
+          ]
+        },
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2000-05-01",
+          "capturas_aprox": 2071
+        },
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [
+            "exemplo-com.mail.protection.outlook.com"
+          ],
+          "provedor_email": "Microsoft 365",
+          "spf": "v=spf1 include:spf.protection.outlook.com -all",
+          "dmarc": "v=DMARC1; p=reject; rua=mailto:dmarc@exemplo.example",
+          "dmarc_politica": "reject",
+          "caa": [
+            "0 issue \"letsencrypt.org\""
+          ],
+          "ns": [
+            "ns1-01.azure-dns.com"
+          ],
+          "provedor_dns": "Azure DNS",
+          "ipv6": true,
+          "dnssec": false,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [
+            "default"
+          ],
+          "spf_qualificador": "-all"
+        },
+        "http": {
+          "server": "Microsoft-IIS/10.0",
+          "x_powered_by": "ASP.NET",
+          "hsts": false,
+          "csp": false,
+          "x_frame_options": false,
+          "x_content_type_options": false,
+          "referrer_policy": false,
+          "alpn": "h2"
+        },
+        "email_tls": [
+          {
+            "mx": "exemplo-com.mail.protection.outlook.com",
+            "starttls": true,
+            "pq_suporta": false,
+            "grupo_negociado": "X25519",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          }
+        ]
       }
     },
     {
@@ -324,7 +1005,7 @@
       "dns": {
         "ok": true,
         "ips": [
-          "198.51.100.241"
+          "198.51.100.43"
         ]
       },
       "hospedagem": {
@@ -336,7 +1017,7 @@
         "ok": true,
         "http_status": 200,
         "url_final": "https://orgao-publico-a.example/",
-        "http_redireciona_https": true,
+        "http_redireciona_https": false,
         "hsts": null
       },
       "tls": {
@@ -347,8 +1028,8 @@
           "chave": "RSA 2048",
           "assinatura": "sha256WithRSAEncryption",
           "hash_assinatura": "SHA256",
-          "valido_ate": "2027-09-20",
-          "dias_restantes": 290,
+          "valido_ate": "2027-10-09",
+          "dias_restantes": 309,
           "verificacao": "ok"
         },
         "assinatura_handshake": "rsa_pkcs1_sha256",
@@ -367,6 +1048,148 @@
         "cifra_simetrica": "AES-256-CBC",
         "hash": "SHA1",
         "cifra_tls12": "ECDHE-RSA-AES256-SHA"
+      },
+      "localizacao": {
+        "lat": -19.01921,
+        "lon": -40.534363,
+        "endereco": "Rua Fictícia F (exemplo)",
+        "bairro": "BAIRRO B (EXEMPLO)",
+        "precisao": "rua"
+      },
+      "validacao": {
+        "status": "descartado",
+        "pontuacao": -15,
+        "evidencias": [
+          {
+            "tipo": "dominio_compartilhado",
+            "detalhe": "Mesmo domínio aparece em CNPJs de outros municípios (exemplo)",
+            "peso": -30
+          },
+          {
+            "tipo": "pagina_cita_nome",
+            "detalhe": "Título da página contém a razão social (exemplo)",
+            "peso": 15
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 41,
+          "emissores": {
+            "Sectigo": 33,
+            "DigiCert": 8
+          },
+          "primeiro": "2013-07-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.orgao-publico-a.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": "Drupal",
+          "cms_versao": "7.98",
+          "bibliotecas": [
+            {
+              "nome": "Bootstrap",
+              "versao": "5.3.3",
+              "desatualizada": false
+            }
+          ],
+          "rastreadores": [
+            "Meta Pixel",
+            "Hotjar"
+          ],
+          "cookies": {
+            "total": 6,
+            "sem_secure": 0,
+            "sem_httponly": 0,
+            "sem_samesite": 2
+          },
+          "conteudo_misto": false,
+          "security_txt": false,
+          "politica_privacidade": false,
+          "banner_cookies": false
+        },
+        "rdap": {
+          "criado": "2013-05-02",
+          "expira": "2027-11-02",
+          "dias_para_expirar": 333,
+          "status": [
+            "active"
+          ],
+          "titular": "desconhecido"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443
+          ],
+          "cves_total": 0,
+          "tags": []
+        },
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": null,
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [
+            "mx.a.locaweb.com.br",
+            "mx.b.locaweb.com.br"
+          ],
+          "provedor_email": "Locaweb",
+          "spf": "v=spf1 include:_spf.locaweb.com.br ~all",
+          "dmarc": "v=DMARC1; p=none; rua=mailto:dmarc@exemplo.example",
+          "dmarc_politica": "none",
+          "caa": [],
+          "ns": [
+            "ns1.locaweb.com.br",
+            "ns2.locaweb.com.br"
+          ],
+          "provedor_dns": "Locaweb",
+          "ipv6": false,
+          "dnssec": false,
+          "mta_sts": "v=STSv1; id=20260101",
+          "tls_rpt": "v=TLSRPTv1; rua=mailto:tlsrpt@exemplo.example",
+          "dkim_seletores": [
+            "google"
+          ],
+          "spf_qualificador": "~all"
+        },
+        "http": {
+          "server": "Apache",
+          "x_powered_by": "PHP/7.4.33",
+          "hsts": false,
+          "csp": true,
+          "x_frame_options": false,
+          "x_content_type_options": false,
+          "referrer_policy": false,
+          "alpn": "http/1.1"
+        },
+        "email_tls": [
+          {
+            "mx": "mx.a.locaweb.com.br",
+            "starttls": true,
+            "pq_suporta": false,
+            "grupo_negociado": "secp256r1",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          },
+          {
+            "mx": "mx.b.locaweb.com.br",
+            "starttls": null,
+            "pq_suporta": null,
+            "grupo_negociado": null,
+            "versao": null,
+            "cifra": null,
+            "erro": "timeout na porta 25 (porta 25 bloqueada na rede de medição?)"
+          }
+        ]
       }
     },
     {
@@ -384,7 +1207,7 @@
       "dns": {
         "ok": true,
         "ips": [
-          "203.0.113.163"
+          "203.0.113.32"
         ]
       },
       "hospedagem": {
@@ -397,7 +1220,7 @@
         "http_status": 200,
         "url_final": "https://orgao-publico-b.example/",
         "http_redireciona_https": true,
-        "hsts": "max-age=31536000"
+        "hsts": "max-age=15552000"
       },
       "tls": {
         "status": "ok",
@@ -407,8 +1230,8 @@
           "chave": "RSA 2048",
           "assinatura": "sha256WithRSAEncryption",
           "hash_assinatura": "SHA256",
-          "valido_ate": "2027-01-06",
-          "dias_restantes": 33,
+          "valido_ate": "2027-01-27",
+          "dias_restantes": 54,
           "verificacao": "ok"
         },
         "assinatura_handshake": "rsa_pss_rsae_sha256",
@@ -426,6 +1249,120 @@
         "cifra_simetrica": "AES-256-GCM",
         "hash": "SHA384",
         "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      },
+      "localizacao": {
+        "lat": -19.017755,
+        "lon": -40.535107,
+        "endereco": "Rua Fictícia G (exemplo)",
+        "bairro": "BAIRRO B (EXEMPLO)",
+        "precisao": "rua"
+      },
+      "validacao": {
+        "status": "provavel",
+        "pontuacao": 30,
+        "evidencias": [
+          {
+            "tipo": "pagina_cita_municipio",
+            "detalhe": "Página cita \"São Gabriel da Palha\" (exemplo)",
+            "peso": 15
+          },
+          {
+            "tipo": "pagina_cita_nome",
+            "detalhe": "Título da página contém a razão social (exemplo)",
+            "peso": 15
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 39,
+          "emissores": {
+            "Amazon": 32
+          },
+          "primeiro": "2008-05-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.orgao-publico-b.example",
+            "mail.orgao-publico-b.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": null,
+          "cms_versao": null,
+          "bibliotecas": [
+            {
+              "nome": "jQuery",
+              "versao": "1.12.4",
+              "desatualizada": true
+            }
+          ],
+          "rastreadores": [
+            "Google Analytics",
+            "Meta Pixel"
+          ],
+          "cookies": {
+            "total": 0,
+            "sem_secure": 0,
+            "sem_httponly": 0,
+            "sem_samesite": 0
+          },
+          "conteudo_misto": false,
+          "security_txt": false,
+          "politica_privacidade": false,
+          "banner_cookies": false
+        },
+        "rdap": {
+          "criado": "2008-05-02",
+          "expira": "2027-09-21",
+          "dias_para_expirar": 291,
+          "status": [
+            "active"
+          ],
+          "titular": "pessoa_fisica"
+        },
+        "internetdb": null,
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2001-07-01",
+          "capturas_aprox": 1626
+        },
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [],
+          "provedor_email": null,
+          "spf": null,
+          "dmarc": null,
+          "dmarc_politica": null,
+          "caa": [],
+          "ns": [
+            "ns1.hostgator.com.br",
+            "ns2.hostgator.com.br"
+          ],
+          "provedor_dns": "HostGator",
+          "ipv6": false,
+          "dnssec": false,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [],
+          "spf_qualificador": null
+        },
+        "http": {
+          "server": "Apache",
+          "x_powered_by": null,
+          "hsts": true,
+          "csp": false,
+          "x_frame_options": false,
+          "x_content_type_options": true,
+          "referrer_policy": false,
+          "alpn": "h2"
+        },
+        "email_tls": []
       }
     },
     {
@@ -444,7 +1381,7 @@
       "dns": {
         "ok": true,
         "ips": [
-          "192.0.2.193"
+          "192.0.2.113"
         ]
       },
       "hospedagem": {
@@ -475,6 +1412,121 @@
         "cifra_tls12": null,
         "assinatura_handshake": null,
         "certificado": null
+      },
+      "localizacao": null,
+      "validacao": {
+        "status": "provavel",
+        "pontuacao": 40,
+        "evidencias": [
+          {
+            "tipo": "email_cnpj",
+            "detalhe": "E-mail do cadastro CNPJ usa este domínio (exemplo)",
+            "peso": 25
+          },
+          {
+            "tipo": "pagina_cita_municipio",
+            "detalhe": "Página cita \"São Gabriel da Palha\" (exemplo)",
+            "peso": 15
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 23,
+          "emissores": {
+            "Let's Encrypt": 19,
+            "Sectigo": 4
+          },
+          "primeiro": "2010-01-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.orgao-publico-c.example",
+            "mail.orgao-publico-c.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": "Joomla",
+          "cms_versao": "3.10.12",
+          "bibliotecas": [
+            {
+              "nome": "jQuery",
+              "versao": "3.7.1",
+              "desatualizada": false
+            }
+          ],
+          "rastreadores": [],
+          "cookies": {
+            "total": 8,
+            "sem_secure": 4,
+            "sem_httponly": 8,
+            "sem_samesite": 5
+          },
+          "conteudo_misto": true,
+          "security_txt": false,
+          "politica_privacidade": false,
+          "banner_cookies": false
+        },
+        "rdap": {
+          "criado": "2010-05-02",
+          "expira": "2027-12-16",
+          "dias_para_expirar": 377,
+          "status": [
+            "active"
+          ],
+          "titular": "pessoa_fisica"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443,
+            22
+          ],
+          "cves_total": 21,
+          "tags": []
+        },
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2018-08-01",
+          "capturas_aprox": 1000
+        },
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [],
+          "provedor_email": null,
+          "spf": null,
+          "dmarc": null,
+          "dmarc_politica": null,
+          "caa": [
+            "0 issue \"letsencrypt.org\""
+          ],
+          "ns": [
+            "ns1.provedor-a.example"
+          ],
+          "provedor_dns": "Provedor regional A (exemplo)",
+          "ipv6": false,
+          "dnssec": true,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [],
+          "spf_qualificador": null
+        },
+        "http": {
+          "server": "Apache/2.4.29 (Ubuntu)",
+          "x_powered_by": "PHP/5.6.40",
+          "hsts": false,
+          "csp": false,
+          "x_frame_options": false,
+          "x_content_type_options": false,
+          "referrer_policy": false,
+          "alpn": "http/1.1"
+        },
+        "email_tls": []
       }
     },
     {
@@ -492,8 +1544,8 @@
       "dns": {
         "ok": true,
         "ips": [
-          "192.0.2.130",
-          "192.0.2.1"
+          "192.0.2.24",
+          "192.0.2.83"
         ]
       },
       "hospedagem": {
@@ -506,7 +1558,7 @@
         "http_status": 200,
         "url_final": "https://orgao-publico-d.example/",
         "http_redireciona_https": true,
-        "hsts": "max-age=31536000; includeSubDomains"
+        "hsts": null
       },
       "tls": {
         "status": "ok",
@@ -516,8 +1568,8 @@
           "chave": "EC P-256",
           "assinatura": "ecdsa-with-SHA256",
           "hash_assinatura": "SHA256",
-          "valido_ate": "2027-01-11",
-          "dias_restantes": 38,
+          "valido_ate": "2027-01-07",
+          "dias_restantes": 34,
           "verificacao": "ok"
         },
         "assinatura_handshake": "ecdsa_secp256r1_sha256",
@@ -537,6 +1589,151 @@
         "cifra_simetrica": "AES-128-GCM",
         "hash": "SHA256",
         "cifra_tls12": "ECDHE-ECDSA-AES256-GCM-SHA384"
+      },
+      "localizacao": {
+        "lat": -19.02264,
+        "lon": -40.525835,
+        "endereco": "Rua Fictícia I, 66 (exemplo)",
+        "bairro": "CENTRO",
+        "precisao": "endereco"
+      },
+      "validacao": {
+        "status": "provavel",
+        "pontuacao": 30,
+        "evidencias": [
+          {
+            "tipo": "pagina_cita_municipio",
+            "detalhe": "Página cita \"São Gabriel da Palha\" (exemplo)",
+            "peso": 15
+          },
+          {
+            "tipo": "pagina_cita_nome",
+            "detalhe": "Título da página contém a razão social (exemplo)",
+            "peso": 15
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 11,
+          "emissores": {
+            "GlobalSign": 9
+          },
+          "primeiro": "2024-08-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.orgao-publico-d.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": null,
+          "cms_versao": null,
+          "bibliotecas": [
+            {
+              "nome": "jQuery UI",
+              "versao": "1.12.1",
+              "desatualizada": true
+            }
+          ],
+          "rastreadores": [],
+          "cookies": {
+            "total": 0,
+            "sem_secure": 0,
+            "sem_httponly": 0,
+            "sem_samesite": 0
+          },
+          "conteudo_misto": false,
+          "security_txt": false,
+          "politica_privacidade": false,
+          "banner_cookies": false
+        },
+        "rdap": {
+          "criado": "2024-05-02",
+          "expira": "2027-06-03",
+          "dias_para_expirar": 181,
+          "status": [
+            "active"
+          ],
+          "titular": "desconhecido"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443,
+            25,
+            110
+          ],
+          "cves_total": 0,
+          "tags": [
+            "cdn"
+          ]
+        },
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2024-09-01",
+          "capturas_aprox": 1645
+        },
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com"
+          ],
+          "provedor_email": "Google Workspace",
+          "spf": "v=spf1 include:_spf.google.com ~all",
+          "dmarc": "v=DMARC1; p=quarantine; rua=mailto:dmarc@exemplo.example",
+          "dmarc_politica": "quarantine",
+          "caa": [],
+          "ns": [
+            "ada.ns.cloudflare.com",
+            "bob.ns.cloudflare.com"
+          ],
+          "provedor_dns": "Cloudflare",
+          "ipv6": true,
+          "dnssec": false,
+          "mta_sts": "v=STSv1; id=20260101",
+          "tls_rpt": null,
+          "dkim_seletores": [
+            "default"
+          ],
+          "spf_qualificador": "~all"
+        },
+        "http": {
+          "server": "cloudflare",
+          "x_powered_by": null,
+          "hsts": false,
+          "csp": false,
+          "x_frame_options": true,
+          "x_content_type_options": true,
+          "referrer_policy": false,
+          "alpn": "http/1.1"
+        },
+        "email_tls": [
+          {
+            "mx": "aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          },
+          {
+            "mx": "alt1.aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          }
+        ]
       }
     },
     {
@@ -554,7 +1751,7 @@
       "dns": {
         "ok": true,
         "ips": [
-          "198.51.100.176"
+          "198.51.100.8"
         ]
       },
       "hospedagem": {
@@ -585,6 +1782,114 @@
         "cifra_tls12": null,
         "assinatura_handshake": null,
         "certificado": null
+      },
+      "localizacao": {
+        "lat": -19.017319,
+        "lon": -40.536059,
+        "endereco": "Rua Fictícia J, 73 (exemplo)",
+        "bairro": "BAIRRO A (EXEMPLO)",
+        "precisao": "endereco"
+      },
+      "validacao": {
+        "status": "confirmado",
+        "pontuacao": 70,
+        "evidencias": [
+          {
+            "tipo": "email_cnpj",
+            "detalhe": "E-mail do cadastro CNPJ usa este domínio (exemplo)",
+            "peso": 25
+          },
+          {
+            "tipo": "pagina_cita_cnpj",
+            "detalhe": "Rodapé da página inicial cita o CNPJ (exemplo)",
+            "peso": 30
+          },
+          {
+            "tipo": "pagina_cita_municipio",
+            "detalhe": "Página cita \"São Gabriel da Palha\" (exemplo)",
+            "peso": 15
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 6,
+          "emissores": {
+            "Amazon": 5
+          },
+          "primeiro": "2022-02-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.orgao-publico-e.example"
+          ]
+        },
+        "pagina": null,
+        "rdap": {
+          "criado": "2022-05-02",
+          "expira": "2028-07-23",
+          "dias_para_expirar": 597,
+          "status": [
+            "active"
+          ],
+          "titular": "pessoa_juridica"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443,
+            3306,
+            8080
+          ],
+          "cves_total": 15,
+          "tags": []
+        },
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2023-01-01",
+          "capturas_aprox": 1921
+        },
+        "erros": [
+          "wayback: tempo esgotado (exemplo)"
+        ]
+      },
+      "passivo": {
+        "dns": {
+          "mx": [
+            "mail.exemplo.example"
+          ],
+          "provedor_email": "próprio",
+          "spf": null,
+          "dmarc": "v=DMARC1; p=quarantine; rua=mailto:dmarc@exemplo.example",
+          "dmarc_politica": "quarantine",
+          "caa": [
+            "0 issue \"letsencrypt.org\""
+          ],
+          "ns": [
+            "ns1.provedor-a.example"
+          ],
+          "provedor_dns": "Provedor regional A (exemplo)",
+          "ipv6": false,
+          "dnssec": false,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [],
+          "spf_qualificador": null
+        },
+        "http": null,
+        "email_tls": [
+          {
+            "mx": "mail.exemplo.example",
+            "starttls": false,
+            "pq_suporta": null,
+            "grupo_negociado": null,
+            "versao": null,
+            "cifra": null,
+            "erro": null
+          }
+        ]
       }
     },
     {
@@ -602,7 +1907,7 @@
       "dns": {
         "ok": true,
         "ips": [
-          "192.0.2.214"
+          "192.0.2.12"
         ]
       },
       "hospedagem": {
@@ -644,6 +1949,140 @@
         "cifra_simetrica": "AES-256-GCM",
         "hash": "SHA384",
         "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      },
+      "localizacao": {
+        "lat": -19.021846,
+        "lon": -40.540943,
+        "endereco": "Rua Fictícia K (exemplo)",
+        "bairro": "BAIRRO C (EXEMPLO)",
+        "precisao": "rua"
+      },
+      "validacao": {
+        "status": "nao_confirmado",
+        "pontuacao": 15,
+        "evidencias": [
+          {
+            "tipo": "pagina_cita_nome",
+            "detalhe": "Título da página contém a razão social (exemplo)",
+            "peso": 15
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 11,
+          "emissores": {
+            "Let's Encrypt": 9,
+            "Sectigo": 2
+          },
+          "primeiro": "2008-08-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.orgao-publico-f.example",
+            "mail.orgao-publico-f.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": "Drupal",
+          "cms_versao": "7.98",
+          "bibliotecas": [
+            {
+              "nome": "jQuery",
+              "versao": "1.12.4",
+              "desatualizada": true
+            },
+            {
+              "nome": "jQuery",
+              "versao": "1.12.4",
+              "desatualizada": true
+            }
+          ],
+          "rastreadores": [
+            "Google Tag Manager",
+            "Hotjar"
+          ],
+          "cookies": {
+            "total": 6,
+            "sem_secure": 1,
+            "sem_httponly": 6,
+            "sem_samesite": 6
+          },
+          "conteudo_misto": false,
+          "security_txt": false,
+          "politica_privacidade": false,
+          "banner_cookies": false
+        },
+        "rdap": {
+          "criado": "2008-05-02",
+          "expira": "2026-11-25",
+          "dias_para_expirar": -9,
+          "status": [
+            "active",
+            "pending delete"
+          ],
+          "titular": "pessoa_fisica"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443
+          ],
+          "cves_total": 0,
+          "tags": []
+        },
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2010-02-01",
+          "capturas_aprox": 2684
+        },
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [
+            "mail.exemplo.example"
+          ],
+          "provedor_email": "próprio",
+          "spf": "v=spf1 mx a ?all",
+          "dmarc": null,
+          "dmarc_politica": null,
+          "caa": [],
+          "ns": [
+            "ns1.provedor-a.example"
+          ],
+          "provedor_dns": "Provedor regional A (exemplo)",
+          "ipv6": false,
+          "dnssec": false,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [],
+          "spf_qualificador": "?all"
+        },
+        "http": {
+          "server": "Apache/2.4.29 (Ubuntu)",
+          "x_powered_by": "PHP/5.6.40",
+          "hsts": false,
+          "csp": false,
+          "x_frame_options": false,
+          "x_content_type_options": false,
+          "referrer_policy": false,
+          "alpn": "http/1.1"
+        },
+        "email_tls": [
+          {
+            "mx": "mail.exemplo.example",
+            "starttls": false,
+            "pq_suporta": null,
+            "grupo_negociado": null,
+            "versao": null,
+            "cifra": null,
+            "erro": null
+          }
+        ]
       }
     },
     {
@@ -690,7 +2129,37 @@
         "cifra_tls12": null,
         "assinatura_handshake": null,
         "certificado": null
-      }
+      },
+      "localizacao": {
+        "lat": -19.0186,
+        "lon": -40.5365,
+        "endereco": null,
+        "bairro": null,
+        "precisao": "municipio"
+      },
+      "validacao": {
+        "status": "descartado",
+        "pontuacao": -30,
+        "evidencias": [
+          {
+            "tipo": "dominio_compartilhado",
+            "detalhe": "Mesmo domínio aparece em CNPJs de outros municípios (exemplo)",
+            "peso": -30
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": null,
+        "pagina": null,
+        "rdap": null,
+        "internetdb": null,
+        "reputacao": null,
+        "wayback": null,
+        "erros": [
+          "sem DNS: enriquecimento pulado"
+        ]
+      },
+      "passivo": null
     },
     {
       "dominio": "orgao-publico-h.example",
@@ -707,7 +2176,7 @@
       "dns": {
         "ok": true,
         "ips": [
-          "203.0.113.107"
+          "203.0.113.14"
         ]
       },
       "hospedagem": {
@@ -720,7 +2189,7 @@
         "http_status": 200,
         "url_final": "https://orgao-publico-h.example/",
         "http_redireciona_https": true,
-        "hsts": null
+        "hsts": "max-age=15552000"
       },
       "tls": {
         "status": "ok",
@@ -730,8 +2199,8 @@
           "chave": "EC P-256",
           "assinatura": "ecdsa-with-SHA384",
           "hash_assinatura": "SHA384",
-          "valido_ate": "2027-02-11",
-          "dias_restantes": 69,
+          "valido_ate": "2027-01-10",
+          "dias_restantes": 37,
           "verificacao": "ok"
         },
         "assinatura_handshake": "ecdsa_secp256r1_sha256",
@@ -753,6 +2222,160 @@
         "cifra_simetrica": "AES-256-GCM",
         "hash": "SHA384",
         "cifra_tls12": "ECDHE-ECDSA-AES256-GCM-SHA384"
+      },
+      "localizacao": {
+        "lat": -19.026202,
+        "lon": -40.531172,
+        "endereco": null,
+        "bairro": "BAIRRO C (EXEMPLO)",
+        "precisao": "bairro"
+      },
+      "validacao": {
+        "status": "confirmado",
+        "pontuacao": 70,
+        "evidencias": [
+          {
+            "tipo": "email_cnpj",
+            "detalhe": "E-mail do cadastro CNPJ usa este domínio (exemplo)",
+            "peso": 25
+          },
+          {
+            "tipo": "pagina_cita_cnpj",
+            "detalhe": "Rodapé da página inicial cita o CNPJ (exemplo)",
+            "peso": 30
+          },
+          {
+            "tipo": "pagina_cita_municipio",
+            "detalhe": "Página cita \"São Gabriel da Palha\" (exemplo)",
+            "peso": 15
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 13,
+          "emissores": {
+            "GlobalSign": 11
+          },
+          "primeiro": "2018-03-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.orgao-publico-h.example",
+            "mail.orgao-publico-h.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": null,
+          "cms_versao": null,
+          "bibliotecas": [
+            {
+              "nome": "jQuery UI",
+              "versao": "1.12.1",
+              "desatualizada": true
+            },
+            {
+              "nome": "Font Awesome",
+              "versao": "4.7.0",
+              "desatualizada": false
+            }
+          ],
+          "rastreadores": [
+            "Meta Pixel",
+            "Hotjar"
+          ],
+          "cookies": {
+            "total": 3,
+            "sem_secure": 1,
+            "sem_httponly": 0,
+            "sem_samesite": 1
+          },
+          "conteudo_misto": true,
+          "security_txt": false,
+          "politica_privacidade": false,
+          "banner_cookies": true
+        },
+        "rdap": {
+          "criado": "2018-05-02",
+          "expira": "2028-03-07",
+          "dias_para_expirar": 459,
+          "status": [
+            "active"
+          ],
+          "titular": "pessoa_juridica"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443
+          ],
+          "cves_total": 0,
+          "tags": []
+        },
+        "reputacao": {
+          "listado": true,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2023-04-01",
+          "capturas_aprox": 82
+        },
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com"
+          ],
+          "provedor_email": "Google Workspace",
+          "spf": "v=spf1 include:_spf.google.com ~all",
+          "dmarc": "v=DMARC1; p=none; rua=mailto:dmarc@exemplo.example",
+          "dmarc_politica": "none",
+          "caa": [],
+          "ns": [
+            "ns-cloud-a1.googledomains.com"
+          ],
+          "provedor_dns": "Google Cloud DNS",
+          "ipv6": true,
+          "dnssec": false,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [
+            "k1"
+          ],
+          "spf_qualificador": "~all"
+        },
+        "http": {
+          "server": "Google Frontend",
+          "x_powered_by": null,
+          "hsts": true,
+          "csp": false,
+          "x_frame_options": true,
+          "x_content_type_options": true,
+          "referrer_policy": false,
+          "alpn": "h2"
+        },
+        "email_tls": [
+          {
+            "mx": "aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          },
+          {
+            "mx": "alt1.aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          }
+        ]
       }
     },
     {
@@ -770,7 +2393,7 @@
       "dns": {
         "ok": true,
         "ips": [
-          "198.51.100.73"
+          "198.51.100.6"
         ]
       },
       "hospedagem": {
@@ -783,7 +2406,7 @@
         "http_status": 200,
         "url_final": "https://orgao-publico-i.example/",
         "http_redireciona_https": true,
-        "hsts": "max-age=31536000; includeSubDomains"
+        "hsts": null
       },
       "tls": {
         "status": "ok",
@@ -793,8 +2416,8 @@
           "chave": "RSA 2048",
           "assinatura": "sha256WithRSAEncryption",
           "hash_assinatura": "SHA256",
-          "valido_ate": "2027-11-18",
-          "dias_restantes": 349,
+          "valido_ate": "2027-09-29",
+          "dias_restantes": 299,
           "verificacao": "ok"
         },
         "assinatura_handshake": "rsa_pss_rsae_sha256",
@@ -812,6 +2435,146 @@
         "cifra_simetrica": "AES-128-GCM",
         "hash": "SHA256",
         "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      },
+      "localizacao": {
+        "lat": -19.020998,
+        "lon": -40.534801,
+        "endereco": "Rua Fictícia N, 101 (exemplo)",
+        "bairro": "BAIRRO C (EXEMPLO)",
+        "precisao": "endereco"
+      },
+      "validacao": {
+        "status": "nao_confirmado",
+        "pontuacao": 25,
+        "evidencias": [
+          {
+            "tipo": "email_cnpj",
+            "detalhe": "E-mail do cadastro CNPJ usa este domínio (exemplo)",
+            "peso": 25
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 9,
+          "emissores": {
+            "Sectigo": 8
+          },
+          "primeiro": "2020-09-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.orgao-publico-i.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": "Drupal",
+          "cms_versao": "7.98",
+          "bibliotecas": [
+            {
+              "nome": "Bootstrap",
+              "versao": "5.3.3",
+              "desatualizada": false
+            }
+          ],
+          "rastreadores": [
+            "Google Tag Manager",
+            "YouTube (incorporado)"
+          ],
+          "cookies": {
+            "total": 3,
+            "sem_secure": 2,
+            "sem_httponly": 1,
+            "sem_samesite": 0
+          },
+          "conteudo_misto": false,
+          "security_txt": false,
+          "politica_privacidade": true,
+          "banner_cookies": false
+        },
+        "rdap": {
+          "criado": "2020-05-02",
+          "expira": "2028-05-07",
+          "dias_para_expirar": 520,
+          "status": [
+            "active"
+          ],
+          "titular": "pessoa_juridica"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443,
+            25
+          ],
+          "cves_total": 0,
+          "tags": []
+        },
+        "reputacao": {
+          "listado": true,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "1999-05-01",
+          "capturas_aprox": 1674
+        },
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com"
+          ],
+          "provedor_email": "Google Workspace",
+          "spf": "v=spf1 include:_spf.google.com ~all",
+          "dmarc": "v=DMARC1; p=quarantine; rua=mailto:dmarc@exemplo.example",
+          "dmarc_politica": "quarantine",
+          "caa": [
+            "0 issue \"letsencrypt.org\""
+          ],
+          "ns": [
+            "ns-1.awsdns-01.org",
+            "ns-2.awsdns-02.com"
+          ],
+          "provedor_dns": "Amazon Route 53",
+          "ipv6": false,
+          "dnssec": false,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [],
+          "spf_qualificador": "~all"
+        },
+        "http": {
+          "server": null,
+          "x_powered_by": null,
+          "hsts": false,
+          "csp": false,
+          "x_frame_options": true,
+          "x_content_type_options": true,
+          "referrer_policy": false,
+          "alpn": "h2"
+        },
+        "email_tls": [
+          {
+            "mx": "aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          },
+          {
+            "mx": "alt1.aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          }
+        ]
       }
     },
     {
@@ -830,7 +2593,7 @@
       "dns": {
         "ok": true,
         "ips": [
-          "198.51.100.235"
+          "198.51.100.96"
         ]
       },
       "hospedagem": {
@@ -843,7 +2606,7 @@
         "http_status": 200,
         "url_final": "https://orgao-publico-j.example/",
         "http_redireciona_https": true,
-        "hsts": "max-age=31536000"
+        "hsts": null
       },
       "tls": {
         "status": "ok",
@@ -853,8 +2616,8 @@
           "chave": "RSA 4096",
           "assinatura": "sha256WithRSAEncryption",
           "hash_assinatura": "SHA256",
-          "valido_ate": "2027-04-28",
-          "dias_restantes": 145,
+          "valido_ate": "2027-06-23",
+          "dias_restantes": 201,
           "verificacao": "ok"
         },
         "assinatura_handshake": "rsa_pss_rsae_sha256",
@@ -876,6 +2639,152 @@
         "cifra_simetrica": "AES-256-GCM",
         "hash": "SHA384",
         "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      },
+      "localizacao": {
+        "lat": -19.015074,
+        "lon": -40.530923,
+        "endereco": null,
+        "bairro": "BAIRRO A (EXEMPLO)",
+        "precisao": "bairro"
+      },
+      "validacao": {
+        "status": "confirmado",
+        "pontuacao": 70,
+        "evidencias": [
+          {
+            "tipo": "email_cnpj",
+            "detalhe": "E-mail do cadastro CNPJ usa este domínio (exemplo)",
+            "peso": 25
+          },
+          {
+            "tipo": "pagina_cita_cnpj",
+            "detalhe": "Rodapé da página inicial cita o CNPJ (exemplo)",
+            "peso": 30
+          },
+          {
+            "tipo": "pagina_cita_municipio",
+            "detalhe": "Página cita \"São Gabriel da Palha\" (exemplo)",
+            "peso": 15
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 15,
+          "emissores": {
+            "DigiCert": 12
+          },
+          "primeiro": "2022-03-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.orgao-publico-j.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": null,
+          "cms_versao": null,
+          "bibliotecas": [
+            {
+              "nome": "Bootstrap",
+              "versao": "3.3.7",
+              "desatualizada": true
+            },
+            {
+              "nome": "Font Awesome",
+              "versao": "4.7.0",
+              "desatualizada": false
+            }
+          ],
+          "rastreadores": [
+            "Google Analytics",
+            "Google Tag Manager"
+          ],
+          "cookies": {
+            "total": 0,
+            "sem_secure": 0,
+            "sem_httponly": 0,
+            "sem_samesite": 0
+          },
+          "conteudo_misto": false,
+          "security_txt": false,
+          "politica_privacidade": true,
+          "banner_cookies": false
+        },
+        "rdap": {
+          "criado": "2022-05-02",
+          "expira": "2027-05-02",
+          "dias_para_expirar": 149,
+          "status": [
+            "active"
+          ],
+          "titular": "pessoa_juridica"
+        },
+        "internetdb": null,
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2016-06-01",
+          "capturas_aprox": 2809
+        },
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com"
+          ],
+          "provedor_email": "Google Workspace",
+          "spf": "v=spf1 include:_spf.google.com ~all",
+          "dmarc": "v=DMARC1; p=none; rua=mailto:dmarc@exemplo.example",
+          "dmarc_politica": "none",
+          "caa": [],
+          "ns": [
+            "ns1.provedor-a.example"
+          ],
+          "provedor_dns": "Provedor regional A (exemplo)",
+          "ipv6": false,
+          "dnssec": true,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [
+            "selector1"
+          ],
+          "spf_qualificador": "~all"
+        },
+        "http": {
+          "server": "nginx/1.18.0",
+          "x_powered_by": "PHP/7.2.34",
+          "hsts": false,
+          "csp": true,
+          "x_frame_options": false,
+          "x_content_type_options": false,
+          "referrer_policy": false,
+          "alpn": "http/1.1"
+        },
+        "email_tls": [
+          {
+            "mx": "aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          },
+          {
+            "mx": "alt1.aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          }
+        ]
       }
     },
     {
@@ -894,7 +2803,7 @@
       "dns": {
         "ok": true,
         "ips": [
-          "198.51.100.147"
+          "198.51.100.181"
         ]
       },
       "hospedagem": {
@@ -907,7 +2816,7 @@
         "http_status": 200,
         "url_final": "https://orgao-publico-k.example/",
         "http_redireciona_https": true,
-        "hsts": null
+        "hsts": "max-age=31536000; includeSubDomains"
       },
       "tls": {
         "status": "ok",
@@ -917,8 +2826,8 @@
           "chave": "RSA 2048",
           "assinatura": "sha256WithRSAEncryption",
           "hash_assinatura": "SHA256",
-          "valido_ate": "2027-10-03",
-          "dias_restantes": 303,
+          "valido_ate": "2027-07-04",
+          "dias_restantes": 212,
           "verificacao": "ok"
         },
         "assinatura_handshake": "rsa_pss_rsae_sha256",
@@ -936,6 +2845,127 @@
         "cifra_simetrica": "AES-256-GCM",
         "hash": "SHA384",
         "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      },
+      "localizacao": {
+        "lat": -19.013246,
+        "lon": -40.523924,
+        "endereco": null,
+        "bairro": "CENTRO",
+        "precisao": "bairro"
+      },
+      "validacao": {
+        "status": "provavel",
+        "pontuacao": 40,
+        "evidencias": [
+          {
+            "tipo": "email_cnpj",
+            "detalhe": "E-mail do cadastro CNPJ usa este domínio (exemplo)",
+            "peso": 25
+          },
+          {
+            "tipo": "pagina_cita_municipio",
+            "detalhe": "Página cita \"São Gabriel da Palha\" (exemplo)",
+            "peso": 15
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 4,
+          "emissores": {
+            "Let's Encrypt": 4,
+            "Google Trust Services": 1
+          },
+          "primeiro": "2020-04-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.orgao-publico-k.example",
+            "mail.orgao-publico-k.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": null,
+          "cms_versao": null,
+          "bibliotecas": [
+            {
+              "nome": "jQuery",
+              "versao": "3.7.1",
+              "desatualizada": false
+            }
+          ],
+          "rastreadores": [
+            "Meta Pixel"
+          ],
+          "cookies": {
+            "total": 5,
+            "sem_secure": 3,
+            "sem_httponly": 1,
+            "sem_samesite": 0
+          },
+          "conteudo_misto": true,
+          "security_txt": false,
+          "politica_privacidade": false,
+          "banner_cookies": false
+        },
+        "rdap": {
+          "criado": "2020-05-02",
+          "expira": "2026-11-19",
+          "dias_para_expirar": -15,
+          "status": [
+            "active",
+            "pending delete"
+          ],
+          "titular": "pessoa_juridica"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443
+          ],
+          "cves_total": 0,
+          "tags": []
+        },
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2018-07-01",
+          "capturas_aprox": 1636
+        },
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [],
+          "provedor_email": null,
+          "spf": null,
+          "dmarc": null,
+          "dmarc_politica": null,
+          "caa": [],
+          "ns": [
+            "ns1.provedor-a.example"
+          ],
+          "provedor_dns": "Provedor regional A (exemplo)",
+          "ipv6": false,
+          "dnssec": false,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [],
+          "spf_qualificador": null
+        },
+        "http": {
+          "server": null,
+          "x_powered_by": "PHP/7.2.34",
+          "hsts": true,
+          "csp": false,
+          "x_frame_options": false,
+          "x_content_type_options": false,
+          "referrer_policy": false,
+          "alpn": "http/1.1"
+        },
+        "email_tls": []
       }
     },
     {
@@ -954,8 +2984,8 @@
       "dns": {
         "ok": true,
         "ips": [
-          "192.0.2.23",
-          "192.0.2.68"
+          "192.0.2.76",
+          "192.0.2.87"
         ]
       },
       "hospedagem": {
@@ -968,7 +2998,7 @@
         "http_status": 200,
         "url_final": "https://orgao-publico-l.example/",
         "http_redireciona_https": false,
-        "hsts": "max-age=15552000"
+        "hsts": "max-age=31536000; includeSubDomains"
       },
       "tls": {
         "status": "ok",
@@ -978,8 +3008,8 @@
           "chave": "RSA 2048",
           "assinatura": "sha256WithRSAEncryption",
           "hash_assinatura": "SHA256",
-          "valido_ate": "2027-08-31",
-          "dias_restantes": 270,
+          "valido_ate": "2027-08-05",
+          "dias_restantes": 244,
           "verificacao": "ok"
         },
         "assinatura_handshake": "rsa_pss_rsae_sha256",
@@ -999,6 +3029,155 @@
         "cifra_simetrica": "AES-256-GCM",
         "hash": "SHA384",
         "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      },
+      "localizacao": {
+        "lat": -19.027547,
+        "lon": -40.52812,
+        "endereco": "Rua Fictícia Q, 122 (exemplo)",
+        "bairro": "BAIRRO C (EXEMPLO)",
+        "precisao": "endereco"
+      },
+      "validacao": {
+        "status": "provavel",
+        "pontuacao": 40,
+        "evidencias": [
+          {
+            "tipo": "email_cnpj",
+            "detalhe": "E-mail do cadastro CNPJ usa este domínio (exemplo)",
+            "peso": 25
+          },
+          {
+            "tipo": "pagina_cita_municipio",
+            "detalhe": "Página cita \"São Gabriel da Palha\" (exemplo)",
+            "peso": 15
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 27,
+          "emissores": {
+            "GlobalSign": 22
+          },
+          "primeiro": "2014-05-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.orgao-publico-l.example",
+            "mail.orgao-publico-l.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": "Drupal",
+          "cms_versao": "7.98",
+          "bibliotecas": [
+            {
+              "nome": "Bootstrap",
+              "versao": "3.3.7",
+              "desatualizada": true
+            }
+          ],
+          "rastreadores": [
+            "Google Analytics",
+            "Google Tag Manager",
+            "Meta Pixel",
+            "Hotjar"
+          ],
+          "cookies": {
+            "total": 4,
+            "sem_secure": 0,
+            "sem_httponly": 3,
+            "sem_samesite": 1
+          },
+          "conteudo_misto": false,
+          "security_txt": false,
+          "politica_privacidade": false,
+          "banner_cookies": false
+        },
+        "rdap": {
+          "criado": "2014-05-02",
+          "expira": "2028-06-01",
+          "dias_para_expirar": 545,
+          "status": [
+            "active"
+          ],
+          "titular": "pessoa_fisica"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443,
+            22,
+            3306
+          ],
+          "cves_total": 0,
+          "tags": []
+        },
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2016-08-01",
+          "capturas_aprox": 441
+        },
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com"
+          ],
+          "provedor_email": "Google Workspace",
+          "spf": "v=spf1 include:_spf.google.com ~all",
+          "dmarc": "v=DMARC1; p=quarantine; rua=mailto:dmarc@exemplo.example",
+          "dmarc_politica": "quarantine",
+          "caa": [],
+          "ns": [
+            "ada.ns.cloudflare.com",
+            "bob.ns.cloudflare.com"
+          ],
+          "provedor_dns": "Cloudflare",
+          "ipv6": true,
+          "dnssec": false,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [
+            "google"
+          ],
+          "spf_qualificador": "~all"
+        },
+        "http": {
+          "server": "cloudflare",
+          "x_powered_by": null,
+          "hsts": true,
+          "csp": false,
+          "x_frame_options": true,
+          "x_content_type_options": true,
+          "referrer_policy": false,
+          "alpn": "h2"
+        },
+        "email_tls": [
+          {
+            "mx": "aspmx.l.google.com",
+            "starttls": null,
+            "pq_suporta": null,
+            "grupo_negociado": null,
+            "versao": null,
+            "cifra": null,
+            "erro": "timeout na porta 25 (porta 25 bloqueada na rede de medição?)"
+          },
+          {
+            "mx": "alt1.aspmx.l.google.com",
+            "starttls": null,
+            "pq_suporta": null,
+            "grupo_negociado": null,
+            "versao": null,
+            "cifra": null,
+            "erro": "timeout na porta 25 (porta 25 bloqueada na rede de medição?)"
+          }
+        ]
       }
     },
     {
@@ -1016,7 +3195,7 @@
       "dns": {
         "ok": true,
         "ips": [
-          "192.0.2.204"
+          "192.0.2.99"
         ]
       },
       "hospedagem": {
@@ -1029,7 +3208,7 @@
         "http_status": 200,
         "url_final": "https://orgao-publico-m.example/",
         "http_redireciona_https": true,
-        "hsts": "max-age=31536000; includeSubDomains"
+        "hsts": "max-age=15552000"
       },
       "tls": {
         "status": "interceptado",
@@ -1057,6 +3236,137 @@
         "cifra_simetrica": "AES-256-GCM",
         "hash": "SHA384",
         "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      },
+      "localizacao": {
+        "lat": -19.013512,
+        "lon": -40.528211,
+        "endereco": "Rua Fictícia R, 129 (exemplo)",
+        "bairro": "BAIRRO D (EXEMPLO)",
+        "precisao": "endereco"
+      },
+      "validacao": {
+        "status": "nao_confirmado",
+        "pontuacao": 15,
+        "evidencias": [
+          {
+            "tipo": "pagina_cita_nome",
+            "detalhe": "Título da página contém a razão social (exemplo)",
+            "peso": 15
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 26,
+          "emissores": {
+            "DigiCert": 21
+          },
+          "primeiro": "2018-04-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.orgao-publico-m.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": "WordPress",
+          "cms_versao": "6.6.2",
+          "bibliotecas": [
+            {
+              "nome": "Font Awesome",
+              "versao": "4.7.0",
+              "desatualizada": false
+            },
+            {
+              "nome": "Font Awesome",
+              "versao": "4.7.0",
+              "desatualizada": false
+            }
+          ],
+          "rastreadores": [],
+          "cookies": {
+            "total": 3,
+            "sem_secure": 2,
+            "sem_httponly": 3,
+            "sem_samesite": 3
+          },
+          "conteudo_misto": false,
+          "security_txt": false,
+          "politica_privacidade": false,
+          "banner_cookies": true
+        },
+        "rdap": {
+          "criado": "2018-05-02",
+          "expira": "2026-11-20",
+          "dias_para_expirar": -14,
+          "status": [
+            "active",
+            "pending delete"
+          ],
+          "titular": "desconhecido"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443
+          ],
+          "cves_total": 0,
+          "tags": []
+        },
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2001-09-01",
+          "capturas_aprox": 522
+        },
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [
+            "exemplo-com.mail.protection.outlook.com"
+          ],
+          "provedor_email": "Microsoft 365",
+          "spf": "v=spf1 include:spf.protection.outlook.com -all",
+          "dmarc": "v=DMARC1; p=none; rua=mailto:dmarc@exemplo.example",
+          "dmarc_politica": "none",
+          "caa": [],
+          "ns": [
+            "ns1-01.azure-dns.com"
+          ],
+          "provedor_dns": "Azure DNS",
+          "ipv6": false,
+          "dnssec": false,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [
+            "selector1"
+          ],
+          "spf_qualificador": "-all"
+        },
+        "http": {
+          "server": "Microsoft-IIS/10.0",
+          "x_powered_by": "ASP.NET",
+          "hsts": true,
+          "csp": false,
+          "x_frame_options": false,
+          "x_content_type_options": true,
+          "referrer_policy": false,
+          "alpn": "http/1.1"
+        },
+        "email_tls": [
+          {
+            "mx": "exemplo-com.mail.protection.outlook.com",
+            "starttls": true,
+            "pq_suporta": false,
+            "grupo_negociado": "X25519",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          }
+        ]
       }
     },
     {
@@ -1075,7 +3385,7 @@
       "dns": {
         "ok": true,
         "ips": [
-          "198.51.100.37"
+          "198.51.100.166"
         ]
       },
       "hospedagem": {
@@ -1087,7 +3397,7 @@
         "ok": true,
         "http_status": 200,
         "url_final": "https://orgao-publico-n.example/",
-        "http_redireciona_https": true,
+        "http_redireciona_https": false,
         "hsts": null
       },
       "tls": {
@@ -1098,8 +3408,8 @@
           "chave": "RSA 2048",
           "assinatura": "sha256WithRSAEncryption",
           "hash_assinatura": "SHA256",
-          "valido_ate": "2027-02-10",
-          "dias_restantes": 68,
+          "valido_ate": "2027-04-23",
+          "dias_restantes": 140,
           "verificacao": "ok"
         },
         "assinatura_handshake": "rsa_pss_rsae_sha256",
@@ -1117,6 +3427,119 @@
         "cifra_simetrica": "AES-256-GCM",
         "hash": "SHA384",
         "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      },
+      "localizacao": null,
+      "validacao": {
+        "status": "descartado",
+        "pontuacao": -15,
+        "evidencias": [
+          {
+            "tipo": "dominio_compartilhado",
+            "detalhe": "Mesmo domínio aparece em CNPJs de outros municípios (exemplo)",
+            "peso": -30
+          },
+          {
+            "tipo": "pagina_cita_nome",
+            "detalhe": "Título da página contém a razão social (exemplo)",
+            "peso": 15
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 9,
+          "emissores": {
+            "GlobalSign": 8,
+            "Let's Encrypt": 1
+          },
+          "primeiro": "2021-04-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.orgao-publico-n.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": null,
+          "cms_versao": null,
+          "bibliotecas": [
+            {
+              "nome": "jQuery",
+              "versao": "1.12.4",
+              "desatualizada": true
+            },
+            {
+              "nome": "jQuery",
+              "versao": "3.7.1",
+              "desatualizada": false
+            }
+          ],
+          "rastreadores": [
+            "Google Tag Manager",
+            "Hotjar",
+            "YouTube (incorporado)"
+          ],
+          "cookies": {
+            "total": 1,
+            "sem_secure": 1,
+            "sem_httponly": 0,
+            "sem_samesite": 1
+          },
+          "conteudo_misto": true,
+          "security_txt": true,
+          "politica_privacidade": true,
+          "banner_cookies": false
+        },
+        "rdap": {
+          "criado": "2021-05-02",
+          "expira": "2028-03-03",
+          "dias_para_expirar": 455,
+          "status": [
+            "active"
+          ],
+          "titular": "pessoa_juridica"
+        },
+        "internetdb": null,
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2017-01-01",
+          "capturas_aprox": 758
+        },
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [],
+          "provedor_email": null,
+          "spf": null,
+          "dmarc": null,
+          "dmarc_politica": null,
+          "caa": [],
+          "ns": [
+            "ns1.provedor-a.example"
+          ],
+          "provedor_dns": "Provedor regional A (exemplo)",
+          "ipv6": false,
+          "dnssec": false,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [],
+          "spf_qualificador": null
+        },
+        "http": {
+          "server": "nginx/1.18.0",
+          "x_powered_by": "PHP/7.2.34",
+          "hsts": false,
+          "csp": false,
+          "x_frame_options": false,
+          "x_content_type_options": false,
+          "referrer_policy": false,
+          "alpn": "http/1.1"
+        },
+        "email_tls": []
       }
     },
     {
@@ -1134,8 +3557,8 @@
       "dns": {
         "ok": true,
         "ips": [
-          "192.0.2.106",
-          "192.0.2.95"
+          "192.0.2.234",
+          "192.0.2.45"
         ]
       },
       "hospedagem": {
@@ -1148,7 +3571,7 @@
         "http_status": 200,
         "url_final": "https://orgao-publico-o.example/",
         "http_redireciona_https": true,
-        "hsts": "max-age=31536000; includeSubDomains"
+        "hsts": null
       },
       "tls": {
         "status": "ok",
@@ -1158,8 +3581,8 @@
           "chave": "EC P-256",
           "assinatura": "ecdsa-with-SHA256",
           "hash_assinatura": "SHA256",
-          "valido_ate": "2027-02-27",
-          "dias_restantes": 85,
+          "valido_ate": "2027-01-02",
+          "dias_restantes": 29,
           "verificacao": "ok"
         },
         "assinatura_handshake": "ecdsa_secp256r1_sha256",
@@ -1179,6 +3602,147 @@
         "cifra_simetrica": "AES-256-GCM",
         "hash": "SHA384",
         "cifra_tls12": "ECDHE-ECDSA-AES256-GCM-SHA384"
+      },
+      "localizacao": {
+        "lat": -19.016782,
+        "lon": -40.53128,
+        "endereco": "Rua Fictícia T (exemplo)",
+        "bairro": "BAIRRO B (EXEMPLO)",
+        "precisao": "rua"
+      },
+      "validacao": {
+        "status": "confirmado",
+        "pontuacao": 70,
+        "evidencias": [
+          {
+            "tipo": "rdap_titular_cnpj",
+            "detalhe": "RDAP do registro.br: titular com o mesmo CNPJ (exemplo)",
+            "peso": 40
+          },
+          {
+            "tipo": "pagina_cita_cnpj",
+            "detalhe": "Rodapé da página inicial cita o CNPJ (exemplo)",
+            "peso": 30
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 10,
+          "emissores": {
+            "Amazon": 8
+          },
+          "primeiro": "2022-07-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.orgao-publico-o.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": null,
+          "cms_versao": null,
+          "bibliotecas": [
+            {
+              "nome": "Font Awesome",
+              "versao": "4.7.0",
+              "desatualizada": false
+            },
+            {
+              "nome": "jQuery",
+              "versao": "3.7.1",
+              "desatualizada": false
+            }
+          ],
+          "rastreadores": [
+            "Meta Pixel"
+          ],
+          "cookies": {
+            "total": 5,
+            "sem_secure": 4,
+            "sem_httponly": 1,
+            "sem_samesite": 0
+          },
+          "conteudo_misto": false,
+          "security_txt": false,
+          "politica_privacidade": false,
+          "banner_cookies": false
+        },
+        "rdap": {
+          "criado": "2022-05-02",
+          "expira": "2027-11-14",
+          "dias_para_expirar": 345,
+          "status": [
+            "active"
+          ],
+          "titular": "pessoa_juridica"
+        },
+        "internetdb": null,
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2018-02-01",
+          "capturas_aprox": 1814
+        },
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com"
+          ],
+          "provedor_email": "Google Workspace",
+          "spf": "v=spf1 include:_spf.google.com ~all",
+          "dmarc": null,
+          "dmarc_politica": null,
+          "caa": [],
+          "ns": [
+            "ada.ns.cloudflare.com",
+            "bob.ns.cloudflare.com"
+          ],
+          "provedor_dns": "Cloudflare",
+          "ipv6": true,
+          "dnssec": false,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [
+            "selector1"
+          ],
+          "spf_qualificador": "~all"
+        },
+        "http": {
+          "server": "cloudflare",
+          "x_powered_by": null,
+          "hsts": false,
+          "csp": false,
+          "x_frame_options": true,
+          "x_content_type_options": false,
+          "referrer_policy": true,
+          "alpn": "h2"
+        },
+        "email_tls": [
+          {
+            "mx": "aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          },
+          {
+            "mx": "alt1.aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          }
+        ]
       }
     },
     {
@@ -1196,7 +3760,7 @@
       "dns": {
         "ok": true,
         "ips": [
-          "192.0.2.190"
+          "192.0.2.183"
         ]
       },
       "hospedagem": {
@@ -1219,8 +3783,8 @@
           "chave": "EC P-256",
           "assinatura": "ecdsa-with-SHA384",
           "hash_assinatura": "SHA384",
-          "valido_ate": "2026-12-16",
-          "dias_restantes": 12,
+          "valido_ate": "2027-01-01",
+          "dias_restantes": 28,
           "verificacao": "ok"
         },
         "assinatura_handshake": "ecdsa_secp256r1_sha256",
@@ -1240,6 +3804,137 @@
         "cifra_simetrica": "AES-256-GCM",
         "hash": "SHA384",
         "cifra_tls12": "ECDHE-ECDSA-AES256-GCM-SHA384"
+      },
+      "localizacao": {
+        "lat": -19.021899,
+        "lon": -40.541812,
+        "endereco": "Rua Fictícia U (exemplo)",
+        "bairro": "BAIRRO D (EXEMPLO)",
+        "precisao": "rua"
+      },
+      "validacao": {
+        "status": "confirmado",
+        "pontuacao": 70,
+        "evidencias": [
+          {
+            "tipo": "rdap_titular_cnpj",
+            "detalhe": "RDAP do registro.br: titular com o mesmo CNPJ (exemplo)",
+            "peso": 40
+          },
+          {
+            "tipo": "pagina_cita_cnpj",
+            "detalhe": "Rodapé da página inicial cita o CNPJ (exemplo)",
+            "peso": 30
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 18,
+          "emissores": {
+            "DigiCert": 15,
+            "Let's Encrypt": 3
+          },
+          "primeiro": "2021-04-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.empresa-a.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": null,
+          "cms_versao": null,
+          "bibliotecas": [
+            {
+              "nome": "jQuery",
+              "versao": "1.12.4",
+              "desatualizada": true
+            },
+            {
+              "nome": "jQuery",
+              "versao": "1.12.4",
+              "desatualizada": true
+            }
+          ],
+          "rastreadores": [
+            "Google Tag Manager",
+            "Meta Pixel",
+            "YouTube (incorporado)"
+          ],
+          "cookies": {
+            "total": 8,
+            "sem_secure": 7,
+            "sem_httponly": 5,
+            "sem_samesite": 2
+          },
+          "conteudo_misto": false,
+          "security_txt": false,
+          "politica_privacidade": false,
+          "banner_cookies": true
+        },
+        "rdap": {
+          "criado": "2021-05-02",
+          "expira": "2027-03-19",
+          "dias_para_expirar": 105,
+          "status": [
+            "active"
+          ],
+          "titular": "desconhecido"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443
+          ],
+          "cves_total": 17,
+          "tags": []
+        },
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2017-03-01",
+          "capturas_aprox": 750
+        },
+        "erros": [
+          "wayback: tempo esgotado (exemplo)"
+        ]
+      },
+      "passivo": {
+        "dns": {
+          "mx": [],
+          "provedor_email": null,
+          "spf": null,
+          "dmarc": null,
+          "dmarc_politica": null,
+          "caa": [
+            "0 issue \"letsencrypt.org\""
+          ],
+          "ns": [
+            "ns1.dns-parking.com",
+            "ns2.dns-parking.com"
+          ],
+          "provedor_dns": "Hostinger",
+          "ipv6": false,
+          "dnssec": false,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [],
+          "spf_qualificador": null
+        },
+        "http": {
+          "server": "LiteSpeed",
+          "x_powered_by": "PHP/8.2.20",
+          "hsts": false,
+          "csp": false,
+          "x_frame_options": true,
+          "x_content_type_options": false,
+          "referrer_policy": false,
+          "alpn": "h2"
+        },
+        "email_tls": []
       }
     },
     {
@@ -1258,7 +3953,7 @@
       "dns": {
         "ok": true,
         "ips": [
-          "198.51.100.171"
+          "198.51.100.169"
         ]
       },
       "hospedagem": {
@@ -1271,7 +3966,7 @@
         "http_status": 200,
         "url_final": "https://empresa-b.example/",
         "http_redireciona_https": true,
-        "hsts": null
+        "hsts": "max-age=15552000"
       },
       "tls": {
         "status": "ok",
@@ -1281,8 +3976,8 @@
           "chave": "RSA 2048",
           "assinatura": "sha256WithRSAEncryption",
           "hash_assinatura": "SHA256",
-          "valido_ate": "2027-03-25",
-          "dias_restantes": 111,
+          "valido_ate": "2027-04-16",
+          "dias_restantes": 133,
           "verificacao": "ok"
         },
         "assinatura_handshake": "rsa_pkcs1_sha256",
@@ -1299,6 +3994,159 @@
         "cifra_simetrica": "AES-256-GCM",
         "hash": "SHA384",
         "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      },
+      "localizacao": {
+        "lat": -19.016865,
+        "lon": -40.542512,
+        "endereco": "Rua Fictícia V (exemplo)",
+        "bairro": "CENTRO",
+        "precisao": "rua"
+      },
+      "validacao": {
+        "status": "provavel",
+        "pontuacao": 30,
+        "evidencias": [
+          {
+            "tipo": "pagina_cita_municipio",
+            "detalhe": "Página cita \"São Gabriel da Palha\" (exemplo)",
+            "peso": 15
+          },
+          {
+            "tipo": "pagina_cita_nome",
+            "detalhe": "Título da página contém a razão social (exemplo)",
+            "peso": 15
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 38,
+          "emissores": {
+            "GlobalSign": 31
+          },
+          "primeiro": "2015-09-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.empresa-b.example",
+            "mail.empresa-b.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": "WordPress",
+          "cms_versao": "5.8.1",
+          "bibliotecas": [
+            {
+              "nome": "Bootstrap",
+              "versao": "5.3.3",
+              "desatualizada": false
+            },
+            {
+              "nome": "jQuery UI",
+              "versao": "1.12.1",
+              "desatualizada": true
+            }
+          ],
+          "rastreadores": [
+            "Google Tag Manager"
+          ],
+          "cookies": {
+            "total": 3,
+            "sem_secure": 3,
+            "sem_httponly": 0,
+            "sem_samesite": 2
+          },
+          "conteudo_misto": false,
+          "security_txt": false,
+          "politica_privacidade": false,
+          "banner_cookies": false
+        },
+        "rdap": {
+          "criado": "2015-05-02",
+          "expira": "2027-10-12",
+          "dias_para_expirar": 312,
+          "status": [
+            "active"
+          ],
+          "titular": "pessoa_juridica"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443
+          ],
+          "cves_total": 0,
+          "tags": [
+            "cdn"
+          ]
+        },
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2017-04-01",
+          "capturas_aprox": 1174
+        },
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [
+            "mx.a.locaweb.com.br",
+            "mx.b.locaweb.com.br"
+          ],
+          "provedor_email": "Locaweb",
+          "spf": "v=spf1 include:_spf.locaweb.com.br ~all",
+          "dmarc": "v=DMARC1; p=none; rua=mailto:dmarc@exemplo.example",
+          "dmarc_politica": "none",
+          "caa": [
+            "0 issue \"letsencrypt.org\""
+          ],
+          "ns": [
+            "ns1.locaweb.com.br",
+            "ns2.locaweb.com.br"
+          ],
+          "provedor_dns": "Locaweb",
+          "ipv6": false,
+          "dnssec": false,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [
+            "k1"
+          ],
+          "spf_qualificador": "~all"
+        },
+        "http": {
+          "server": null,
+          "x_powered_by": "PHP/7.4.33",
+          "hsts": true,
+          "csp": false,
+          "x_frame_options": true,
+          "x_content_type_options": false,
+          "referrer_policy": false,
+          "alpn": "h2"
+        },
+        "email_tls": [
+          {
+            "mx": "mx.a.locaweb.com.br",
+            "starttls": true,
+            "pq_suporta": false,
+            "grupo_negociado": "secp256r1",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          },
+          {
+            "mx": "mx.b.locaweb.com.br",
+            "starttls": true,
+            "pq_suporta": false,
+            "grupo_negociado": "secp256r1",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          }
+        ]
       }
     },
     {
@@ -1316,8 +4164,8 @@
       "dns": {
         "ok": true,
         "ips": [
-          "192.0.2.122",
-          "192.0.2.105"
+          "192.0.2.203",
+          "192.0.2.11"
         ]
       },
       "hospedagem": {
@@ -1329,7 +4177,7 @@
         "ok": true,
         "http_status": 200,
         "url_final": "https://empresa-c.example/",
-        "http_redireciona_https": true,
+        "http_redireciona_https": false,
         "hsts": "max-age=31536000"
       },
       "tls": {
@@ -1340,8 +4188,8 @@
           "chave": "EC P-256",
           "assinatura": "ecdsa-with-SHA256",
           "hash_assinatura": "SHA256",
-          "valido_ate": "2027-02-03",
-          "dias_restantes": 61,
+          "valido_ate": "2027-02-22",
+          "dias_restantes": 80,
           "verificacao": "ok"
         },
         "assinatura_handshake": "ecdsa_secp256r1_sha256",
@@ -1361,6 +4209,148 @@
         "cifra_simetrica": "AES-256-GCM",
         "hash": "SHA384",
         "cifra_tls12": "ECDHE-ECDSA-AES256-GCM-SHA384"
+      },
+      "localizacao": {
+        "lat": -19.017499,
+        "lon": -40.536984,
+        "endereco": "Rua Fictícia W, 164 (exemplo)",
+        "bairro": "BAIRRO A (EXEMPLO)",
+        "precisao": "endereco"
+      },
+      "validacao": {
+        "status": "nao_confirmado",
+        "pontuacao": 25,
+        "evidencias": [
+          {
+            "tipo": "email_cnpj",
+            "detalhe": "E-mail do cadastro CNPJ usa este domínio (exemplo)",
+            "peso": 25
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 37,
+          "emissores": {
+            "GlobalSign": 30
+          },
+          "primeiro": "2010-07-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.empresa-c.example",
+            "mail.empresa-c.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": "Drupal",
+          "cms_versao": "7.98",
+          "bibliotecas": [
+            {
+              "nome": "jQuery UI",
+              "versao": "1.12.1",
+              "desatualizada": true
+            }
+          ],
+          "rastreadores": [
+            "Google Analytics",
+            "Meta Pixel"
+          ],
+          "cookies": {
+            "total": 7,
+            "sem_secure": 0,
+            "sem_httponly": 4,
+            "sem_samesite": 7
+          },
+          "conteudo_misto": false,
+          "security_txt": false,
+          "politica_privacidade": true,
+          "banner_cookies": false
+        },
+        "rdap": {
+          "criado": "2010-05-02",
+          "expira": "2027-10-04",
+          "dias_para_expirar": 304,
+          "status": [
+            "active"
+          ],
+          "titular": "pessoa_fisica"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443,
+            143,
+            3389
+          ],
+          "cves_total": 3,
+          "tags": []
+        },
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2014-05-01",
+          "capturas_aprox": 33
+        },
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com"
+          ],
+          "provedor_email": "Google Workspace",
+          "spf": "v=spf1 include:_spf.google.com ~all",
+          "dmarc": null,
+          "dmarc_politica": null,
+          "caa": [],
+          "ns": [
+            "ada.ns.cloudflare.com",
+            "bob.ns.cloudflare.com"
+          ],
+          "provedor_dns": "Cloudflare",
+          "ipv6": true,
+          "dnssec": false,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [
+            "default"
+          ],
+          "spf_qualificador": "~all"
+        },
+        "http": {
+          "server": "cloudflare",
+          "x_powered_by": null,
+          "hsts": true,
+          "csp": false,
+          "x_frame_options": false,
+          "x_content_type_options": false,
+          "referrer_policy": false,
+          "alpn": "h2"
+        },
+        "email_tls": [
+          {
+            "mx": "aspmx.l.google.com",
+            "starttls": null,
+            "pq_suporta": null,
+            "grupo_negociado": null,
+            "versao": null,
+            "cifra": null,
+            "erro": "timeout na porta 25 (porta 25 bloqueada na rede de medição?)"
+          },
+          {
+            "mx": "alt1.aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          }
+        ]
       }
     },
     {
@@ -1378,7 +4368,7 @@
       "dns": {
         "ok": true,
         "ips": [
-          "203.0.113.73"
+          "203.0.113.20"
         ]
       },
       "hospedagem": {
@@ -1390,7 +4380,7 @@
         "ok": true,
         "http_status": 200,
         "url_final": "https://empresa-d.example/",
-        "http_redireciona_https": false,
+        "http_redireciona_https": true,
         "hsts": null
       },
       "tls": {
@@ -1401,8 +4391,8 @@
           "chave": "RSA 2048",
           "assinatura": "sha256WithRSAEncryption",
           "hash_assinatura": "SHA256",
-          "valido_ate": "2027-01-23",
-          "dias_restantes": 50,
+          "valido_ate": "2027-01-10",
+          "dias_restantes": 37,
           "verificacao": "ok"
         },
         "assinatura_handshake": "rsa_pss_rsae_sha256",
@@ -1420,6 +4410,152 @@
         "cifra_simetrica": "CHACHA20-POLY1305",
         "hash": "SHA256",
         "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      },
+      "localizacao": {
+        "lat": -19.01887,
+        "lon": -40.536721,
+        "endereco": "Rua Fictícia X (exemplo)",
+        "bairro": "BAIRRO C (EXEMPLO)",
+        "precisao": "rua"
+      },
+      "validacao": {
+        "status": "confirmado",
+        "pontuacao": 70,
+        "evidencias": [
+          {
+            "tipo": "email_cnpj",
+            "detalhe": "E-mail do cadastro CNPJ usa este domínio (exemplo)",
+            "peso": 25
+          },
+          {
+            "tipo": "pagina_cita_cnpj",
+            "detalhe": "Rodapé da página inicial cita o CNPJ (exemplo)",
+            "peso": 30
+          },
+          {
+            "tipo": "pagina_cita_municipio",
+            "detalhe": "Página cita \"São Gabriel da Palha\" (exemplo)",
+            "peso": 15
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 28,
+          "emissores": {
+            "Google Trust Services": 23
+          },
+          "primeiro": "2024-04-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.empresa-d.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": "Joomla",
+          "cms_versao": "3.10.12",
+          "bibliotecas": [
+            {
+              "nome": "Bootstrap",
+              "versao": "3.3.7",
+              "desatualizada": true
+            }
+          ],
+          "rastreadores": [
+            "Meta Pixel"
+          ],
+          "cookies": {
+            "total": 7,
+            "sem_secure": 5,
+            "sem_httponly": 5,
+            "sem_samesite": 7
+          },
+          "conteudo_misto": false,
+          "security_txt": false,
+          "politica_privacidade": true,
+          "banner_cookies": false
+        },
+        "rdap": {
+          "criado": "2024-05-02",
+          "expira": "2028-05-12",
+          "dias_para_expirar": 525,
+          "status": [
+            "active"
+          ],
+          "titular": "pessoa_juridica"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443
+          ],
+          "cves_total": 0,
+          "tags": []
+        },
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2019-06-01",
+          "capturas_aprox": 1146
+        },
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com"
+          ],
+          "provedor_email": "Google Workspace",
+          "spf": "v=spf1 include:_spf.google.com ~all",
+          "dmarc": null,
+          "dmarc_politica": null,
+          "caa": [],
+          "ns": [
+            "ns1.hostgator.com.br",
+            "ns2.hostgator.com.br"
+          ],
+          "provedor_dns": "HostGator",
+          "ipv6": false,
+          "dnssec": true,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [],
+          "spf_qualificador": "~all"
+        },
+        "http": {
+          "server": "Apache",
+          "x_powered_by": "PHP/8.1.29",
+          "hsts": false,
+          "csp": false,
+          "x_frame_options": false,
+          "x_content_type_options": true,
+          "referrer_policy": false,
+          "alpn": "h2"
+        },
+        "email_tls": [
+          {
+            "mx": "aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          },
+          {
+            "mx": "alt1.aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          }
+        ]
       }
     },
     {
@@ -1437,7 +4573,7 @@
       "dns": {
         "ok": true,
         "ips": [
-          "203.0.113.25"
+          "203.0.113.170"
         ]
       },
       "hospedagem": {
@@ -1460,8 +4596,8 @@
           "chave": "RSA 2048",
           "assinatura": "sha256WithRSAEncryption",
           "hash_assinatura": "SHA256",
-          "valido_ate": "2027-01-28",
-          "dias_restantes": 55,
+          "valido_ate": "2027-01-14",
+          "dias_restantes": 41,
           "verificacao": "ok"
         },
         "assinatura_handshake": "rsa_pkcs1_sha256",
@@ -1480,6 +4616,129 @@
         "cifra_simetrica": "AES-256-CBC",
         "hash": "SHA384",
         "cifra_tls12": "ECDHE-RSA-AES256-SHA384"
+      },
+      "localizacao": {
+        "lat": -19.021353,
+        "lon": -40.531642,
+        "endereco": "Rua Fictícia Y (exemplo)",
+        "bairro": "BAIRRO D (EXEMPLO)",
+        "precisao": "rua"
+      },
+      "validacao": {
+        "status": "descartado",
+        "pontuacao": -30,
+        "evidencias": [
+          {
+            "tipo": "dominio_compartilhado",
+            "detalhe": "Mesmo domínio aparece em CNPJs de outros municípios (exemplo)",
+            "peso": -30
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 27,
+          "emissores": {
+            "Google Trust Services": 22,
+            "Amazon": 5
+          },
+          "primeiro": "2012-02-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.empresa-e.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": "Wix",
+          "cms_versao": null,
+          "bibliotecas": [
+            {
+              "nome": "Bootstrap",
+              "versao": "3.3.7",
+              "desatualizada": true
+            },
+            {
+              "nome": "Font Awesome",
+              "versao": "4.7.0",
+              "desatualizada": false
+            }
+          ],
+          "rastreadores": [
+            "Google Analytics",
+            "Google Tag Manager"
+          ],
+          "cookies": {
+            "total": 7,
+            "sem_secure": 1,
+            "sem_httponly": 1,
+            "sem_samesite": 0
+          },
+          "conteudo_misto": false,
+          "security_txt": false,
+          "politica_privacidade": false,
+          "banner_cookies": true
+        },
+        "rdap": {
+          "criado": "2012-05-02",
+          "expira": "2027-11-10",
+          "dias_para_expirar": 341,
+          "status": [
+            "active"
+          ],
+          "titular": "pessoa_juridica"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443,
+            2083,
+            3389
+          ],
+          "cves_total": 0,
+          "tags": [
+            "cdn"
+          ]
+        },
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": null,
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [],
+          "provedor_email": null,
+          "spf": null,
+          "dmarc": null,
+          "dmarc_politica": null,
+          "caa": [
+            "0 issue \"letsencrypt.org\""
+          ],
+          "ns": [
+            "ns1.hospedagem-b.example"
+          ],
+          "provedor_dns": "Hospedagem nacional B (exemplo)",
+          "ipv6": false,
+          "dnssec": false,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [],
+          "spf_qualificador": null
+        },
+        "http": {
+          "server": "Apache",
+          "x_powered_by": null,
+          "hsts": false,
+          "csp": false,
+          "x_frame_options": false,
+          "x_content_type_options": false,
+          "referrer_policy": false,
+          "alpn": "h2"
+        },
+        "email_tls": []
       }
     },
     {
@@ -1497,7 +4756,7 @@
       "dns": {
         "ok": true,
         "ips": [
-          "192.0.2.32"
+          "192.0.2.171"
         ]
       },
       "hospedagem": {
@@ -1509,8 +4768,8 @@
         "ok": true,
         "http_status": 200,
         "url_final": "https://empresa-f.example/",
-        "http_redireciona_https": true,
-        "hsts": "max-age=15552000"
+        "http_redireciona_https": false,
+        "hsts": null
       },
       "tls": {
         "status": "ok",
@@ -1520,8 +4779,8 @@
           "chave": "EC P-256",
           "assinatura": "ecdsa-with-SHA384",
           "hash_assinatura": "SHA384",
-          "valido_ate": "2027-01-25",
-          "dias_restantes": 52,
+          "valido_ate": "2027-02-19",
+          "dias_restantes": 77,
           "verificacao": "ok"
         },
         "assinatura_handshake": "ecdsa_secp256r1_sha256",
@@ -1541,6 +4800,154 @@
         "cifra_simetrica": "AES-256-GCM",
         "hash": "SHA384",
         "cifra_tls12": "ECDHE-ECDSA-AES256-GCM-SHA384"
+      },
+      "localizacao": {
+        "lat": -19.018834,
+        "lon": -40.543666,
+        "endereco": "Rua Fictícia Z (exemplo)",
+        "bairro": "CENTRO",
+        "precisao": "rua"
+      },
+      "validacao": {
+        "status": "confirmado",
+        "pontuacao": 70,
+        "evidencias": [
+          {
+            "tipo": "email_cnpj",
+            "detalhe": "E-mail do cadastro CNPJ usa este domínio (exemplo)",
+            "peso": 25
+          },
+          {
+            "tipo": "pagina_cita_cnpj",
+            "detalhe": "Rodapé da página inicial cita o CNPJ (exemplo)",
+            "peso": 30
+          },
+          {
+            "tipo": "pagina_cita_municipio",
+            "detalhe": "Página cita \"São Gabriel da Palha\" (exemplo)",
+            "peso": 15
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 26,
+          "emissores": {
+            "Google Trust Services": 21,
+            "Sectigo": 5
+          },
+          "primeiro": "2010-04-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.empresa-f.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": null,
+          "cms_versao": null,
+          "bibliotecas": [
+            {
+              "nome": "jQuery",
+              "versao": "1.12.4",
+              "desatualizada": true
+            }
+          ],
+          "rastreadores": [],
+          "cookies": {
+            "total": 8,
+            "sem_secure": 1,
+            "sem_httponly": 8,
+            "sem_samesite": 2
+          },
+          "conteudo_misto": false,
+          "security_txt": false,
+          "politica_privacidade": true,
+          "banner_cookies": false
+        },
+        "rdap": {
+          "criado": "2010-05-02",
+          "expira": "2028-04-26",
+          "dias_para_expirar": 509,
+          "status": [
+            "active"
+          ],
+          "titular": "pessoa_juridica"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443,
+            3306
+          ],
+          "cves_total": 0,
+          "tags": []
+        },
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2012-08-01",
+          "capturas_aprox": 2331
+        },
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [
+            "mx1.hostinger.com",
+            "mx2.hostinger.com"
+          ],
+          "provedor_email": "Hostinger",
+          "spf": "v=spf1 include:_spf.mail.hostinger.com ~all",
+          "dmarc": "v=DMARC1; p=none; rua=mailto:dmarc@exemplo.example",
+          "dmarc_politica": "none",
+          "caa": [
+            "0 issue \"letsencrypt.org\""
+          ],
+          "ns": [
+            "ns1.dns-parking.com",
+            "ns2.dns-parking.com"
+          ],
+          "provedor_dns": "Hostinger",
+          "ipv6": false,
+          "dnssec": false,
+          "mta_sts": "v=STSv1; id=20260101",
+          "tls_rpt": null,
+          "dkim_seletores": [],
+          "spf_qualificador": "~all"
+        },
+        "http": {
+          "server": "LiteSpeed",
+          "x_powered_by": null,
+          "hsts": false,
+          "csp": true,
+          "x_frame_options": false,
+          "x_content_type_options": false,
+          "referrer_policy": false,
+          "alpn": "http/1.1"
+        },
+        "email_tls": [
+          {
+            "mx": "mx1.hostinger.com",
+            "starttls": true,
+            "pq_suporta": false,
+            "grupo_negociado": "X25519",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          },
+          {
+            "mx": "mx2.hostinger.com",
+            "starttls": true,
+            "pq_suporta": false,
+            "grupo_negociado": "X25519",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          }
+        ]
       }
     },
     {
@@ -1558,7 +4965,7 @@
       "dns": {
         "ok": true,
         "ips": [
-          "203.0.113.117"
+          "203.0.113.42"
         ]
       },
       "hospedagem": {
@@ -1589,6 +4996,134 @@
         "cifra_tls12": null,
         "assinatura_handshake": null,
         "certificado": null
+      },
+      "localizacao": {
+        "lat": -19.0176,
+        "lon": -40.540356,
+        "endereco": "Rua Fictícia A (exemplo)",
+        "bairro": "CENTRO",
+        "precisao": "rua"
+      },
+      "validacao": {
+        "status": "confirmado",
+        "pontuacao": 70,
+        "evidencias": [
+          {
+            "tipo": "rdap_titular_cnpj",
+            "detalhe": "RDAP do registro.br: titular com o mesmo CNPJ (exemplo)",
+            "peso": 40
+          },
+          {
+            "tipo": "pagina_cita_cnpj",
+            "detalhe": "Rodapé da página inicial cita o CNPJ (exemplo)",
+            "peso": 30
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 34,
+          "emissores": {
+            "Amazon": 28,
+            "Sectigo": 6
+          },
+          "primeiro": "2019-06-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.empresa-g.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": null,
+          "cms_versao": null,
+          "bibliotecas": [
+            {
+              "nome": "Bootstrap",
+              "versao": "3.3.7",
+              "desatualizada": true
+            },
+            {
+              "nome": "jQuery",
+              "versao": "3.7.1",
+              "desatualizada": false
+            }
+          ],
+          "rastreadores": [
+            "Hotjar"
+          ],
+          "cookies": {
+            "total": 2,
+            "sem_secure": 1,
+            "sem_httponly": 0,
+            "sem_samesite": 1
+          },
+          "conteudo_misto": false,
+          "security_txt": false,
+          "politica_privacidade": true,
+          "banner_cookies": false
+        },
+        "rdap": {
+          "criado": "2019-05-02",
+          "expira": "2026-12-23",
+          "dias_para_expirar": 19,
+          "status": [
+            "active"
+          ],
+          "titular": "desconhecido"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443,
+            110,
+            143,
+            3389
+          ],
+          "cves_total": 0,
+          "tags": []
+        },
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2016-09-01",
+          "capturas_aprox": 0
+        },
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [],
+          "provedor_email": null,
+          "spf": null,
+          "dmarc": null,
+          "dmarc_politica": null,
+          "caa": [],
+          "ns": [
+            "ns1.hostgator.com.br",
+            "ns2.hostgator.com.br"
+          ],
+          "provedor_dns": "HostGator",
+          "ipv6": false,
+          "dnssec": false,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [],
+          "spf_qualificador": null
+        },
+        "http": {
+          "server": "Apache",
+          "x_powered_by": null,
+          "hsts": false,
+          "csp": false,
+          "x_frame_options": false,
+          "x_content_type_options": false,
+          "referrer_policy": false,
+          "alpn": "http/1.1"
+        },
+        "email_tls": []
       }
     },
     {
@@ -1607,7 +5142,7 @@
       "dns": {
         "ok": true,
         "ips": [
-          "198.51.100.161"
+          "198.51.100.109"
         ]
       },
       "hospedagem": {
@@ -1620,7 +5155,7 @@
         "http_status": 200,
         "url_final": "https://empresa-h.example/",
         "http_redireciona_https": true,
-        "hsts": null
+        "hsts": "max-age=31536000"
       },
       "tls": {
         "status": "ok",
@@ -1630,8 +5165,8 @@
           "chave": "EC P-384",
           "assinatura": "ecdsa-with-SHA384",
           "hash_assinatura": "SHA384",
-          "valido_ate": "2027-02-15",
-          "dias_restantes": 73,
+          "valido_ate": "2027-01-29",
+          "dias_restantes": 56,
           "verificacao": "ok"
         },
         "assinatura_handshake": "ecdsa_secp384r1_sha384",
@@ -1653,6 +5188,158 @@
         "cifra_simetrica": "AES-256-GCM",
         "hash": "SHA384",
         "cifra_tls12": "ECDHE-ECDSA-AES256-GCM-SHA384"
+      },
+      "localizacao": {
+        "lat": -19.00784,
+        "lon": -40.537254,
+        "endereco": null,
+        "bairro": "BAIRRO D (EXEMPLO)",
+        "precisao": "bairro"
+      },
+      "validacao": {
+        "status": "provavel",
+        "pontuacao": 40,
+        "evidencias": [
+          {
+            "tipo": "email_cnpj",
+            "detalhe": "E-mail do cadastro CNPJ usa este domínio (exemplo)",
+            "peso": 25
+          },
+          {
+            "tipo": "pagina_cita_municipio",
+            "detalhe": "Página cita \"São Gabriel da Palha\" (exemplo)",
+            "peso": 15
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 18,
+          "emissores": {
+            "Sectigo": 15
+          },
+          "primeiro": "2017-04-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.empresa-h.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": "Joomla",
+          "cms_versao": "3.10.12",
+          "bibliotecas": [
+            {
+              "nome": "Font Awesome",
+              "versao": "4.7.0",
+              "desatualizada": false
+            },
+            {
+              "nome": "Bootstrap",
+              "versao": "3.3.7",
+              "desatualizada": true
+            }
+          ],
+          "rastreadores": [
+            "YouTube (incorporado)"
+          ],
+          "cookies": {
+            "total": 6,
+            "sem_secure": 0,
+            "sem_httponly": 6,
+            "sem_samesite": 5
+          },
+          "conteudo_misto": false,
+          "security_txt": false,
+          "politica_privacidade": false,
+          "banner_cookies": false
+        },
+        "rdap": {
+          "criado": "2017-05-02",
+          "expira": "2028-07-04",
+          "dias_para_expirar": 578,
+          "status": [
+            "active"
+          ],
+          "titular": "pessoa_juridica"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443,
+            3306,
+            25,
+            143
+          ],
+          "cves_total": 0,
+          "tags": []
+        },
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2006-01-01",
+          "capturas_aprox": 1305
+        },
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com"
+          ],
+          "provedor_email": "Google Workspace",
+          "spf": "v=spf1 include:_spf.google.com ~all",
+          "dmarc": "v=DMARC1; p=quarantine; rua=mailto:dmarc@exemplo.example",
+          "dmarc_politica": "quarantine",
+          "caa": [
+            "0 issue \"letsencrypt.org\""
+          ],
+          "ns": [
+            "ns1.provedor-a.example"
+          ],
+          "provedor_dns": "Provedor regional A (exemplo)",
+          "ipv6": true,
+          "dnssec": false,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [
+            "google"
+          ],
+          "spf_qualificador": "~all"
+        },
+        "http": {
+          "server": "nginx/1.18.0",
+          "x_powered_by": "PHP/7.2.34",
+          "hsts": true,
+          "csp": false,
+          "x_frame_options": false,
+          "x_content_type_options": false,
+          "referrer_policy": false,
+          "alpn": "http/1.1"
+        },
+        "email_tls": [
+          {
+            "mx": "aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          },
+          {
+            "mx": "alt1.aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          }
+        ]
       }
     },
     {
@@ -1670,7 +5357,7 @@
       "dns": {
         "ok": true,
         "ips": [
-          "203.0.113.115"
+          "203.0.113.189"
         ]
       },
       "hospedagem": {
@@ -1682,8 +5369,8 @@
         "ok": true,
         "http_status": 200,
         "url_final": "https://empresa-i.example/",
-        "http_redireciona_https": true,
-        "hsts": "max-age=15552000"
+        "http_redireciona_https": false,
+        "hsts": null
       },
       "tls": {
         "status": "ok",
@@ -1693,8 +5380,8 @@
           "chave": "RSA 2048",
           "assinatura": "sha256WithRSAEncryption",
           "hash_assinatura": "SHA256",
-          "valido_ate": "2026-12-25",
-          "dias_restantes": 21,
+          "valido_ate": "2027-02-14",
+          "dias_restantes": 72,
           "verificacao": "ok"
         },
         "assinatura_handshake": "rsa_pss_rsae_sha256",
@@ -1716,6 +5403,143 @@
         "cifra_simetrica": "AES-128-GCM",
         "hash": "SHA256",
         "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      },
+      "localizacao": {
+        "lat": -19.0186,
+        "lon": -40.5365,
+        "endereco": null,
+        "bairro": null,
+        "precisao": "municipio"
+      },
+      "validacao": {
+        "status": "nao_confirmado",
+        "pontuacao": 25,
+        "evidencias": [
+          {
+            "tipo": "email_cnpj",
+            "detalhe": "E-mail do cadastro CNPJ usa este domínio (exemplo)",
+            "peso": 25
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 19,
+          "emissores": {
+            "GlobalSign": 16,
+            "Google Trust Services": 3
+          },
+          "primeiro": "2008-03-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.empresa-i.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": null,
+          "cms_versao": null,
+          "bibliotecas": [
+            {
+              "nome": "jQuery",
+              "versao": "1.12.4",
+              "desatualizada": true
+            }
+          ],
+          "rastreadores": [
+            "Google Tag Manager"
+          ],
+          "cookies": {
+            "total": 7,
+            "sem_secure": 5,
+            "sem_httponly": 3,
+            "sem_samesite": 2
+          },
+          "conteudo_misto": false,
+          "security_txt": false,
+          "politica_privacidade": false,
+          "banner_cookies": false
+        },
+        "rdap": {
+          "criado": "2008-05-02",
+          "expira": "2028-06-08",
+          "dias_para_expirar": 552,
+          "status": [
+            "active"
+          ],
+          "titular": "pessoa_juridica"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443,
+            3306
+          ],
+          "cves_total": 0,
+          "tags": []
+        },
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2003-02-01",
+          "capturas_aprox": 1852
+        },
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com"
+          ],
+          "provedor_email": "Google Workspace",
+          "spf": "v=spf1 include:_spf.google.com ~all",
+          "dmarc": "v=DMARC1; p=none; rua=mailto:dmarc@exemplo.example",
+          "dmarc_politica": "none",
+          "caa": [],
+          "ns": [
+            "ns-cloud-a1.googledomains.com"
+          ],
+          "provedor_dns": "Google Cloud DNS",
+          "ipv6": true,
+          "dnssec": false,
+          "mta_sts": "v=STSv1; id=20260101",
+          "tls_rpt": null,
+          "dkim_seletores": [],
+          "spf_qualificador": "~all"
+        },
+        "http": {
+          "server": "Google Frontend",
+          "x_powered_by": null,
+          "hsts": false,
+          "csp": false,
+          "x_frame_options": true,
+          "x_content_type_options": true,
+          "referrer_policy": true,
+          "alpn": "h2"
+        },
+        "email_tls": [
+          {
+            "mx": "aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          },
+          {
+            "mx": "alt1.aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          }
+        ]
       }
     },
     {
@@ -1733,7 +5557,7 @@
       "dns": {
         "ok": true,
         "ips": [
-          "198.51.100.128"
+          "198.51.100.136"
         ]
       },
       "hospedagem": {
@@ -1745,8 +5569,8 @@
         "ok": true,
         "http_status": 200,
         "url_final": "https://empresa-j.example/",
-        "http_redireciona_https": true,
-        "hsts": "max-age=31536000"
+        "http_redireciona_https": false,
+        "hsts": "max-age=31536000; includeSubDomains"
       },
       "tls": {
         "status": "ok",
@@ -1756,8 +5580,8 @@
           "chave": "RSA 2048",
           "assinatura": "sha256WithRSAEncryption",
           "hash_assinatura": "SHA256",
-          "valido_ate": "2027-10-11",
-          "dias_restantes": 311,
+          "valido_ate": "2027-05-20",
+          "dias_restantes": 167,
           "verificacao": "ok"
         },
         "assinatura_handshake": "rsa_pss_rsae_sha256",
@@ -1775,6 +5599,134 @@
         "cifra_simetrica": "AES-256-GCM",
         "hash": "SHA384",
         "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      },
+      "localizacao": null,
+      "validacao": {
+        "status": "confirmado",
+        "pontuacao": 70,
+        "evidencias": [
+          {
+            "tipo": "rdap_titular_cnpj",
+            "detalhe": "RDAP do registro.br: titular com o mesmo CNPJ (exemplo)",
+            "peso": 40
+          },
+          {
+            "tipo": "pagina_cita_cnpj",
+            "detalhe": "Rodapé da página inicial cita o CNPJ (exemplo)",
+            "peso": 30
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 2,
+          "emissores": {
+            "DigiCert": 2
+          },
+          "primeiro": "2014-07-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.empresa-j.example",
+            "mail.empresa-j.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": "Drupal",
+          "cms_versao": "7.98",
+          "bibliotecas": [
+            {
+              "nome": "Font Awesome",
+              "versao": "4.7.0",
+              "desatualizada": false
+            }
+          ],
+          "rastreadores": [
+            "Google Analytics",
+            "Meta Pixel"
+          ],
+          "cookies": {
+            "total": 3,
+            "sem_secure": 3,
+            "sem_httponly": 0,
+            "sem_samesite": 1
+          },
+          "conteudo_misto": false,
+          "security_txt": false,
+          "politica_privacidade": false,
+          "banner_cookies": false
+        },
+        "rdap": {
+          "criado": "2014-05-02",
+          "expira": "2027-04-28",
+          "dias_para_expirar": 145,
+          "status": [
+            "active"
+          ],
+          "titular": "pessoa_fisica"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443,
+            25
+          ],
+          "cves_total": 0,
+          "tags": []
+        },
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2003-03-01",
+          "capturas_aprox": 2263
+        },
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [
+            "mail.exemplo.example"
+          ],
+          "provedor_email": "próprio",
+          "spf": null,
+          "dmarc": null,
+          "dmarc_politica": null,
+          "caa": [],
+          "ns": [
+            "ns-1.awsdns-01.org",
+            "ns-2.awsdns-02.com"
+          ],
+          "provedor_dns": "Amazon Route 53",
+          "ipv6": false,
+          "dnssec": false,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [],
+          "spf_qualificador": null
+        },
+        "http": {
+          "server": null,
+          "x_powered_by": null,
+          "hsts": true,
+          "csp": true,
+          "x_frame_options": false,
+          "x_content_type_options": false,
+          "referrer_policy": true,
+          "alpn": "http/1.1"
+        },
+        "email_tls": [
+          {
+            "mx": "mail.exemplo.example",
+            "starttls": true,
+            "pq_suporta": false,
+            "grupo_negociado": "secp384r1",
+            "versao": "TLSv1.2",
+            "cifra": "ECDHE-RSA-AES256-GCM-SHA384",
+            "erro": null
+          }
+        ]
       }
     },
     {
@@ -1792,7 +5744,7 @@
       "dns": {
         "ok": true,
         "ips": [
-          "198.51.100.113"
+          "198.51.100.142"
         ]
       },
       "hospedagem": {
@@ -1823,6 +5775,122 @@
         "cifra_tls12": null,
         "assinatura_handshake": null,
         "certificado": null
+      },
+      "localizacao": {
+        "lat": -19.0186,
+        "lon": -40.5365,
+        "endereco": null,
+        "bairro": null,
+        "precisao": "municipio"
+      },
+      "validacao": {
+        "status": "provavel",
+        "pontuacao": 30,
+        "evidencias": [
+          {
+            "tipo": "pagina_cita_municipio",
+            "detalhe": "Página cita \"São Gabriel da Palha\" (exemplo)",
+            "peso": 15
+          },
+          {
+            "tipo": "pagina_cita_nome",
+            "detalhe": "Título da página contém a razão social (exemplo)",
+            "peso": 15
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 22,
+          "emissores": {
+            "GlobalSign": 18,
+            "Sectigo": 4
+          },
+          "primeiro": "2010-03-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.empresa-k.example"
+          ]
+        },
+        "pagina": null,
+        "rdap": {
+          "criado": "2010-05-02",
+          "expira": "2027-12-22",
+          "dias_para_expirar": 383,
+          "status": [
+            "active"
+          ],
+          "titular": "pessoa_fisica"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443,
+            21,
+            8080,
+            143
+          ],
+          "cves_total": 0,
+          "tags": []
+        },
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2017-04-01",
+          "capturas_aprox": 2510
+        },
+        "erros": [
+          "wayback: tempo esgotado (exemplo)"
+        ]
+      },
+      "passivo": {
+        "dns": {
+          "mx": [
+            "mx.a.locaweb.com.br",
+            "mx.b.locaweb.com.br"
+          ],
+          "provedor_email": "Locaweb",
+          "spf": "v=spf1 include:_spf.locaweb.com.br ~all",
+          "dmarc": "v=DMARC1; p=none; rua=mailto:dmarc@exemplo.example",
+          "dmarc_politica": "none",
+          "caa": [],
+          "ns": [
+            "ns1.locaweb.com.br",
+            "ns2.locaweb.com.br"
+          ],
+          "provedor_dns": "Locaweb",
+          "ipv6": true,
+          "dnssec": true,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [
+            "selector1"
+          ],
+          "spf_qualificador": "~all"
+        },
+        "http": null,
+        "email_tls": [
+          {
+            "mx": "mx.a.locaweb.com.br",
+            "starttls": true,
+            "pq_suporta": false,
+            "grupo_negociado": "secp256r1",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          },
+          {
+            "mx": "mx.b.locaweb.com.br",
+            "starttls": true,
+            "pq_suporta": false,
+            "grupo_negociado": "secp256r1",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          }
+        ]
       }
     },
     {
@@ -1840,8 +5908,8 @@
       "dns": {
         "ok": true,
         "ips": [
-          "192.0.2.8",
-          "192.0.2.238"
+          "192.0.2.194",
+          "192.0.2.205"
         ]
       },
       "hospedagem": {
@@ -1854,7 +5922,7 @@
         "http_status": 200,
         "url_final": "https://empresa-l.example/",
         "http_redireciona_https": true,
-        "hsts": null
+        "hsts": "max-age=31536000; includeSubDomains"
       },
       "tls": {
         "status": "ok",
@@ -1864,8 +5932,8 @@
           "chave": "EC P-256",
           "assinatura": "ecdsa-with-SHA256",
           "hash_assinatura": "SHA256",
-          "valido_ate": "2027-02-24",
-          "dias_restantes": 82,
+          "valido_ate": "2027-02-11",
+          "dias_restantes": 69,
           "verificacao": "ok"
         },
         "assinatura_handshake": "ecdsa_secp256r1_sha256",
@@ -1885,6 +5953,141 @@
         "cifra_simetrica": "CHACHA20-POLY1305",
         "hash": "SHA256",
         "cifra_tls12": "ECDHE-ECDSA-AES256-GCM-SHA384"
+      },
+      "localizacao": {
+        "lat": -19.022862,
+        "lon": -40.549585,
+        "endereco": "Rua Fictícia F (exemplo)",
+        "bairro": "BAIRRO D (EXEMPLO)",
+        "precisao": "rua"
+      },
+      "validacao": {
+        "status": "descartado",
+        "pontuacao": -15,
+        "evidencias": [
+          {
+            "tipo": "dominio_compartilhado",
+            "detalhe": "Mesmo domínio aparece em CNPJs de outros municípios (exemplo)",
+            "peso": -30
+          },
+          {
+            "tipo": "pagina_cita_nome",
+            "detalhe": "Título da página contém a razão social (exemplo)",
+            "peso": 15
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 32,
+          "emissores": {
+            "GlobalSign": 26,
+            "Let's Encrypt": 6
+          },
+          "primeiro": "2024-06-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.empresa-l.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": null,
+          "cms_versao": null,
+          "bibliotecas": [
+            {
+              "nome": "Bootstrap",
+              "versao": "5.3.3",
+              "desatualizada": false
+            }
+          ],
+          "rastreadores": [],
+          "cookies": {
+            "total": 7,
+            "sem_secure": 2,
+            "sem_httponly": 6,
+            "sem_samesite": 2
+          },
+          "conteudo_misto": false,
+          "security_txt": false,
+          "politica_privacidade": false,
+          "banner_cookies": false
+        },
+        "rdap": {
+          "criado": "2024-05-02",
+          "expira": "2028-07-22",
+          "dias_para_expirar": 596,
+          "status": [
+            "active"
+          ],
+          "titular": "pessoa_juridica"
+        },
+        "internetdb": null,
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2022-05-01",
+          "capturas_aprox": 2378
+        },
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com"
+          ],
+          "provedor_email": "Google Workspace",
+          "spf": "v=spf1 include:_spf.google.com ~all",
+          "dmarc": null,
+          "dmarc_politica": null,
+          "caa": [],
+          "ns": [
+            "ada.ns.cloudflare.com",
+            "bob.ns.cloudflare.com"
+          ],
+          "provedor_dns": "Cloudflare",
+          "ipv6": true,
+          "dnssec": false,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [
+            "google"
+          ],
+          "spf_qualificador": "~all"
+        },
+        "http": {
+          "server": "cloudflare",
+          "x_powered_by": null,
+          "hsts": true,
+          "csp": false,
+          "x_frame_options": false,
+          "x_content_type_options": false,
+          "referrer_policy": false,
+          "alpn": "h2"
+        },
+        "email_tls": [
+          {
+            "mx": "aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          },
+          {
+            "mx": "alt1.aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          }
+        ]
       }
     },
     {
@@ -1902,7 +6105,7 @@
       "dns": {
         "ok": true,
         "ips": [
-          "203.0.113.131"
+          "203.0.113.89"
         ]
       },
       "hospedagem": {
@@ -1925,8 +6128,8 @@
           "chave": "RSA 2048",
           "assinatura": "sha256WithRSAEncryption",
           "hash_assinatura": "SHA256",
-          "valido_ate": "2027-01-30",
-          "dias_restantes": 57,
+          "valido_ate": "2026-12-23",
+          "dias_restantes": 19,
           "verificacao": "ok"
         },
         "assinatura_handshake": "rsa_pss_rsae_sha256",
@@ -1944,6 +6147,135 @@
         "cifra_simetrica": "AES-256-GCM",
         "hash": "SHA384",
         "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      },
+      "localizacao": {
+        "lat": -19.015444,
+        "lon": -40.533951,
+        "endereco": "Rua Fictícia G (exemplo)",
+        "bairro": "BAIRRO D (EXEMPLO)",
+        "precisao": "rua"
+      },
+      "validacao": {
+        "status": "nao_confirmado",
+        "pontuacao": 25,
+        "evidencias": [
+          {
+            "tipo": "email_cnpj",
+            "detalhe": "E-mail do cadastro CNPJ usa este domínio (exemplo)",
+            "peso": 25
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 15,
+          "emissores": {
+            "Sectigo": 12
+          },
+          "primeiro": "2011-01-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.empresa-m.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": null,
+          "cms_versao": null,
+          "bibliotecas": [
+            {
+              "nome": "Font Awesome",
+              "versao": "4.7.0",
+              "desatualizada": false
+            }
+          ],
+          "rastreadores": [
+            "Meta Pixel"
+          ],
+          "cookies": {
+            "total": 4,
+            "sem_secure": 4,
+            "sem_httponly": 0,
+            "sem_samesite": 3
+          },
+          "conteudo_misto": true,
+          "security_txt": false,
+          "politica_privacidade": false,
+          "banner_cookies": true
+        },
+        "rdap": {
+          "criado": "2011-05-02",
+          "expira": "2028-02-23",
+          "dias_para_expirar": 446,
+          "status": [
+            "active"
+          ],
+          "titular": "pessoa_juridica"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443
+          ],
+          "cves_total": 0,
+          "tags": []
+        },
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2010-06-01",
+          "capturas_aprox": 105
+        },
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [
+            "mail.exemplo.example"
+          ],
+          "provedor_email": "próprio",
+          "spf": "v=spf1 mx a ?all",
+          "dmarc": "v=DMARC1; p=none; rua=mailto:dmarc@exemplo.example",
+          "dmarc_politica": "none",
+          "caa": [
+            "0 issue \"letsencrypt.org\""
+          ],
+          "ns": [
+            "ns1.hospedagem-b.example"
+          ],
+          "provedor_dns": "Hospedagem nacional B (exemplo)",
+          "ipv6": false,
+          "dnssec": true,
+          "mta_sts": "v=STSv1; id=20260101",
+          "tls_rpt": null,
+          "dkim_seletores": [
+            "k1"
+          ],
+          "spf_qualificador": "?all"
+        },
+        "http": {
+          "server": "Apache",
+          "x_powered_by": null,
+          "hsts": false,
+          "csp": false,
+          "x_frame_options": false,
+          "x_content_type_options": true,
+          "referrer_policy": false,
+          "alpn": "http/1.1"
+        },
+        "email_tls": [
+          {
+            "mx": "mail.exemplo.example",
+            "starttls": true,
+            "pq_suporta": false,
+            "grupo_negociado": "secp384r1",
+            "versao": "TLSv1.2",
+            "cifra": "ECDHE-RSA-AES256-GCM-SHA384",
+            "erro": null
+          }
+        ]
       }
     },
     {
@@ -1962,7 +6294,7 @@
       "dns": {
         "ok": true,
         "ips": [
-          "198.51.100.55"
+          "198.51.100.153"
         ]
       },
       "hospedagem": {
@@ -1974,8 +6306,8 @@
         "ok": true,
         "http_status": 200,
         "url_final": "https://empresa-n.example/",
-        "http_redireciona_https": false,
-        "hsts": "max-age=31536000"
+        "http_redireciona_https": true,
+        "hsts": null
       },
       "tls": {
         "status": "ok",
@@ -1985,8 +6317,8 @@
           "chave": "RSA 2048",
           "assinatura": "sha256WithRSAEncryption",
           "hash_assinatura": "SHA256",
-          "valido_ate": "2027-05-10",
-          "dias_restantes": 157,
+          "valido_ate": "2027-08-31",
+          "dias_restantes": 270,
           "verificacao": "ok"
         },
         "assinatura_handshake": "rsa_pss_rsae_sha256",
@@ -2007,6 +6339,157 @@
         "cifra_simetrica": "AES-256-GCM",
         "hash": "SHA384",
         "cifra_tls12": null
+      },
+      "localizacao": {
+        "lat": -19.027684,
+        "lon": -40.538016,
+        "endereco": "Rua Fictícia H (exemplo)",
+        "bairro": "BAIRRO B (EXEMPLO)",
+        "precisao": "rua"
+      },
+      "validacao": {
+        "status": "provavel",
+        "pontuacao": 40,
+        "evidencias": [
+          {
+            "tipo": "email_cnpj",
+            "detalhe": "E-mail do cadastro CNPJ usa este domínio (exemplo)",
+            "peso": 25
+          },
+          {
+            "tipo": "pagina_cita_municipio",
+            "detalhe": "Página cita \"São Gabriel da Palha\" (exemplo)",
+            "peso": 15
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 5,
+          "emissores": {
+            "Let's Encrypt": 4,
+            "Google Trust Services": 1
+          },
+          "primeiro": "2024-09-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.empresa-n.example",
+            "mail.empresa-n.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": "WordPress",
+          "cms_versao": "5.8.1",
+          "bibliotecas": [
+            {
+              "nome": "Font Awesome",
+              "versao": "4.7.0",
+              "desatualizada": false
+            },
+            {
+              "nome": "jQuery",
+              "versao": "3.7.1",
+              "desatualizada": false
+            }
+          ],
+          "rastreadores": [
+            "Hotjar",
+            "YouTube (incorporado)"
+          ],
+          "cookies": {
+            "total": 4,
+            "sem_secure": 3,
+            "sem_httponly": 3,
+            "sem_samesite": 1
+          },
+          "conteudo_misto": false,
+          "security_txt": false,
+          "politica_privacidade": false,
+          "banner_cookies": true
+        },
+        "rdap": {
+          "criado": "2024-05-02",
+          "expira": "2028-04-04",
+          "dias_para_expirar": 487,
+          "status": [
+            "active"
+          ],
+          "titular": "pessoa_juridica"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443
+          ],
+          "cves_total": 0,
+          "tags": []
+        },
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2002-07-01",
+          "capturas_aprox": 1507
+        },
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com"
+          ],
+          "provedor_email": "Google Workspace",
+          "spf": "v=spf1 include:_spf.google.com ~all",
+          "dmarc": null,
+          "dmarc_politica": null,
+          "caa": [
+            "0 issue \"letsencrypt.org\""
+          ],
+          "ns": [
+            "ns-1.awsdns-01.org",
+            "ns-2.awsdns-02.com"
+          ],
+          "provedor_dns": "Amazon Route 53",
+          "ipv6": true,
+          "dnssec": false,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [],
+          "spf_qualificador": "~all"
+        },
+        "http": {
+          "server": "nginx",
+          "x_powered_by": null,
+          "hsts": false,
+          "csp": false,
+          "x_frame_options": true,
+          "x_content_type_options": true,
+          "referrer_policy": false,
+          "alpn": "h2"
+        },
+        "email_tls": [
+          {
+            "mx": "aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          },
+          {
+            "mx": "alt1.aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          }
+        ]
       }
     },
     {
@@ -2024,7 +6507,7 @@
       "dns": {
         "ok": true,
         "ips": [
-          "203.0.113.58"
+          "203.0.113.72"
         ]
       },
       "hospedagem": {
@@ -2047,8 +6530,8 @@
           "chave": "RSA 2048",
           "assinatura": "sha256WithRSAEncryption",
           "hash_assinatura": "SHA256",
-          "valido_ate": "2027-01-31",
-          "dias_restantes": 58,
+          "valido_ate": "2027-01-08",
+          "dias_restantes": 35,
           "verificacao": "ok"
         },
         "assinatura_handshake": "rsa_pkcs1_sha256",
@@ -2065,6 +6548,148 @@
         "cifra_simetrica": "AES-256-GCM",
         "hash": "SHA384",
         "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      },
+      "localizacao": {
+        "lat": -19.010307,
+        "lon": -40.537982,
+        "endereco": null,
+        "bairro": "BAIRRO B (EXEMPLO)",
+        "precisao": "bairro"
+      },
+      "validacao": {
+        "status": "confirmado",
+        "pontuacao": 70,
+        "evidencias": [
+          {
+            "tipo": "rdap_titular_cnpj",
+            "detalhe": "RDAP do registro.br: titular com o mesmo CNPJ (exemplo)",
+            "peso": 40
+          },
+          {
+            "tipo": "pagina_cita_cnpj",
+            "detalhe": "Rodapé da página inicial cita o CNPJ (exemplo)",
+            "peso": 30
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 15,
+          "emissores": {
+            "Google Trust Services": 12
+          },
+          "primeiro": "2021-04-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.empresa-o.example",
+            "mail.empresa-o.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": "Wix",
+          "cms_versao": null,
+          "bibliotecas": [
+            {
+              "nome": "jQuery",
+              "versao": "1.12.4",
+              "desatualizada": true
+            }
+          ],
+          "rastreadores": [],
+          "cookies": {
+            "total": 5,
+            "sem_secure": 1,
+            "sem_httponly": 5,
+            "sem_samesite": 4
+          },
+          "conteudo_misto": false,
+          "security_txt": false,
+          "politica_privacidade": true,
+          "banner_cookies": false
+        },
+        "rdap": {
+          "criado": "2021-05-02",
+          "expira": "2028-01-18",
+          "dias_para_expirar": 410,
+          "status": [
+            "active"
+          ],
+          "titular": "pessoa_fisica"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443
+          ],
+          "cves_total": 6,
+          "tags": []
+        },
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2011-08-01",
+          "capturas_aprox": 617
+        },
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com"
+          ],
+          "provedor_email": "Google Workspace",
+          "spf": "v=spf1 include:_spf.google.com ~all",
+          "dmarc": "v=DMARC1; p=quarantine; rua=mailto:dmarc@exemplo.example",
+          "dmarc_politica": "quarantine",
+          "caa": [
+            "0 issue \"letsencrypt.org\""
+          ],
+          "ns": [
+            "ns1.hostgator.com.br",
+            "ns2.hostgator.com.br"
+          ],
+          "provedor_dns": "HostGator",
+          "ipv6": false,
+          "dnssec": true,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [],
+          "spf_qualificador": "~all"
+        },
+        "http": {
+          "server": null,
+          "x_powered_by": "PHP/8.1.29",
+          "hsts": false,
+          "csp": false,
+          "x_frame_options": false,
+          "x_content_type_options": false,
+          "referrer_policy": false,
+          "alpn": "http/1.1"
+        },
+        "email_tls": [
+          {
+            "mx": "aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          },
+          {
+            "mx": "alt1.aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          }
+        ]
       }
     },
     {
@@ -2111,7 +6736,42 @@
         "cifra_tls12": null,
         "assinatura_handshake": null,
         "certificado": null
-      }
+      },
+      "localizacao": {
+        "lat": -19.018699,
+        "lon": -40.542358,
+        "endereco": null,
+        "bairro": "BAIRRO D (EXEMPLO)",
+        "precisao": "bairro"
+      },
+      "validacao": {
+        "status": "provavel",
+        "pontuacao": 40,
+        "evidencias": [
+          {
+            "tipo": "email_cnpj",
+            "detalhe": "E-mail do cadastro CNPJ usa este domínio (exemplo)",
+            "peso": 25
+          },
+          {
+            "tipo": "pagina_cita_municipio",
+            "detalhe": "Página cita \"São Gabriel da Palha\" (exemplo)",
+            "peso": 15
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": null,
+        "pagina": null,
+        "rdap": null,
+        "internetdb": null,
+        "reputacao": null,
+        "wayback": null,
+        "erros": [
+          "sem DNS: enriquecimento pulado"
+        ]
+      },
+      "passivo": null
     },
     {
       "dominio": "empresa-q.example",
@@ -2129,8 +6789,8 @@
       "dns": {
         "ok": true,
         "ips": [
-          "192.0.2.222",
-          "192.0.2.65"
+          "192.0.2.129",
+          "192.0.2.173"
         ]
       },
       "hospedagem": {
@@ -2143,7 +6803,7 @@
         "http_status": 200,
         "url_final": "https://empresa-q.example/",
         "http_redireciona_https": true,
-        "hsts": "max-age=31536000; includeSubDomains"
+        "hsts": "max-age=15552000"
       },
       "tls": {
         "status": "interceptado",
@@ -2171,6 +6831,158 @@
         "cifra_simetrica": "AES-256-GCM",
         "hash": "SHA384",
         "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      },
+      "localizacao": {
+        "lat": -19.020202,
+        "lon": -40.545051,
+        "endereco": "Rua Fictícia K, 262 (exemplo)",
+        "bairro": "BAIRRO D (EXEMPLO)",
+        "precisao": "endereco"
+      },
+      "validacao": {
+        "status": "confirmado",
+        "pontuacao": 70,
+        "evidencias": [
+          {
+            "tipo": "email_cnpj",
+            "detalhe": "E-mail do cadastro CNPJ usa este domínio (exemplo)",
+            "peso": 25
+          },
+          {
+            "tipo": "pagina_cita_cnpj",
+            "detalhe": "Rodapé da página inicial cita o CNPJ (exemplo)",
+            "peso": 30
+          },
+          {
+            "tipo": "pagina_cita_municipio",
+            "detalhe": "Página cita \"São Gabriel da Palha\" (exemplo)",
+            "peso": 15
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 2,
+          "emissores": {
+            "Google Trust Services": 2,
+            "Amazon": 1
+          },
+          "primeiro": "2016-09-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.empresa-q.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": "Wix",
+          "cms_versao": null,
+          "bibliotecas": [
+            {
+              "nome": "jQuery UI",
+              "versao": "1.12.1",
+              "desatualizada": true
+            },
+            {
+              "nome": "jQuery",
+              "versao": "1.12.4",
+              "desatualizada": true
+            }
+          ],
+          "rastreadores": [],
+          "cookies": {
+            "total": 4,
+            "sem_secure": 2,
+            "sem_httponly": 0,
+            "sem_samesite": 1
+          },
+          "conteudo_misto": true,
+          "security_txt": true,
+          "politica_privacidade": true,
+          "banner_cookies": true
+        },
+        "rdap": {
+          "criado": "2016-05-02",
+          "expira": "2027-12-09",
+          "dias_para_expirar": 370,
+          "status": [
+            "active"
+          ],
+          "titular": "pessoa_juridica"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443
+          ],
+          "cves_total": 0,
+          "tags": []
+        },
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2001-01-01",
+          "capturas_aprox": 2483
+        },
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com"
+          ],
+          "provedor_email": "Google Workspace",
+          "spf": "v=spf1 include:_spf.google.com ~all",
+          "dmarc": "v=DMARC1; p=quarantine; rua=mailto:dmarc@exemplo.example",
+          "dmarc_politica": "quarantine",
+          "caa": [
+            "0 issue \"letsencrypt.org\""
+          ],
+          "ns": [
+            "ada.ns.cloudflare.com",
+            "bob.ns.cloudflare.com"
+          ],
+          "provedor_dns": "Cloudflare",
+          "ipv6": true,
+          "dnssec": false,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [],
+          "spf_qualificador": "~all"
+        },
+        "http": {
+          "server": "cloudflare",
+          "x_powered_by": null,
+          "hsts": true,
+          "csp": false,
+          "x_frame_options": true,
+          "x_content_type_options": false,
+          "referrer_policy": false,
+          "alpn": "h2"
+        },
+        "email_tls": [
+          {
+            "mx": "aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          },
+          {
+            "mx": "alt1.aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          }
+        ]
       }
     },
     {
@@ -2188,7 +7000,7 @@
       "dns": {
         "ok": true,
         "ips": [
-          "198.51.100.61"
+          "198.51.100.67"
         ]
       },
       "hospedagem": {
@@ -2211,8 +7023,8 @@
           "chave": "RSA 2048",
           "assinatura": "sha256WithRSAEncryption",
           "hash_assinatura": "SHA256",
-          "valido_ate": "2027-08-13",
-          "dias_restantes": 252,
+          "valido_ate": "2027-06-19",
+          "dias_restantes": 197,
           "verificacao": "ok"
         },
         "assinatura_handshake": "rsa_pss_rsae_sha256",
@@ -2230,6 +7042,145 @@
         "cifra_simetrica": "AES-256-GCM",
         "hash": "SHA384",
         "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      },
+      "localizacao": {
+        "lat": -19.019396,
+        "lon": -40.53689,
+        "endereco": "Rua Fictícia L, 269 (exemplo)",
+        "bairro": "CENTRO",
+        "precisao": "endereco"
+      },
+      "validacao": {
+        "status": "descartado",
+        "pontuacao": -30,
+        "evidencias": [
+          {
+            "tipo": "dominio_compartilhado",
+            "detalhe": "Mesmo domínio aparece em CNPJs de outros municípios (exemplo)",
+            "peso": -30
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 36,
+          "emissores": {
+            "GlobalSign": 29
+          },
+          "primeiro": "2023-07-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.empresa-r.example",
+            "mail.empresa-r.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": "WordPress",
+          "cms_versao": "6.6.2",
+          "bibliotecas": [
+            {
+              "nome": "jQuery",
+              "versao": "3.7.1",
+              "desatualizada": false
+            }
+          ],
+          "rastreadores": [
+            "YouTube (incorporado)"
+          ],
+          "cookies": {
+            "total": 1,
+            "sem_secure": 0,
+            "sem_httponly": 1,
+            "sem_samesite": 1
+          },
+          "conteudo_misto": false,
+          "security_txt": false,
+          "politica_privacidade": false,
+          "banner_cookies": false
+        },
+        "rdap": {
+          "criado": "2023-05-02",
+          "expira": "2027-04-03",
+          "dias_para_expirar": 120,
+          "status": [
+            "active"
+          ],
+          "titular": "pessoa_juridica"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443
+          ],
+          "cves_total": 0,
+          "tags": []
+        },
+        "reputacao": {
+          "listado": true,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2020-02-01",
+          "capturas_aprox": 605
+        },
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [
+            "mx.a.locaweb.com.br",
+            "mx.b.locaweb.com.br"
+          ],
+          "provedor_email": "Locaweb",
+          "spf": "v=spf1 include:_spf.locaweb.com.br ~all",
+          "dmarc": "v=DMARC1; p=reject; rua=mailto:dmarc@exemplo.example",
+          "dmarc_politica": "reject",
+          "caa": [],
+          "ns": [
+            "ns1.locaweb.com.br",
+            "ns2.locaweb.com.br"
+          ],
+          "provedor_dns": "Locaweb",
+          "ipv6": false,
+          "dnssec": false,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [
+            "default"
+          ],
+          "spf_qualificador": "~all"
+        },
+        "http": {
+          "server": "Apache",
+          "x_powered_by": "PHP/7.4.33",
+          "hsts": false,
+          "csp": false,
+          "x_frame_options": false,
+          "x_content_type_options": true,
+          "referrer_policy": false,
+          "alpn": "h2"
+        },
+        "email_tls": [
+          {
+            "mx": "mx.a.locaweb.com.br",
+            "starttls": true,
+            "pq_suporta": false,
+            "grupo_negociado": "secp256r1",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          },
+          {
+            "mx": "mx.b.locaweb.com.br",
+            "starttls": true,
+            "pq_suporta": false,
+            "grupo_negociado": "secp256r1",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          }
+        ]
       }
     },
     {
@@ -2247,7 +7198,7 @@
       "dns": {
         "ok": true,
         "ips": [
-          "192.0.2.8"
+          "192.0.2.159"
         ]
       },
       "hospedagem": {
@@ -2270,8 +7221,8 @@
           "chave": "RSA 2048",
           "assinatura": "sha256WithRSAEncryption",
           "hash_assinatura": "SHA256",
-          "valido_ate": "2026-12-28",
-          "dias_restantes": 24,
+          "valido_ate": "2026-12-20",
+          "dias_restantes": 16,
           "verificacao": "unable to get local issuer certificate"
         },
         "assinatura_handshake": "rsa_pss_rsae_sha256",
@@ -2289,6 +7240,144 @@
         "cifra_simetrica": "AES-256-GCM",
         "hash": "SHA384",
         "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      },
+      "localizacao": {
+        "lat": -19.006514,
+        "lon": -40.530672,
+        "endereco": "Rua Fictícia M, 276 (exemplo)",
+        "bairro": "CENTRO",
+        "precisao": "endereco"
+      },
+      "validacao": {
+        "status": "nao_confirmado",
+        "pontuacao": 15,
+        "evidencias": [
+          {
+            "tipo": "pagina_cita_nome",
+            "detalhe": "Título da página contém a razão social (exemplo)",
+            "peso": 15
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 2,
+          "emissores": {
+            "Amazon": 2
+          },
+          "primeiro": "2009-02-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.empresa-s.example",
+            "mail.empresa-s.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": null,
+          "cms_versao": null,
+          "bibliotecas": [
+            {
+              "nome": "jQuery",
+              "versao": "1.12.4",
+              "desatualizada": true
+            }
+          ],
+          "rastreadores": [
+            "Google Analytics",
+            "Google Tag Manager",
+            "Meta Pixel"
+          ],
+          "cookies": {
+            "total": 4,
+            "sem_secure": 2,
+            "sem_httponly": 0,
+            "sem_samesite": 0
+          },
+          "conteudo_misto": true,
+          "security_txt": false,
+          "politica_privacidade": true,
+          "banner_cookies": true
+        },
+        "rdap": {
+          "criado": "2009-05-02",
+          "expira": "2026-12-05",
+          "dias_para_expirar": 1,
+          "status": [
+            "active"
+          ],
+          "titular": "pessoa_juridica"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443
+          ],
+          "cves_total": 14,
+          "tags": []
+        },
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": null,
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com"
+          ],
+          "provedor_email": "Google Workspace",
+          "spf": "v=spf1 include:_spf.google.com ~all",
+          "dmarc": "v=DMARC1; p=quarantine; rua=mailto:dmarc@exemplo.example",
+          "dmarc_politica": "quarantine",
+          "caa": [
+            "0 issue \"letsencrypt.org\""
+          ],
+          "ns": [
+            "ns1.dns-parking.com",
+            "ns2.dns-parking.com"
+          ],
+          "provedor_dns": "Hostinger",
+          "ipv6": false,
+          "dnssec": true,
+          "mta_sts": "v=STSv1; id=20260101",
+          "tls_rpt": null,
+          "dkim_seletores": [],
+          "spf_qualificador": "~all"
+        },
+        "http": {
+          "server": "LiteSpeed",
+          "x_powered_by": "PHP/8.2.20",
+          "hsts": true,
+          "csp": false,
+          "x_frame_options": false,
+          "x_content_type_options": false,
+          "referrer_policy": false,
+          "alpn": "h2"
+        },
+        "email_tls": [
+          {
+            "mx": "aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          },
+          {
+            "mx": "alt1.aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          }
+        ]
       }
     },
     {
@@ -2307,7 +7396,7 @@
       "dns": {
         "ok": true,
         "ips": [
-          "198.51.100.193"
+          "198.51.100.152"
         ]
       },
       "hospedagem": {
@@ -2320,7 +7409,7 @@
         "http_status": 200,
         "url_final": "https://entidade-a.example/",
         "http_redireciona_https": true,
-        "hsts": "max-age=31536000"
+        "hsts": null
       },
       "tls": {
         "status": "ok",
@@ -2330,8 +7419,8 @@
           "chave": "RSA 2048",
           "assinatura": "sha256WithRSAEncryption",
           "hash_assinatura": "SHA256",
-          "valido_ate": "2027-01-03",
-          "dias_restantes": 30,
+          "valido_ate": "2026-12-22",
+          "dias_restantes": 18,
           "verificacao": "ok"
         },
         "assinatura_handshake": "rsa_pkcs1_sha256",
@@ -2350,6 +7439,139 @@
         "cifra_simetrica": "AES-256-GCM",
         "hash": "SHA384",
         "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      },
+      "localizacao": {
+        "lat": -19.030999,
+        "lon": -40.535667,
+        "endereco": "Rua Fictícia N (exemplo)",
+        "bairro": "BAIRRO A (EXEMPLO)",
+        "precisao": "rua"
+      },
+      "validacao": {
+        "status": "confirmado",
+        "pontuacao": 70,
+        "evidencias": [
+          {
+            "tipo": "email_cnpj",
+            "detalhe": "E-mail do cadastro CNPJ usa este domínio (exemplo)",
+            "peso": 25
+          },
+          {
+            "tipo": "pagina_cita_cnpj",
+            "detalhe": "Rodapé da página inicial cita o CNPJ (exemplo)",
+            "peso": 30
+          },
+          {
+            "tipo": "pagina_cita_municipio",
+            "detalhe": "Página cita \"São Gabriel da Palha\" (exemplo)",
+            "peso": 15
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 36,
+          "emissores": {
+            "GlobalSign": 29,
+            "DigiCert": 7
+          },
+          "primeiro": "2012-02-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.entidade-a.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": "WordPress",
+          "cms_versao": "6.6.2",
+          "bibliotecas": [
+            {
+              "nome": "jQuery",
+              "versao": "3.7.1",
+              "desatualizada": false
+            }
+          ],
+          "rastreadores": [],
+          "cookies": {
+            "total": 3,
+            "sem_secure": 1,
+            "sem_httponly": 1,
+            "sem_samesite": 3
+          },
+          "conteudo_misto": false,
+          "security_txt": false,
+          "politica_privacidade": false,
+          "banner_cookies": true
+        },
+        "rdap": {
+          "criado": "2012-05-02",
+          "expira": "2028-01-13",
+          "dias_para_expirar": 405,
+          "status": [
+            "active"
+          ],
+          "titular": "desconhecido"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443
+          ],
+          "cves_total": 0,
+          "tags": []
+        },
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": null,
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [
+            "mail.exemplo.example"
+          ],
+          "provedor_email": "próprio",
+          "spf": null,
+          "dmarc": null,
+          "dmarc_politica": null,
+          "caa": [],
+          "ns": [
+            "ns1.provedor-a.example"
+          ],
+          "provedor_dns": "Provedor regional A (exemplo)",
+          "ipv6": false,
+          "dnssec": false,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [
+            "default"
+          ],
+          "spf_qualificador": null
+        },
+        "http": {
+          "server": "nginx/1.18.0",
+          "x_powered_by": null,
+          "hsts": false,
+          "csp": false,
+          "x_frame_options": true,
+          "x_content_type_options": false,
+          "referrer_policy": true,
+          "alpn": "http/1.1"
+        },
+        "email_tls": [
+          {
+            "mx": "mail.exemplo.example",
+            "starttls": true,
+            "pq_suporta": false,
+            "grupo_negociado": "secp384r1",
+            "versao": "TLSv1.2",
+            "cifra": "ECDHE-RSA-AES256-GCM-SHA384",
+            "erro": null
+          }
+        ]
       }
     },
     {
@@ -2367,8 +7589,8 @@
       "dns": {
         "ok": true,
         "ips": [
-          "192.0.2.12",
-          "192.0.2.205"
+          "192.0.2.110",
+          "192.0.2.231"
         ]
       },
       "hospedagem": {
@@ -2380,8 +7602,8 @@
         "ok": true,
         "http_status": 200,
         "url_final": "https://entidade-b.example/",
-        "http_redireciona_https": true,
-        "hsts": "max-age=15552000"
+        "http_redireciona_https": false,
+        "hsts": "max-age=31536000"
       },
       "tls": {
         "status": "ok",
@@ -2391,8 +7613,8 @@
           "chave": "EC P-256",
           "assinatura": "ecdsa-with-SHA256",
           "hash_assinatura": "SHA256",
-          "valido_ate": "2027-01-15",
-          "dias_restantes": 42,
+          "valido_ate": "2027-02-01",
+          "dias_restantes": 59,
           "verificacao": "ok"
         },
         "assinatura_handshake": "ecdsa_secp256r1_sha256",
@@ -2412,6 +7634,148 @@
         "cifra_simetrica": "AES-256-GCM",
         "hash": "SHA384",
         "cifra_tls12": "ECDHE-ECDSA-AES256-GCM-SHA384"
+      },
+      "localizacao": null,
+      "validacao": {
+        "status": "confirmado",
+        "pontuacao": 70,
+        "evidencias": [
+          {
+            "tipo": "rdap_titular_cnpj",
+            "detalhe": "RDAP do registro.br: titular com o mesmo CNPJ (exemplo)",
+            "peso": 40
+          },
+          {
+            "tipo": "pagina_cita_cnpj",
+            "detalhe": "Rodapé da página inicial cita o CNPJ (exemplo)",
+            "peso": 30
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 10,
+          "emissores": {
+            "Amazon": 8
+          },
+          "primeiro": "2011-04-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.entidade-b.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": null,
+          "cms_versao": null,
+          "bibliotecas": [
+            {
+              "nome": "Font Awesome",
+              "versao": "4.7.0",
+              "desatualizada": false
+            }
+          ],
+          "rastreadores": [
+            "Google Analytics",
+            "Google Tag Manager"
+          ],
+          "cookies": {
+            "total": 1,
+            "sem_secure": 1,
+            "sem_httponly": 1,
+            "sem_samesite": 1
+          },
+          "conteudo_misto": false,
+          "security_txt": false,
+          "politica_privacidade": false,
+          "banner_cookies": true
+        },
+        "rdap": {
+          "criado": "2011-05-02",
+          "expira": "2028-02-06",
+          "dias_para_expirar": 429,
+          "status": [
+            "active"
+          ],
+          "titular": "desconhecido"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443,
+            8080,
+            3389
+          ],
+          "cves_total": 0,
+          "tags": [
+            "cdn"
+          ]
+        },
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2006-05-01",
+          "capturas_aprox": 2448
+        },
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com"
+          ],
+          "provedor_email": "Google Workspace",
+          "spf": "v=spf1 include:_spf.google.com ~all",
+          "dmarc": "v=DMARC1; p=quarantine; rua=mailto:dmarc@exemplo.example",
+          "dmarc_politica": "quarantine",
+          "caa": [],
+          "ns": [
+            "ada.ns.cloudflare.com",
+            "bob.ns.cloudflare.com"
+          ],
+          "provedor_dns": "Cloudflare",
+          "ipv6": true,
+          "dnssec": false,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [
+            "google"
+          ],
+          "spf_qualificador": "~all"
+        },
+        "http": {
+          "server": "cloudflare",
+          "x_powered_by": null,
+          "hsts": true,
+          "csp": false,
+          "x_frame_options": true,
+          "x_content_type_options": false,
+          "referrer_policy": true,
+          "alpn": "h2"
+        },
+        "email_tls": [
+          {
+            "mx": "aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          },
+          {
+            "mx": "alt1.aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          }
+        ]
       }
     },
     {
@@ -2429,7 +7793,7 @@
       "dns": {
         "ok": true,
         "ips": [
-          "203.0.113.49"
+          "203.0.113.90"
         ]
       },
       "hospedagem": {
@@ -2442,7 +7806,7 @@
         "http_status": 200,
         "url_final": "https://entidade-c.example/",
         "http_redireciona_https": true,
-        "hsts": null
+        "hsts": "max-age=15552000"
       },
       "tls": {
         "status": "ok",
@@ -2452,8 +7816,8 @@
           "chave": "RSA 2048",
           "assinatura": "sha256WithRSAEncryption",
           "hash_assinatura": "SHA256",
-          "valido_ate": "2027-02-05",
-          "dias_restantes": 63,
+          "valido_ate": "2026-12-24",
+          "dias_restantes": 20,
           "verificacao": "ok"
         },
         "assinatura_handshake": "rsa_pss_rsae_sha256",
@@ -2471,6 +7835,157 @@
         "cifra_simetrica": "AES-256-GCM",
         "hash": "SHA384",
         "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      },
+      "localizacao": {
+        "lat": -19.014306,
+        "lon": -40.524031,
+        "endereco": "Rua Fictícia P, 297 (exemplo)",
+        "bairro": "BAIRRO A (EXEMPLO)",
+        "precisao": "endereco"
+      },
+      "validacao": {
+        "status": "provavel",
+        "pontuacao": 30,
+        "evidencias": [
+          {
+            "tipo": "pagina_cita_municipio",
+            "detalhe": "Página cita \"São Gabriel da Palha\" (exemplo)",
+            "peso": 15
+          },
+          {
+            "tipo": "pagina_cita_nome",
+            "detalhe": "Título da página contém a razão social (exemplo)",
+            "peso": 15
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 12,
+          "emissores": {
+            "Let's Encrypt": 10,
+            "DigiCert": 2
+          },
+          "primeiro": "2020-04-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.entidade-c.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": null,
+          "cms_versao": null,
+          "bibliotecas": [
+            {
+              "nome": "jQuery",
+              "versao": "1.12.4",
+              "desatualizada": true
+            },
+            {
+              "nome": "jQuery",
+              "versao": "1.12.4",
+              "desatualizada": true
+            }
+          ],
+          "rastreadores": [
+            "Google Analytics",
+            "YouTube (incorporado)"
+          ],
+          "cookies": {
+            "total": 6,
+            "sem_secure": 3,
+            "sem_httponly": 3,
+            "sem_samesite": 0
+          },
+          "conteudo_misto": true,
+          "security_txt": false,
+          "politica_privacidade": true,
+          "banner_cookies": false
+        },
+        "rdap": {
+          "criado": "2020-05-02",
+          "expira": "2028-07-24",
+          "dias_para_expirar": 598,
+          "status": [
+            "active"
+          ],
+          "titular": "pessoa_juridica"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443,
+            110
+          ],
+          "cves_total": 0,
+          "tags": []
+        },
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2001-06-01",
+          "capturas_aprox": 2470
+        },
+        "erros": []
+      },
+      "passivo": {
+        "dns": {
+          "mx": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com"
+          ],
+          "provedor_email": "Google Workspace",
+          "spf": "v=spf1 include:_spf.google.com ~all",
+          "dmarc": "v=DMARC1; p=none; rua=mailto:dmarc@exemplo.example",
+          "dmarc_politica": "none",
+          "caa": [],
+          "ns": [
+            "ns1.hostgator.com.br",
+            "ns2.hostgator.com.br"
+          ],
+          "provedor_dns": "HostGator",
+          "ipv6": true,
+          "dnssec": false,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [
+            "google"
+          ],
+          "spf_qualificador": "~all"
+        },
+        "http": {
+          "server": "Apache",
+          "x_powered_by": null,
+          "hsts": true,
+          "csp": true,
+          "x_frame_options": true,
+          "x_content_type_options": false,
+          "referrer_policy": false,
+          "alpn": "h2"
+        },
+        "email_tls": [
+          {
+            "mx": "aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          },
+          {
+            "mx": "alt1.aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          }
+        ]
       }
     },
     {
@@ -2488,7 +8003,7 @@
       "dns": {
         "ok": true,
         "ips": [
-          "192.0.2.138"
+          "192.0.2.128"
         ]
       },
       "hospedagem": {
@@ -2511,8 +8026,8 @@
           "chave": "EC P-256",
           "assinatura": "ecdsa-with-SHA384",
           "hash_assinatura": "SHA384",
-          "valido_ate": "2027-01-10",
-          "dias_restantes": 37,
+          "valido_ate": "2026-12-19",
+          "dias_restantes": 15,
           "verificacao": "ok"
         },
         "assinatura_handshake": "ecdsa_secp256r1_sha256",
@@ -2534,6 +8049,146 @@
         "cifra_simetrica": "AES-256-GCM",
         "hash": "SHA384",
         "cifra_tls12": "ECDHE-ECDSA-AES256-GCM-SHA384"
+      },
+      "localizacao": {
+        "lat": -19.01649,
+        "lon": -40.539826,
+        "endereco": null,
+        "bairro": "BAIRRO A (EXEMPLO)",
+        "precisao": "bairro"
+      },
+      "validacao": {
+        "status": "nao_confirmado",
+        "pontuacao": 25,
+        "evidencias": [
+          {
+            "tipo": "email_cnpj",
+            "detalhe": "E-mail do cadastro CNPJ usa este domínio (exemplo)",
+            "peso": 25
+          }
+        ]
+      },
+      "enriquecimento": {
+        "ct": {
+          "certificados": 25,
+          "emissores": {
+            "Sectigo": 20,
+            "Let's Encrypt": 5
+          },
+          "primeiro": "2023-07-15",
+          "ultimo": "2026-11-20",
+          "subdominios": [
+            "www.site-desconhecido.example"
+          ]
+        },
+        "pagina": {
+          "titulo": "Página inicial (exemplo)",
+          "cms": "Joomla",
+          "cms_versao": "3.10.12",
+          "bibliotecas": [
+            {
+              "nome": "Bootstrap",
+              "versao": "5.3.3",
+              "desatualizada": false
+            }
+          ],
+          "rastreadores": [],
+          "cookies": {
+            "total": 4,
+            "sem_secure": 2,
+            "sem_httponly": 2,
+            "sem_samesite": 4
+          },
+          "conteudo_misto": false,
+          "security_txt": false,
+          "politica_privacidade": false,
+          "banner_cookies": false
+        },
+        "rdap": {
+          "criado": "2023-05-02",
+          "expira": "2028-03-31",
+          "dias_para_expirar": 483,
+          "status": [
+            "active"
+          ],
+          "titular": "pessoa_juridica"
+        },
+        "internetdb": {
+          "portas": [
+            80,
+            443,
+            143
+          ],
+          "cves_total": 0,
+          "tags": []
+        },
+        "reputacao": {
+          "listado": false,
+          "listas": []
+        },
+        "wayback": {
+          "primeiro_registro": "2012-07-01",
+          "capturas_aprox": 1986
+        },
+        "erros": [
+          "wayback: tempo esgotado (exemplo)"
+        ]
+      },
+      "passivo": {
+        "dns": {
+          "mx": [
+            "aspmx.l.google.com",
+            "alt1.aspmx.l.google.com"
+          ],
+          "provedor_email": "Google Workspace",
+          "spf": "v=spf1 include:_spf.google.com ~all",
+          "dmarc": "v=DMARC1; p=reject; rua=mailto:dmarc@exemplo.example",
+          "dmarc_politica": "reject",
+          "caa": [],
+          "ns": [
+            "ns1.dns-parking.com",
+            "ns2.dns-parking.com"
+          ],
+          "provedor_dns": "Hostinger",
+          "ipv6": true,
+          "dnssec": false,
+          "mta_sts": null,
+          "tls_rpt": null,
+          "dkim_seletores": [
+            "selector1"
+          ],
+          "spf_qualificador": "~all"
+        },
+        "http": {
+          "server": "LiteSpeed",
+          "x_powered_by": "PHP/8.2.20",
+          "hsts": false,
+          "csp": false,
+          "x_frame_options": false,
+          "x_content_type_options": false,
+          "referrer_policy": false,
+          "alpn": "h2"
+        },
+        "email_tls": [
+          {
+            "mx": "aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          },
+          {
+            "mx": "alt1.aspmx.l.google.com",
+            "starttls": true,
+            "pq_suporta": true,
+            "grupo_negociado": "X25519MLKEM768",
+            "versao": "TLSv1.3",
+            "cifra": "TLS_AES_256_GCM_SHA384",
+            "erro": null
+          }
+        ]
       }
     }
   ]
