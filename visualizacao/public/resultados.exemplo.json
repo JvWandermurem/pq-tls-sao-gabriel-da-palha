@@ -1,0 +1,2540 @@
+{
+  "gerado_em": "2026-12-04T15:00:00Z",
+  "municipio": "São Gabriel da Palha - ES",
+  "ponto_de_medicao": {
+    "descricao": "EXEMPLO FICTÍCIO — nenhum dado de TLS deste arquivo foi medido",
+    "openssl": "OpenSSL 3.5.7",
+    "interceptacao_detectada": false
+  },
+  "metodologia": "DADOS DE EXEMPLO: os resultados de TLS são inventados. Apenas os 5 domínios públicos reais (prefeitura, câmara, NFS-e, transparência e IPREV) existem; os demais são fictícios (.example). Domínios descobertos via CNPJ (e-mail), portal da prefeitura, OSM e crt.sh. Para cada host: handshake oferecendo apenas grupos PQ/híbridos (suporta) e handshake com PQ primeiro e clássicos depois (negociado), como no artigo de referência.",
+  "dominios": [
+    {
+      "dominio": "saogabriel.es.gov.br",
+      "host_testado": "saogabriel.es.gov.br",
+      "entidade": "Prefeitura Municipal de São Gabriel da Palha",
+      "nome_fantasia": null,
+      "cnpj": "27174127000100",
+      "setor": "publico",
+      "categoria": "prefeitura",
+      "cnae": "8411600",
+      "fontes": [
+        "portal_prefeitura",
+        "semente"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "192.0.2.130"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS28573",
+        "org": "Claro NXT",
+        "pais": "BR"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://saogabriel.es.gov.br/",
+        "http_redireciona_https": true,
+        "hsts": null
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "Let's Encrypt R12",
+          "chave": "RSA 2048",
+          "assinatura": "sha256WithRSAEncryption",
+          "hash_assinatura": "SHA256",
+          "valido_ate": "2027-01-28",
+          "dias_restantes": 55,
+          "verificacao": "ok"
+        },
+        "assinatura_handshake": "rsa_pkcs1_sha256",
+        "pq": {
+          "suporta": false,
+          "grupo_negociado": "secp256r1",
+          "grupos_pq_aceitos": []
+        },
+        "versao": "TLSv1.2",
+        "versoes_aceitas": [
+          "TLSv1",
+          "TLSv1.1",
+          "TLSv1.2"
+        ],
+        "cifra": "ECDHE-RSA-AES256-GCM-SHA384",
+        "cifra_simetrica": "AES-256-GCM",
+        "hash": "SHA384",
+        "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      }
+    },
+    {
+      "dominio": "camarasgp.es.gov.br",
+      "host_testado": "camarasgp.es.gov.br",
+      "entidade": "Câmara Municipal de São Gabriel da Palha",
+      "nome_fantasia": null,
+      "cnpj": null,
+      "setor": "publico",
+      "categoria": "camara",
+      "cnae": "8411600",
+      "fontes": [
+        "portal_prefeitura",
+        "crtsh",
+        "semente"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "192.0.2.173",
+          "192.0.2.131"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS13335",
+        "org": "Cloudflare, Inc.",
+        "pais": "US"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://camarasgp.es.gov.br/",
+        "http_redireciona_https": true,
+        "hsts": "max-age=31536000"
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "Google Trust Services WE1",
+          "chave": "EC P-256",
+          "assinatura": "ecdsa-with-SHA256",
+          "hash_assinatura": "SHA256",
+          "valido_ate": "2027-02-11",
+          "dias_restantes": 69,
+          "verificacao": "ok"
+        },
+        "assinatura_handshake": "ecdsa_secp256r1_sha256",
+        "pq": {
+          "suporta": true,
+          "grupo_negociado": "X25519MLKEM768",
+          "grupos_pq_aceitos": [
+            "X25519MLKEM768"
+          ]
+        },
+        "versao": "TLSv1.3",
+        "versoes_aceitas": [
+          "TLSv1.2",
+          "TLSv1.3"
+        ],
+        "cifra": "TLS_AES_256_GCM_SHA384",
+        "cifra_simetrica": "AES-256-GCM",
+        "hash": "SHA384",
+        "cifra_tls12": "ECDHE-ECDSA-AES256-GCM-SHA384"
+      }
+    },
+    {
+      "dominio": "es-saogabrieldapalha-pm-nfs.cloud.el.com.br",
+      "host_testado": "es-saogabrieldapalha-pm-nfs.cloud.el.com.br",
+      "entidade": "Prefeitura Municipal de São Gabriel da Palha — sistema de NFS-e",
+      "nome_fantasia": null,
+      "cnpj": "27174127000100",
+      "setor": "publico",
+      "categoria": "sistema_terceirizado",
+      "cnae": "8411600",
+      "fontes": [
+        "portal_prefeitura"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "198.51.100.250"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS16509",
+        "org": "Amazon.com, Inc.",
+        "pais": "BR"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://es-saogabrieldapalha-pm-nfs.cloud.el.com.br/",
+        "http_redireciona_https": true,
+        "hsts": null
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "Amazon RSA 2048 M03",
+          "chave": "RSA 2048",
+          "assinatura": "sha256WithRSAEncryption",
+          "hash_assinatura": "SHA256",
+          "valido_ate": "2027-06-20",
+          "dias_restantes": 198,
+          "verificacao": "ok"
+        },
+        "assinatura_handshake": "rsa_pss_rsae_sha256",
+        "pq": {
+          "suporta": false,
+          "grupo_negociado": "secp256r1",
+          "grupos_pq_aceitos": []
+        },
+        "versao": "TLSv1.3",
+        "versoes_aceitas": [
+          "TLSv1.2",
+          "TLSv1.3"
+        ],
+        "cifra": "TLS_AES_256_GCM_SHA384",
+        "cifra_simetrica": "AES-256-GCM",
+        "hash": "SHA384",
+        "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      }
+    },
+    {
+      "dominio": "saogabrieldapalha-es.portaltp.com.br",
+      "host_testado": "saogabrieldapalha-es.portaltp.com.br",
+      "entidade": "Prefeitura Municipal de São Gabriel da Palha — Portal da Transparência",
+      "nome_fantasia": null,
+      "cnpj": "27174127000100",
+      "setor": "publico",
+      "categoria": "sistema_terceirizado",
+      "cnae": "8411600",
+      "fontes": [
+        "portal_prefeitura"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "192.0.2.65"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS8075",
+        "org": "Microsoft Corporation",
+        "pais": "BR"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://saogabrieldapalha-es.portaltp.com.br/",
+        "http_redireciona_https": false,
+        "hsts": "max-age=15552000"
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+          "chave": "RSA 2048",
+          "assinatura": "sha256WithRSAEncryption",
+          "hash_assinatura": "SHA256",
+          "valido_ate": "2027-06-17",
+          "dias_restantes": 195,
+          "verificacao": "ok"
+        },
+        "assinatura_handshake": "rsa_pkcs1_sha256",
+        "pq": {
+          "suporta": false,
+          "grupo_negociado": "secp256r1",
+          "grupos_pq_aceitos": []
+        },
+        "versao": "TLSv1.2",
+        "versoes_aceitas": [
+          "TLSv1.2"
+        ],
+        "cifra": "ECDHE-RSA-AES128-GCM-SHA256",
+        "cifra_simetrica": "AES-128-GCM",
+        "hash": "SHA256",
+        "cifra_tls12": "ECDHE-RSA-AES128-GCM-SHA256"
+      }
+    },
+    {
+      "dominio": "iprevsaogabrieldapalha-es.portaltp.com.br",
+      "host_testado": "iprevsaogabrieldapalha-es.portaltp.com.br",
+      "entidade": "Instituto de Previdência dos Servidores de São Gabriel da Palha (IPREV) — portal",
+      "nome_fantasia": null,
+      "cnpj": null,
+      "setor": "publico",
+      "categoria": "autarquia",
+      "cnae": "8430200",
+      "fontes": [
+        "portal_prefeitura"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "192.0.2.113"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS8075",
+        "org": "Microsoft Corporation",
+        "pais": "BR"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://iprevsaogabrieldapalha-es.portaltp.com.br/",
+        "http_redireciona_https": true,
+        "hsts": "max-age=15552000"
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+          "chave": "RSA 2048",
+          "assinatura": "sha256WithRSAEncryption",
+          "hash_assinatura": "SHA256",
+          "valido_ate": "2027-11-03",
+          "dias_restantes": 334,
+          "verificacao": "ok"
+        },
+        "assinatura_handshake": "rsa_pkcs1_sha256",
+        "pq": {
+          "suporta": false,
+          "grupo_negociado": "secp256r1",
+          "grupos_pq_aceitos": []
+        },
+        "versao": "TLSv1.2",
+        "versoes_aceitas": [
+          "TLSv1.2"
+        ],
+        "cifra": "ECDHE-RSA-AES128-GCM-SHA256",
+        "cifra_simetrica": "AES-128-GCM",
+        "hash": "SHA256",
+        "cifra_tls12": "ECDHE-RSA-AES128-GCM-SHA256"
+      }
+    },
+    {
+      "dominio": "orgao-publico-a.example",
+      "host_testado": "www.orgao-publico-a.example",
+      "entidade": "Órgão público A (exemplo)",
+      "nome_fantasia": null,
+      "cnpj": "99999901000100",
+      "setor": "publico",
+      "categoria": "autarquia",
+      "cnae": "3600601",
+      "fontes": [
+        "portal_prefeitura",
+        "cnpj_email"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "198.51.100.241"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS27715",
+        "org": "Locaweb Serviços de Internet S/A",
+        "pais": "BR"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://orgao-publico-a.example/",
+        "http_redireciona_https": true,
+        "hsts": null
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "Sectigo RSA Domain Validation Secure Server CA",
+          "chave": "RSA 2048",
+          "assinatura": "sha256WithRSAEncryption",
+          "hash_assinatura": "SHA256",
+          "valido_ate": "2027-09-20",
+          "dias_restantes": 290,
+          "verificacao": "ok"
+        },
+        "assinatura_handshake": "rsa_pkcs1_sha256",
+        "pq": {
+          "suporta": false,
+          "grupo_negociado": "secp256r1",
+          "grupos_pq_aceitos": []
+        },
+        "versao": "TLSv1.2",
+        "versoes_aceitas": [
+          "TLSv1",
+          "TLSv1.1",
+          "TLSv1.2"
+        ],
+        "cifra": "ECDHE-RSA-AES256-SHA",
+        "cifra_simetrica": "AES-256-CBC",
+        "hash": "SHA1",
+        "cifra_tls12": "ECDHE-RSA-AES256-SHA"
+      }
+    },
+    {
+      "dominio": "orgao-publico-b.example",
+      "host_testado": "www.orgao-publico-b.example",
+      "entidade": "Órgão público B (exemplo)",
+      "nome_fantasia": null,
+      "cnpj": "99999902000100",
+      "setor": "publico",
+      "categoria": "autarquia",
+      "cnae": "8411600",
+      "fontes": [
+        "cnpj_email"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "203.0.113.163"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS46606",
+        "org": "Unified Layer (HostGator)",
+        "pais": "US"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://orgao-publico-b.example/",
+        "http_redireciona_https": true,
+        "hsts": "max-age=31536000"
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "cPanel, Inc. Certification Authority",
+          "chave": "RSA 2048",
+          "assinatura": "sha256WithRSAEncryption",
+          "hash_assinatura": "SHA256",
+          "valido_ate": "2027-01-06",
+          "dias_restantes": 33,
+          "verificacao": "ok"
+        },
+        "assinatura_handshake": "rsa_pss_rsae_sha256",
+        "pq": {
+          "suporta": false,
+          "grupo_negociado": "X25519",
+          "grupos_pq_aceitos": []
+        },
+        "versao": "TLSv1.3",
+        "versoes_aceitas": [
+          "TLSv1.2",
+          "TLSv1.3"
+        ],
+        "cifra": "TLS_AES_256_GCM_SHA384",
+        "cifra_simetrica": "AES-256-GCM",
+        "hash": "SHA384",
+        "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      }
+    },
+    {
+      "dominio": "orgao-publico-c.example",
+      "host_testado": "www.orgao-publico-c.example",
+      "entidade": "Órgão público C (exemplo)",
+      "nome_fantasia": null,
+      "cnpj": "99999903000100",
+      "setor": "publico",
+      "categoria": "secretaria",
+      "cnae": "8411600",
+      "fontes": [
+        "crtsh",
+        "portal_prefeitura"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "192.0.2.193"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS28573",
+        "org": "Claro NXT",
+        "pais": "BR"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "http://orgao-publico-c.example/",
+        "http_redireciona_https": false,
+        "hsts": null
+      },
+      "tls": {
+        "status": "sem_https",
+        "erro": "porta 443 fechada (connection refused)",
+        "pq": {
+          "suporta": null,
+          "grupo_negociado": null,
+          "grupos_pq_aceitos": []
+        },
+        "versao": null,
+        "versoes_aceitas": [],
+        "cifra": null,
+        "cifra_simetrica": null,
+        "hash": null,
+        "cifra_tls12": null,
+        "assinatura_handshake": null,
+        "certificado": null
+      }
+    },
+    {
+      "dominio": "orgao-publico-d.example",
+      "host_testado": "www.orgao-publico-d.example",
+      "entidade": "Órgão público D (exemplo)",
+      "nome_fantasia": null,
+      "cnpj": "99999904000100",
+      "setor": "publico",
+      "categoria": "secretaria",
+      "cnae": "8411600",
+      "fontes": [
+        "crtsh"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "192.0.2.130",
+          "192.0.2.1"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS13335",
+        "org": "Cloudflare, Inc.",
+        "pais": "US"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://orgao-publico-d.example/",
+        "http_redireciona_https": true,
+        "hsts": "max-age=31536000; includeSubDomains"
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "Google Trust Services WE1",
+          "chave": "EC P-256",
+          "assinatura": "ecdsa-with-SHA256",
+          "hash_assinatura": "SHA256",
+          "valido_ate": "2027-01-11",
+          "dias_restantes": 38,
+          "verificacao": "ok"
+        },
+        "assinatura_handshake": "ecdsa_secp256r1_sha256",
+        "pq": {
+          "suporta": true,
+          "grupo_negociado": "X25519MLKEM768",
+          "grupos_pq_aceitos": [
+            "X25519MLKEM768"
+          ]
+        },
+        "versao": "TLSv1.3",
+        "versoes_aceitas": [
+          "TLSv1.2",
+          "TLSv1.3"
+        ],
+        "cifra": "TLS_AES_128_GCM_SHA256",
+        "cifra_simetrica": "AES-128-GCM",
+        "hash": "SHA256",
+        "cifra_tls12": "ECDHE-ECDSA-AES256-GCM-SHA384"
+      }
+    },
+    {
+      "dominio": "orgao-publico-e.example",
+      "host_testado": "www.orgao-publico-e.example",
+      "entidade": "Órgão público E (exemplo)",
+      "nome_fantasia": null,
+      "cnpj": "99999905000100",
+      "setor": "publico",
+      "categoria": "sistema_terceirizado",
+      "cnae": "8411600",
+      "fontes": [
+        "crtsh"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "198.51.100.176"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS64500",
+        "org": "Provedor regional A (exemplo)",
+        "pais": "BR"
+      },
+      "site": {
+        "ok": false,
+        "http_status": null,
+        "url_final": null,
+        "http_redireciona_https": null,
+        "hsts": null
+      },
+      "tls": {
+        "status": "falha",
+        "erro": "tlsv1 alert protocol version (servidor só aceita SSLv3/TLS 1.0)",
+        "pq": {
+          "suporta": null,
+          "grupo_negociado": null,
+          "grupos_pq_aceitos": []
+        },
+        "versao": null,
+        "versoes_aceitas": [],
+        "cifra": null,
+        "cifra_simetrica": null,
+        "hash": null,
+        "cifra_tls12": null,
+        "assinatura_handshake": null,
+        "certificado": null
+      }
+    },
+    {
+      "dominio": "orgao-publico-f.example",
+      "host_testado": "www.orgao-publico-f.example",
+      "entidade": "Órgão público F (exemplo)",
+      "nome_fantasia": null,
+      "cnpj": "99999906000100",
+      "setor": "publico",
+      "categoria": "servico",
+      "cnae": "8411600",
+      "fontes": [
+        "crtsh"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "192.0.2.214"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS28573",
+        "org": "Claro NXT",
+        "pais": "BR"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://orgao-publico-f.example/",
+        "http_redireciona_https": true,
+        "hsts": null
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "Let's Encrypt R12",
+          "chave": "RSA 2048",
+          "assinatura": "sha256WithRSAEncryption",
+          "hash_assinatura": "SHA256",
+          "valido_ate": "2026-11-22",
+          "dias_restantes": -12,
+          "verificacao": "certificate has expired"
+        },
+        "assinatura_handshake": "rsa_pss_rsae_sha256",
+        "pq": {
+          "suporta": false,
+          "grupo_negociado": "X25519",
+          "grupos_pq_aceitos": []
+        },
+        "versao": "TLSv1.3",
+        "versoes_aceitas": [
+          "TLSv1.2",
+          "TLSv1.3"
+        ],
+        "cifra": "TLS_AES_256_GCM_SHA384",
+        "cifra_simetrica": "AES-256-GCM",
+        "hash": "SHA384",
+        "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      }
+    },
+    {
+      "dominio": "orgao-publico-g.example",
+      "host_testado": "www.orgao-publico-g.example",
+      "entidade": "Órgão público G (exemplo)",
+      "nome_fantasia": null,
+      "cnpj": "99999907000100",
+      "setor": "publico",
+      "categoria": "sistema_terceirizado",
+      "cnae": "8411600",
+      "fontes": [
+        "crtsh"
+      ],
+      "dns": {
+        "ok": false,
+        "ips": []
+      },
+      "hospedagem": {
+        "asn": null,
+        "org": null,
+        "pais": null
+      },
+      "site": {
+        "ok": false,
+        "http_status": null,
+        "url_final": null,
+        "http_redireciona_https": null,
+        "hsts": null
+      },
+      "tls": {
+        "status": "sem_dns",
+        "erro": "NXDOMAIN",
+        "pq": {
+          "suporta": null,
+          "grupo_negociado": null,
+          "grupos_pq_aceitos": []
+        },
+        "versao": null,
+        "versoes_aceitas": [],
+        "cifra": null,
+        "cifra_simetrica": null,
+        "hash": null,
+        "cifra_tls12": null,
+        "assinatura_handshake": null,
+        "certificado": null
+      }
+    },
+    {
+      "dominio": "orgao-publico-h.example",
+      "host_testado": "www.orgao-publico-h.example",
+      "entidade": "Órgão público H (exemplo)",
+      "nome_fantasia": null,
+      "cnpj": "99999908000100",
+      "setor": "publico",
+      "categoria": "camara",
+      "cnae": "8411600",
+      "fontes": [
+        "crtsh"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "203.0.113.107"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS15169",
+        "org": "Google LLC",
+        "pais": "US"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://orgao-publico-h.example/",
+        "http_redireciona_https": true,
+        "hsts": null
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "Let's Encrypt E7",
+          "chave": "EC P-256",
+          "assinatura": "ecdsa-with-SHA384",
+          "hash_assinatura": "SHA384",
+          "valido_ate": "2027-02-11",
+          "dias_restantes": 69,
+          "verificacao": "ok"
+        },
+        "assinatura_handshake": "ecdsa_secp256r1_sha256",
+        "pq": {
+          "suporta": true,
+          "grupo_negociado": "X25519MLKEM768",
+          "grupos_pq_aceitos": [
+            "X25519MLKEM768",
+            "SecP256r1MLKEM768",
+            "SecP384r1MLKEM1024"
+          ]
+        },
+        "versao": "TLSv1.3",
+        "versoes_aceitas": [
+          "TLSv1.2",
+          "TLSv1.3"
+        ],
+        "cifra": "TLS_AES_256_GCM_SHA384",
+        "cifra_simetrica": "AES-256-GCM",
+        "hash": "SHA384",
+        "cifra_tls12": "ECDHE-ECDSA-AES256-GCM-SHA384"
+      }
+    },
+    {
+      "dominio": "orgao-publico-i.example",
+      "host_testado": "www.orgao-publico-i.example",
+      "entidade": "Órgão público I (exemplo)",
+      "nome_fantasia": null,
+      "cnpj": "99999909000100",
+      "setor": "publico",
+      "categoria": "escola",
+      "cnae": "8513900",
+      "fontes": [
+        "osm"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "198.51.100.73"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS16509",
+        "org": "Amazon.com, Inc.",
+        "pais": "BR"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://orgao-publico-i.example/",
+        "http_redireciona_https": true,
+        "hsts": "max-age=31536000; includeSubDomains"
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "Amazon RSA 2048 M03",
+          "chave": "RSA 2048",
+          "assinatura": "sha256WithRSAEncryption",
+          "hash_assinatura": "SHA256",
+          "valido_ate": "2027-11-18",
+          "dias_restantes": 349,
+          "verificacao": "ok"
+        },
+        "assinatura_handshake": "rsa_pss_rsae_sha256",
+        "pq": {
+          "suporta": false,
+          "grupo_negociado": "X25519",
+          "grupos_pq_aceitos": []
+        },
+        "versao": "TLSv1.3",
+        "versoes_aceitas": [
+          "TLSv1.2",
+          "TLSv1.3"
+        ],
+        "cifra": "TLS_AES_128_GCM_SHA256",
+        "cifra_simetrica": "AES-128-GCM",
+        "hash": "SHA256",
+        "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      }
+    },
+    {
+      "dominio": "orgao-publico-j.example",
+      "host_testado": "www.orgao-publico-j.example",
+      "entidade": "Órgão público J (exemplo)",
+      "nome_fantasia": null,
+      "cnpj": "99999910000100",
+      "setor": "publico",
+      "categoria": "educacao",
+      "cnae": "8531700",
+      "fontes": [
+        "osm",
+        "semente"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "198.51.100.235"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS64500",
+        "org": "Provedor regional A (exemplo)",
+        "pais": "BR"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://orgao-publico-j.example/",
+        "http_redireciona_https": true,
+        "hsts": "max-age=31536000"
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "GlobalSign RSA OV SSL CA 2018",
+          "chave": "RSA 4096",
+          "assinatura": "sha256WithRSAEncryption",
+          "hash_assinatura": "SHA256",
+          "valido_ate": "2027-04-28",
+          "dias_restantes": 145,
+          "verificacao": "ok"
+        },
+        "assinatura_handshake": "rsa_pss_rsae_sha256",
+        "pq": {
+          "suporta": true,
+          "grupo_negociado": "X25519MLKEM768",
+          "grupos_pq_aceitos": [
+            "X25519MLKEM768",
+            "SecP256r1MLKEM768",
+            "SecP384r1MLKEM1024"
+          ]
+        },
+        "versao": "TLSv1.3",
+        "versoes_aceitas": [
+          "TLSv1.2",
+          "TLSv1.3"
+        ],
+        "cifra": "TLS_AES_256_GCM_SHA384",
+        "cifra_simetrica": "AES-256-GCM",
+        "hash": "SHA384",
+        "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      }
+    },
+    {
+      "dominio": "orgao-publico-k.example",
+      "host_testado": "www.orgao-publico-k.example",
+      "entidade": "Órgão público K (exemplo)",
+      "nome_fantasia": null,
+      "cnpj": "99999911000100",
+      "setor": "publico",
+      "categoria": "banco_publico",
+      "cnae": "6422100",
+      "fontes": [
+        "osm",
+        "semente"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "198.51.100.147"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS64500",
+        "org": "Provedor regional A (exemplo)",
+        "pais": "BR"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://orgao-publico-k.example/",
+        "http_redireciona_https": true,
+        "hsts": null
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+          "chave": "RSA 2048",
+          "assinatura": "sha256WithRSAEncryption",
+          "hash_assinatura": "SHA256",
+          "valido_ate": "2027-10-03",
+          "dias_restantes": 303,
+          "verificacao": "ok"
+        },
+        "assinatura_handshake": "rsa_pss_rsae_sha256",
+        "pq": {
+          "suporta": false,
+          "grupo_negociado": "secp384r1",
+          "grupos_pq_aceitos": []
+        },
+        "versao": "TLSv1.3",
+        "versoes_aceitas": [
+          "TLSv1.2",
+          "TLSv1.3"
+        ],
+        "cifra": "TLS_AES_256_GCM_SHA384",
+        "cifra_simetrica": "AES-256-GCM",
+        "hash": "SHA384",
+        "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      }
+    },
+    {
+      "dominio": "orgao-publico-l.example",
+      "host_testado": "www.orgao-publico-l.example",
+      "entidade": "Órgão público L (exemplo)",
+      "nome_fantasia": null,
+      "cnpj": "99999912000100",
+      "setor": "publico",
+      "categoria": "banco_publico",
+      "cnae": "6422100",
+      "fontes": [
+        "osm",
+        "semente"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "192.0.2.23",
+          "192.0.2.68"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS13335",
+        "org": "Cloudflare, Inc.",
+        "pais": "US"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://orgao-publico-l.example/",
+        "http_redireciona_https": false,
+        "hsts": "max-age=15552000"
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+          "chave": "RSA 2048",
+          "assinatura": "sha256WithRSAEncryption",
+          "hash_assinatura": "SHA256",
+          "valido_ate": "2027-08-31",
+          "dias_restantes": 270,
+          "verificacao": "ok"
+        },
+        "assinatura_handshake": "rsa_pss_rsae_sha256",
+        "pq": {
+          "suporta": true,
+          "grupo_negociado": "X25519",
+          "grupos_pq_aceitos": [
+            "X25519MLKEM768"
+          ]
+        },
+        "versao": "TLSv1.3",
+        "versoes_aceitas": [
+          "TLSv1.2",
+          "TLSv1.3"
+        ],
+        "cifra": "TLS_AES_256_GCM_SHA384",
+        "cifra_simetrica": "AES-256-GCM",
+        "hash": "SHA384",
+        "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      }
+    },
+    {
+      "dominio": "orgao-publico-m.example",
+      "host_testado": "www.orgao-publico-m.example",
+      "entidade": "Órgão público M (exemplo)",
+      "nome_fantasia": null,
+      "cnpj": "99999913000100",
+      "setor": "publico",
+      "categoria": "empresa_publica",
+      "cnae": "5310501",
+      "fontes": [
+        "osm"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "192.0.2.204"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS8075",
+        "org": "Microsoft Corporation",
+        "pais": "BR"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://orgao-publico-m.example/",
+        "http_redireciona_https": true,
+        "hsts": "max-age=31536000; includeSubDomains"
+      },
+      "tls": {
+        "status": "interceptado",
+        "erro": "Certificado emitido pela CA de inspeção TLS de um proxy (exemplo) — resposta do proxy, não do servidor real",
+        "certificado": {
+          "emissor": "CA de inspeção TLS do proxy (exemplo)",
+          "chave": "RSA 2048",
+          "assinatura": "sha256WithRSAEncryption",
+          "hash_assinatura": "SHA256",
+          "valido_ate": "2027-09-30",
+          "dias_restantes": 300,
+          "verificacao": "self-signed certificate in certificate chain"
+        },
+        "assinatura_handshake": "rsa_pkcs1_sha256",
+        "pq": {
+          "suporta": null,
+          "grupo_negociado": "secp384r1",
+          "grupos_pq_aceitos": []
+        },
+        "versao": "TLSv1.2",
+        "versoes_aceitas": [
+          "TLSv1.2"
+        ],
+        "cifra": "ECDHE-RSA-AES256-GCM-SHA384",
+        "cifra_simetrica": "AES-256-GCM",
+        "hash": "SHA384",
+        "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      }
+    },
+    {
+      "dominio": "orgao-publico-n.example",
+      "host_testado": "www.orgao-publico-n.example",
+      "entidade": "Órgão público N (exemplo)",
+      "nome_fantasia": null,
+      "cnpj": "99999914000100",
+      "setor": "publico",
+      "categoria": "autarquia",
+      "cnae": "7210000",
+      "fontes": [
+        "osm",
+        "semente"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "198.51.100.37"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS64500",
+        "org": "Provedor regional A (exemplo)",
+        "pais": "BR"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://orgao-publico-n.example/",
+        "http_redireciona_https": true,
+        "hsts": null
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "Sectigo RSA Domain Validation Secure Server CA",
+          "chave": "RSA 2048",
+          "assinatura": "sha256WithRSAEncryption",
+          "hash_assinatura": "SHA256",
+          "valido_ate": "2027-02-10",
+          "dias_restantes": 68,
+          "verificacao": "ok"
+        },
+        "assinatura_handshake": "rsa_pss_rsae_sha256",
+        "pq": {
+          "suporta": null,
+          "grupo_negociado": "X25519",
+          "grupos_pq_aceitos": []
+        },
+        "versao": "TLSv1.3",
+        "versoes_aceitas": [
+          "TLSv1.2",
+          "TLSv1.3"
+        ],
+        "cifra": "TLS_AES_256_GCM_SHA384",
+        "cifra_simetrica": "AES-256-GCM",
+        "hash": "SHA384",
+        "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      }
+    },
+    {
+      "dominio": "orgao-publico-o.example",
+      "host_testado": "www.orgao-publico-o.example",
+      "entidade": "Órgão público O (exemplo)",
+      "nome_fantasia": null,
+      "cnpj": "99999915000100",
+      "setor": "publico",
+      "categoria": "autarquia",
+      "cnae": "8424800",
+      "fontes": [
+        "osm"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "192.0.2.106",
+          "192.0.2.95"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS13335",
+        "org": "Cloudflare, Inc.",
+        "pais": "US"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://orgao-publico-o.example/",
+        "http_redireciona_https": true,
+        "hsts": "max-age=31536000; includeSubDomains"
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "Google Trust Services WE1",
+          "chave": "EC P-256",
+          "assinatura": "ecdsa-with-SHA256",
+          "hash_assinatura": "SHA256",
+          "valido_ate": "2027-02-27",
+          "dias_restantes": 85,
+          "verificacao": "ok"
+        },
+        "assinatura_handshake": "ecdsa_secp256r1_sha256",
+        "pq": {
+          "suporta": true,
+          "grupo_negociado": "X25519MLKEM768",
+          "grupos_pq_aceitos": [
+            "X25519MLKEM768"
+          ]
+        },
+        "versao": "TLSv1.3",
+        "versoes_aceitas": [
+          "TLSv1.2",
+          "TLSv1.3"
+        ],
+        "cifra": "TLS_AES_256_GCM_SHA384",
+        "cifra_simetrica": "AES-256-GCM",
+        "hash": "SHA384",
+        "cifra_tls12": "ECDHE-ECDSA-AES256-GCM-SHA384"
+      }
+    },
+    {
+      "dominio": "empresa-a.example",
+      "host_testado": "www.empresa-a.example",
+      "entidade": "Empresa privada A Ltda (exemplo)",
+      "nome_fantasia": "Loja A (exemplo)",
+      "cnpj": "99999916000100",
+      "setor": "privado",
+      "categoria": "empresa",
+      "cnae": "1081302",
+      "fontes": [
+        "cnpj_email"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "192.0.2.190"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS47583",
+        "org": "Hostinger International Limited",
+        "pais": "LT"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://empresa-a.example/",
+        "http_redireciona_https": false,
+        "hsts": null
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "Let's Encrypt E7",
+          "chave": "EC P-256",
+          "assinatura": "ecdsa-with-SHA384",
+          "hash_assinatura": "SHA384",
+          "valido_ate": "2026-12-16",
+          "dias_restantes": 12,
+          "verificacao": "ok"
+        },
+        "assinatura_handshake": "ecdsa_secp256r1_sha256",
+        "pq": {
+          "suporta": true,
+          "grupo_negociado": "SecP256r1MLKEM768",
+          "grupos_pq_aceitos": [
+            "SecP256r1MLKEM768"
+          ]
+        },
+        "versao": "TLSv1.3",
+        "versoes_aceitas": [
+          "TLSv1.2",
+          "TLSv1.3"
+        ],
+        "cifra": "TLS_AES_256_GCM_SHA384",
+        "cifra_simetrica": "AES-256-GCM",
+        "hash": "SHA384",
+        "cifra_tls12": "ECDHE-ECDSA-AES256-GCM-SHA384"
+      }
+    },
+    {
+      "dominio": "empresa-b.example",
+      "host_testado": "www.empresa-b.example",
+      "entidade": "Empresa privada B (exemplo)",
+      "nome_fantasia": null,
+      "cnpj": "99999917000100",
+      "setor": "privado",
+      "categoria": "cooperativa",
+      "cnae": "4623108",
+      "fontes": [
+        "cnpj_email",
+        "osm"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "198.51.100.171"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS27715",
+        "org": "Locaweb Serviços de Internet S/A",
+        "pais": "BR"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://empresa-b.example/",
+        "http_redireciona_https": true,
+        "hsts": null
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "Sectigo RSA Domain Validation Secure Server CA",
+          "chave": "RSA 2048",
+          "assinatura": "sha256WithRSAEncryption",
+          "hash_assinatura": "SHA256",
+          "valido_ate": "2027-03-25",
+          "dias_restantes": 111,
+          "verificacao": "ok"
+        },
+        "assinatura_handshake": "rsa_pkcs1_sha256",
+        "pq": {
+          "suporta": false,
+          "grupo_negociado": "prime256v1",
+          "grupos_pq_aceitos": []
+        },
+        "versao": "TLSv1.2",
+        "versoes_aceitas": [
+          "TLSv1.2"
+        ],
+        "cifra": "ECDHE-RSA-AES256-GCM-SHA384",
+        "cifra_simetrica": "AES-256-GCM",
+        "hash": "SHA384",
+        "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      }
+    },
+    {
+      "dominio": "empresa-c.example",
+      "host_testado": "www.empresa-c.example",
+      "entidade": "Empresa privada C Ltda (exemplo)",
+      "nome_fantasia": "Mercado C (exemplo)",
+      "cnpj": "99999918000100",
+      "setor": "privado",
+      "categoria": "empresa",
+      "cnae": "4711302",
+      "fontes": [
+        "cnpj_email"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "192.0.2.122",
+          "192.0.2.105"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS13335",
+        "org": "Cloudflare, Inc.",
+        "pais": "US"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://empresa-c.example/",
+        "http_redireciona_https": true,
+        "hsts": "max-age=31536000"
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "Google Trust Services WE1",
+          "chave": "EC P-256",
+          "assinatura": "ecdsa-with-SHA256",
+          "hash_assinatura": "SHA256",
+          "valido_ate": "2027-02-03",
+          "dias_restantes": 61,
+          "verificacao": "ok"
+        },
+        "assinatura_handshake": "ecdsa_secp256r1_sha256",
+        "pq": {
+          "suporta": true,
+          "grupo_negociado": "X25519MLKEM768",
+          "grupos_pq_aceitos": [
+            "X25519MLKEM768"
+          ]
+        },
+        "versao": "TLSv1.3",
+        "versoes_aceitas": [
+          "TLSv1.2",
+          "TLSv1.3"
+        ],
+        "cifra": "TLS_AES_256_GCM_SHA384",
+        "cifra_simetrica": "AES-256-GCM",
+        "hash": "SHA384",
+        "cifra_tls12": "ECDHE-ECDSA-AES256-GCM-SHA384"
+      }
+    },
+    {
+      "dominio": "empresa-d.example",
+      "host_testado": "www.empresa-d.example",
+      "entidade": "Empresa privada D ME (exemplo)",
+      "nome_fantasia": "Farmácia D (exemplo)",
+      "cnpj": "99999919000100",
+      "setor": "privado",
+      "categoria": "empresa",
+      "cnae": "4771701",
+      "fontes": [
+        "cnpj_email"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "203.0.113.73"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS46606",
+        "org": "Unified Layer (HostGator)",
+        "pais": "US"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://empresa-d.example/",
+        "http_redireciona_https": false,
+        "hsts": null
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "cPanel, Inc. Certification Authority",
+          "chave": "RSA 2048",
+          "assinatura": "sha256WithRSAEncryption",
+          "hash_assinatura": "SHA256",
+          "valido_ate": "2027-01-23",
+          "dias_restantes": 50,
+          "verificacao": "ok"
+        },
+        "assinatura_handshake": "rsa_pss_rsae_sha256",
+        "pq": {
+          "suporta": false,
+          "grupo_negociado": "X25519",
+          "grupos_pq_aceitos": []
+        },
+        "versao": "TLSv1.3",
+        "versoes_aceitas": [
+          "TLSv1.2",
+          "TLSv1.3"
+        ],
+        "cifra": "TLS_CHACHA20_POLY1305_SHA256",
+        "cifra_simetrica": "CHACHA20-POLY1305",
+        "hash": "SHA256",
+        "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      }
+    },
+    {
+      "dominio": "empresa-e.example",
+      "host_testado": "www.empresa-e.example",
+      "entidade": "Empresa privada E (exemplo)",
+      "nome_fantasia": null,
+      "cnpj": "99999920000100",
+      "setor": "privado",
+      "categoria": "empresa",
+      "cnae": "6920601",
+      "fontes": [
+        "cnpj_email"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "203.0.113.25"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS64501",
+        "org": "Hospedagem nacional B (exemplo)",
+        "pais": "BR"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://empresa-e.example/",
+        "http_redireciona_https": true,
+        "hsts": null
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "Let's Encrypt R12",
+          "chave": "RSA 2048",
+          "assinatura": "sha256WithRSAEncryption",
+          "hash_assinatura": "SHA256",
+          "valido_ate": "2027-01-28",
+          "dias_restantes": 55,
+          "verificacao": "ok"
+        },
+        "assinatura_handshake": "rsa_pkcs1_sha256",
+        "pq": {
+          "suporta": false,
+          "grupo_negociado": "secp256r1",
+          "grupos_pq_aceitos": []
+        },
+        "versao": "TLSv1.2",
+        "versoes_aceitas": [
+          "TLSv1",
+          "TLSv1.1",
+          "TLSv1.2"
+        ],
+        "cifra": "ECDHE-RSA-AES256-SHA384",
+        "cifra_simetrica": "AES-256-CBC",
+        "hash": "SHA384",
+        "cifra_tls12": "ECDHE-RSA-AES256-SHA384"
+      }
+    },
+    {
+      "dominio": "empresa-f.example",
+      "host_testado": "www.empresa-f.example",
+      "entidade": "Empresa privada F (exemplo)",
+      "nome_fantasia": null,
+      "cnpj": "99999921000100",
+      "setor": "privado",
+      "categoria": "empresa",
+      "cnae": "6010100",
+      "fontes": [
+        "osm"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "192.0.2.32"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS47583",
+        "org": "Hostinger International Limited",
+        "pais": "LT"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://empresa-f.example/",
+        "http_redireciona_https": true,
+        "hsts": "max-age=15552000"
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "Let's Encrypt E7",
+          "chave": "EC P-256",
+          "assinatura": "ecdsa-with-SHA384",
+          "hash_assinatura": "SHA384",
+          "valido_ate": "2027-01-25",
+          "dias_restantes": 52,
+          "verificacao": "ok"
+        },
+        "assinatura_handshake": "ecdsa_secp256r1_sha256",
+        "pq": {
+          "suporta": true,
+          "grupo_negociado": "SecP256r1MLKEM768",
+          "grupos_pq_aceitos": [
+            "SecP256r1MLKEM768"
+          ]
+        },
+        "versao": "TLSv1.3",
+        "versoes_aceitas": [
+          "TLSv1.2",
+          "TLSv1.3"
+        ],
+        "cifra": "TLS_AES_256_GCM_SHA384",
+        "cifra_simetrica": "AES-256-GCM",
+        "hash": "SHA384",
+        "cifra_tls12": "ECDHE-ECDSA-AES256-GCM-SHA384"
+      }
+    },
+    {
+      "dominio": "empresa-g.example",
+      "host_testado": "www.empresa-g.example",
+      "entidade": "Empresa privada G Ltda (exemplo)",
+      "nome_fantasia": "Auto Peças G (exemplo)",
+      "cnpj": "99999922000100",
+      "setor": "privado",
+      "categoria": "empresa",
+      "cnae": "4530703",
+      "fontes": [
+        "cnpj_email"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "203.0.113.117"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS46606",
+        "org": "Unified Layer (HostGator)",
+        "pais": "US"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "http://empresa-g.example/",
+        "http_redireciona_https": false,
+        "hsts": null
+      },
+      "tls": {
+        "status": "sem_https",
+        "erro": "porta 443 fechada (connection refused)",
+        "pq": {
+          "suporta": null,
+          "grupo_negociado": null,
+          "grupos_pq_aceitos": []
+        },
+        "versao": null,
+        "versoes_aceitas": [],
+        "cifra": null,
+        "cifra_simetrica": null,
+        "hash": null,
+        "cifra_tls12": null,
+        "assinatura_handshake": null,
+        "certificado": null
+      }
+    },
+    {
+      "dominio": "empresa-h.example",
+      "host_testado": "www.empresa-h.example",
+      "entidade": "Empresa privada H (exemplo)",
+      "nome_fantasia": null,
+      "cnpj": "99999923000100",
+      "setor": "privado",
+      "categoria": "telecom",
+      "cnae": "6110803",
+      "fontes": [
+        "cnpj_email",
+        "osm"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "198.51.100.161"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS64500",
+        "org": "Provedor regional A (exemplo)",
+        "pais": "BR"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://empresa-h.example/",
+        "http_redireciona_https": true,
+        "hsts": null
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "Let's Encrypt E8",
+          "chave": "EC P-384",
+          "assinatura": "ecdsa-with-SHA384",
+          "hash_assinatura": "SHA384",
+          "valido_ate": "2027-02-15",
+          "dias_restantes": 73,
+          "verificacao": "ok"
+        },
+        "assinatura_handshake": "ecdsa_secp384r1_sha384",
+        "pq": {
+          "suporta": true,
+          "grupo_negociado": "X25519MLKEM768",
+          "grupos_pq_aceitos": [
+            "X25519MLKEM768",
+            "SecP256r1MLKEM768",
+            "SecP384r1MLKEM1024"
+          ]
+        },
+        "versao": "TLSv1.3",
+        "versoes_aceitas": [
+          "TLSv1.2",
+          "TLSv1.3"
+        ],
+        "cifra": "TLS_AES_256_GCM_SHA384",
+        "cifra_simetrica": "AES-256-GCM",
+        "hash": "SHA384",
+        "cifra_tls12": "ECDHE-ECDSA-AES256-GCM-SHA384"
+      }
+    },
+    {
+      "dominio": "empresa-i.example",
+      "host_testado": "www.empresa-i.example",
+      "entidade": "Empresa privada I (exemplo)",
+      "nome_fantasia": null,
+      "cnpj": "99999924000100",
+      "setor": "privado",
+      "categoria": "saude",
+      "cnae": "8630503",
+      "fontes": [
+        "cnpj_email"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "203.0.113.115"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS15169",
+        "org": "Google LLC",
+        "pais": "US"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://empresa-i.example/",
+        "http_redireciona_https": true,
+        "hsts": "max-age=15552000"
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "Let's Encrypt R12",
+          "chave": "RSA 2048",
+          "assinatura": "sha256WithRSAEncryption",
+          "hash_assinatura": "SHA256",
+          "valido_ate": "2026-12-25",
+          "dias_restantes": 21,
+          "verificacao": "ok"
+        },
+        "assinatura_handshake": "rsa_pss_rsae_sha256",
+        "pq": {
+          "suporta": true,
+          "grupo_negociado": "X25519MLKEM768",
+          "grupos_pq_aceitos": [
+            "X25519MLKEM768",
+            "SecP256r1MLKEM768",
+            "SecP384r1MLKEM1024"
+          ]
+        },
+        "versao": "TLSv1.3",
+        "versoes_aceitas": [
+          "TLSv1.2",
+          "TLSv1.3"
+        ],
+        "cifra": "TLS_AES_128_GCM_SHA256",
+        "cifra_simetrica": "AES-128-GCM",
+        "hash": "SHA256",
+        "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      }
+    },
+    {
+      "dominio": "empresa-j.example",
+      "host_testado": "www.empresa-j.example",
+      "entidade": "Empresa privada J S/A (exemplo)",
+      "nome_fantasia": null,
+      "cnpj": "99999925000100",
+      "setor": "privado",
+      "categoria": "empresa",
+      "cnae": "1052000",
+      "fontes": [
+        "cnpj_email"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "198.51.100.128"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS16509",
+        "org": "Amazon.com, Inc.",
+        "pais": "BR"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://empresa-j.example/",
+        "http_redireciona_https": true,
+        "hsts": "max-age=31536000"
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "Amazon RSA 2048 M03",
+          "chave": "RSA 2048",
+          "assinatura": "sha256WithRSAEncryption",
+          "hash_assinatura": "SHA256",
+          "valido_ate": "2027-10-11",
+          "dias_restantes": 311,
+          "verificacao": "ok"
+        },
+        "assinatura_handshake": "rsa_pss_rsae_sha256",
+        "pq": {
+          "suporta": false,
+          "grupo_negociado": "X25519",
+          "grupos_pq_aceitos": []
+        },
+        "versao": "TLSv1.3",
+        "versoes_aceitas": [
+          "TLSv1.2",
+          "TLSv1.3"
+        ],
+        "cifra": "TLS_AES_256_GCM_SHA384",
+        "cifra_simetrica": "AES-256-GCM",
+        "hash": "SHA384",
+        "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      }
+    },
+    {
+      "dominio": "empresa-k.example",
+      "host_testado": "www.empresa-k.example",
+      "entidade": "Empresa privada K (exemplo)",
+      "nome_fantasia": null,
+      "cnpj": "99999926000100",
+      "setor": "privado",
+      "categoria": "empresa",
+      "cnae": "3101200",
+      "fontes": [
+        "cnpj_email"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "198.51.100.113"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS27715",
+        "org": "Locaweb Serviços de Internet S/A",
+        "pais": "BR"
+      },
+      "site": {
+        "ok": false,
+        "http_status": null,
+        "url_final": null,
+        "http_redireciona_https": null,
+        "hsts": null
+      },
+      "tls": {
+        "status": "falha",
+        "erro": "handshake timeout (porta 443 sem resposta em 10 s)",
+        "pq": {
+          "suporta": null,
+          "grupo_negociado": null,
+          "grupos_pq_aceitos": []
+        },
+        "versao": null,
+        "versoes_aceitas": [],
+        "cifra": null,
+        "cifra_simetrica": null,
+        "hash": null,
+        "cifra_tls12": null,
+        "assinatura_handshake": null,
+        "certificado": null
+      }
+    },
+    {
+      "dominio": "empresa-l.example",
+      "host_testado": "www.empresa-l.example",
+      "entidade": "Empresa privada L (exemplo)",
+      "nome_fantasia": "Hotel L (exemplo)",
+      "cnpj": "99999927000100",
+      "setor": "privado",
+      "categoria": "empresa",
+      "cnae": "5510801",
+      "fontes": [
+        "osm"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "192.0.2.8",
+          "192.0.2.238"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS13335",
+        "org": "Cloudflare, Inc.",
+        "pais": "US"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://empresa-l.example/",
+        "http_redireciona_https": true,
+        "hsts": null
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "Google Trust Services WE1",
+          "chave": "EC P-256",
+          "assinatura": "ecdsa-with-SHA256",
+          "hash_assinatura": "SHA256",
+          "valido_ate": "2027-02-24",
+          "dias_restantes": 82,
+          "verificacao": "ok"
+        },
+        "assinatura_handshake": "ecdsa_secp256r1_sha256",
+        "pq": {
+          "suporta": true,
+          "grupo_negociado": "X25519MLKEM768",
+          "grupos_pq_aceitos": [
+            "X25519MLKEM768"
+          ]
+        },
+        "versao": "TLSv1.3",
+        "versoes_aceitas": [
+          "TLSv1.2",
+          "TLSv1.3"
+        ],
+        "cifra": "TLS_CHACHA20_POLY1305_SHA256",
+        "cifra_simetrica": "CHACHA20-POLY1305",
+        "hash": "SHA256",
+        "cifra_tls12": "ECDHE-ECDSA-AES256-GCM-SHA384"
+      }
+    },
+    {
+      "dominio": "empresa-m.example",
+      "host_testado": "www.empresa-m.example",
+      "entidade": "Empresa privada M (exemplo)",
+      "nome_fantasia": null,
+      "cnpj": "99999928000100",
+      "setor": "privado",
+      "categoria": "empresa",
+      "cnae": "6821801",
+      "fontes": [
+        "cnpj_email"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "203.0.113.131"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS64501",
+        "org": "Hospedagem nacional B (exemplo)",
+        "pais": "BR"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://empresa-m.example/",
+        "http_redireciona_https": true,
+        "hsts": null
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "Let's Encrypt R12",
+          "chave": "RSA 2048",
+          "assinatura": "sha256WithRSAEncryption",
+          "hash_assinatura": "SHA256",
+          "valido_ate": "2027-01-30",
+          "dias_restantes": 57,
+          "verificacao": "ok"
+        },
+        "assinatura_handshake": "rsa_pss_rsae_sha256",
+        "pq": {
+          "suporta": null,
+          "grupo_negociado": "X25519",
+          "grupos_pq_aceitos": []
+        },
+        "versao": "TLSv1.3",
+        "versoes_aceitas": [
+          "TLSv1.2",
+          "TLSv1.3"
+        ],
+        "cifra": "TLS_AES_256_GCM_SHA384",
+        "cifra_simetrica": "AES-256-GCM",
+        "hash": "SHA384",
+        "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      }
+    },
+    {
+      "dominio": "empresa-n.example",
+      "host_testado": "www.empresa-n.example",
+      "entidade": "Empresa privada N (exemplo)",
+      "nome_fantasia": null,
+      "cnpj": "99999929000100",
+      "setor": "privado",
+      "categoria": "cooperativa_credito",
+      "cnae": "6424703",
+      "fontes": [
+        "osm",
+        "semente"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "198.51.100.55"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS16509",
+        "org": "Amazon.com, Inc.",
+        "pais": "BR"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://empresa-n.example/",
+        "http_redireciona_https": false,
+        "hsts": "max-age=31536000"
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+          "chave": "RSA 2048",
+          "assinatura": "sha256WithRSAEncryption",
+          "hash_assinatura": "SHA256",
+          "valido_ate": "2027-05-10",
+          "dias_restantes": 157,
+          "verificacao": "ok"
+        },
+        "assinatura_handshake": "rsa_pss_rsae_sha256",
+        "pq": {
+          "suporta": true,
+          "grupo_negociado": "MLKEM1024",
+          "grupos_pq_aceitos": [
+            "MLKEM768",
+            "MLKEM1024",
+            "X25519MLKEM768"
+          ]
+        },
+        "versao": "TLSv1.3",
+        "versoes_aceitas": [
+          "TLSv1.3"
+        ],
+        "cifra": "TLS_AES_256_GCM_SHA384",
+        "cifra_simetrica": "AES-256-GCM",
+        "hash": "SHA384",
+        "cifra_tls12": null
+      }
+    },
+    {
+      "dominio": "empresa-o.example",
+      "host_testado": "www.empresa-o.example",
+      "entidade": "Empresa privada O (exemplo)",
+      "nome_fantasia": null,
+      "cnpj": "99999930000100",
+      "setor": "privado",
+      "categoria": "empresa",
+      "cnae": "8599601",
+      "fontes": [
+        "cnpj_email"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "203.0.113.58"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS46606",
+        "org": "Unified Layer (HostGator)",
+        "pais": "US"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://empresa-o.example/",
+        "http_redireciona_https": true,
+        "hsts": null
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "cPanel, Inc. Certification Authority",
+          "chave": "RSA 2048",
+          "assinatura": "sha256WithRSAEncryption",
+          "hash_assinatura": "SHA256",
+          "valido_ate": "2027-01-31",
+          "dias_restantes": 58,
+          "verificacao": "ok"
+        },
+        "assinatura_handshake": "rsa_pkcs1_sha256",
+        "pq": {
+          "suporta": false,
+          "grupo_negociado": "x25519",
+          "grupos_pq_aceitos": []
+        },
+        "versao": "TLSv1.2",
+        "versoes_aceitas": [
+          "TLSv1.2"
+        ],
+        "cifra": "ECDHE-RSA-AES256-GCM-SHA384",
+        "cifra_simetrica": "AES-256-GCM",
+        "hash": "SHA384",
+        "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      }
+    },
+    {
+      "dominio": "empresa-p.example",
+      "host_testado": "www.empresa-p.example",
+      "entidade": "Empresa privada P (exemplo)",
+      "nome_fantasia": null,
+      "cnpj": "99999931000100",
+      "setor": "privado",
+      "categoria": "empresa",
+      "cnae": "4731800",
+      "fontes": [
+        "cnpj_email"
+      ],
+      "dns": {
+        "ok": false,
+        "ips": []
+      },
+      "hospedagem": {
+        "asn": null,
+        "org": null,
+        "pais": null
+      },
+      "site": {
+        "ok": false,
+        "http_status": null,
+        "url_final": null,
+        "http_redireciona_https": null,
+        "hsts": null
+      },
+      "tls": {
+        "status": "sem_dns",
+        "erro": "NXDOMAIN",
+        "pq": {
+          "suporta": null,
+          "grupo_negociado": null,
+          "grupos_pq_aceitos": []
+        },
+        "versao": null,
+        "versoes_aceitas": [],
+        "cifra": null,
+        "cifra_simetrica": null,
+        "hash": null,
+        "cifra_tls12": null,
+        "assinatura_handshake": null,
+        "certificado": null
+      }
+    },
+    {
+      "dominio": "empresa-q.example",
+      "host_testado": "www.empresa-q.example",
+      "entidade": "Empresa privada Q (exemplo)",
+      "nome_fantasia": null,
+      "cnpj": "99999932000100",
+      "setor": "privado",
+      "categoria": "empresa",
+      "cnae": "5812302",
+      "fontes": [
+        "osm",
+        "crtsh"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "192.0.2.222",
+          "192.0.2.65"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS13335",
+        "org": "Cloudflare, Inc.",
+        "pais": "US"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://empresa-q.example/",
+        "http_redireciona_https": true,
+        "hsts": "max-age=31536000; includeSubDomains"
+      },
+      "tls": {
+        "status": "interceptado",
+        "erro": "Certificado emitido pela CA de inspeção TLS de um proxy (exemplo) — resposta do proxy, não do servidor real",
+        "certificado": {
+          "emissor": "CA de inspeção TLS do proxy (exemplo)",
+          "chave": "RSA 2048",
+          "assinatura": "sha256WithRSAEncryption",
+          "hash_assinatura": "SHA256",
+          "valido_ate": "2027-09-30",
+          "dias_restantes": 300,
+          "verificacao": "self-signed certificate in certificate chain"
+        },
+        "assinatura_handshake": "rsa_pkcs1_sha256",
+        "pq": {
+          "suporta": null,
+          "grupo_negociado": "secp384r1",
+          "grupos_pq_aceitos": []
+        },
+        "versao": "TLSv1.2",
+        "versoes_aceitas": [
+          "TLSv1.2"
+        ],
+        "cifra": "ECDHE-RSA-AES256-GCM-SHA384",
+        "cifra_simetrica": "AES-256-GCM",
+        "hash": "SHA384",
+        "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      }
+    },
+    {
+      "dominio": "empresa-r.example",
+      "host_testado": "www.empresa-r.example",
+      "entidade": "Empresa privada R (exemplo)",
+      "nome_fantasia": null,
+      "cnpj": "99999933000100",
+      "setor": "privado",
+      "categoria": "empresa",
+      "cnae": "4623199",
+      "fontes": [
+        "cnpj_email"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "198.51.100.61"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS27715",
+        "org": "Locaweb Serviços de Internet S/A",
+        "pais": "BR"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://empresa-r.example/",
+        "http_redireciona_https": false,
+        "hsts": null
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "Sectigo RSA Domain Validation Secure Server CA",
+          "chave": "RSA 2048",
+          "assinatura": "sha256WithRSAEncryption",
+          "hash_assinatura": "SHA256",
+          "valido_ate": "2027-08-13",
+          "dias_restantes": 252,
+          "verificacao": "ok"
+        },
+        "assinatura_handshake": "rsa_pss_rsae_sha256",
+        "pq": {
+          "suporta": false,
+          "grupo_negociado": "secp256r1",
+          "grupos_pq_aceitos": []
+        },
+        "versao": "TLSv1.3",
+        "versoes_aceitas": [
+          "TLSv1.2",
+          "TLSv1.3"
+        ],
+        "cifra": "TLS_AES_256_GCM_SHA384",
+        "cifra_simetrica": "AES-256-GCM",
+        "hash": "SHA384",
+        "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      }
+    },
+    {
+      "dominio": "empresa-s.example",
+      "host_testado": "www.empresa-s.example",
+      "entidade": "Empresa privada S Ltda (exemplo)",
+      "nome_fantasia": "Construtora S (exemplo)",
+      "cnpj": "99999934000100",
+      "setor": "privado",
+      "categoria": "empresa",
+      "cnae": "4120400",
+      "fontes": [
+        "cnpj_email"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "192.0.2.8"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS47583",
+        "org": "Hostinger International Limited",
+        "pais": "LT"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://empresa-s.example/",
+        "http_redireciona_https": true,
+        "hsts": "max-age=31536000"
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "Let's Encrypt R12",
+          "chave": "RSA 2048",
+          "assinatura": "sha256WithRSAEncryption",
+          "hash_assinatura": "SHA256",
+          "valido_ate": "2026-12-28",
+          "dias_restantes": 24,
+          "verificacao": "unable to get local issuer certificate"
+        },
+        "assinatura_handshake": "rsa_pss_rsae_sha256",
+        "pq": {
+          "suporta": false,
+          "grupo_negociado": "X25519",
+          "grupos_pq_aceitos": []
+        },
+        "versao": "TLSv1.3",
+        "versoes_aceitas": [
+          "TLSv1.2",
+          "TLSv1.3"
+        ],
+        "cifra": "TLS_AES_256_GCM_SHA384",
+        "cifra_simetrica": "AES-256-GCM",
+        "hash": "SHA384",
+        "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      }
+    },
+    {
+      "dominio": "entidade-a.example",
+      "host_testado": "www.entidade-a.example",
+      "entidade": "Entidade sem fins lucrativos A (exemplo)",
+      "nome_fantasia": null,
+      "cnpj": "99999935000100",
+      "setor": "terceiro_setor",
+      "categoria": "hospital_filantropico",
+      "cnae": "8610101",
+      "fontes": [
+        "cnpj_email",
+        "osm"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "198.51.100.193"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS64500",
+        "org": "Provedor regional A (exemplo)",
+        "pais": "BR"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://entidade-a.example/",
+        "http_redireciona_https": true,
+        "hsts": "max-age=31536000"
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "Let's Encrypt R12",
+          "chave": "RSA 2048",
+          "assinatura": "sha256WithRSAEncryption",
+          "hash_assinatura": "SHA256",
+          "valido_ate": "2027-01-03",
+          "dias_restantes": 30,
+          "verificacao": "ok"
+        },
+        "assinatura_handshake": "rsa_pkcs1_sha256",
+        "pq": {
+          "suporta": false,
+          "grupo_negociado": "secp256r1",
+          "grupos_pq_aceitos": []
+        },
+        "versao": "TLSv1.2",
+        "versoes_aceitas": [
+          "TLSv1",
+          "TLSv1.1",
+          "TLSv1.2"
+        ],
+        "cifra": "ECDHE-RSA-AES256-GCM-SHA384",
+        "cifra_simetrica": "AES-256-GCM",
+        "hash": "SHA384",
+        "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      }
+    },
+    {
+      "dominio": "entidade-b.example",
+      "host_testado": "www.entidade-b.example",
+      "entidade": "Entidade sem fins lucrativos B (exemplo)",
+      "nome_fantasia": null,
+      "cnpj": "99999936000100",
+      "setor": "terceiro_setor",
+      "categoria": "associacao",
+      "cnae": "8800600",
+      "fontes": [
+        "cnpj_email"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "192.0.2.12",
+          "192.0.2.205"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS13335",
+        "org": "Cloudflare, Inc.",
+        "pais": "US"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://entidade-b.example/",
+        "http_redireciona_https": true,
+        "hsts": "max-age=15552000"
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "Google Trust Services WE1",
+          "chave": "EC P-256",
+          "assinatura": "ecdsa-with-SHA256",
+          "hash_assinatura": "SHA256",
+          "valido_ate": "2027-01-15",
+          "dias_restantes": 42,
+          "verificacao": "ok"
+        },
+        "assinatura_handshake": "ecdsa_secp256r1_sha256",
+        "pq": {
+          "suporta": true,
+          "grupo_negociado": "X25519MLKEM768",
+          "grupos_pq_aceitos": [
+            "X25519MLKEM768"
+          ]
+        },
+        "versao": "TLSv1.3",
+        "versoes_aceitas": [
+          "TLSv1.2",
+          "TLSv1.3"
+        ],
+        "cifra": "TLS_AES_256_GCM_SHA384",
+        "cifra_simetrica": "AES-256-GCM",
+        "hash": "SHA384",
+        "cifra_tls12": "ECDHE-ECDSA-AES256-GCM-SHA384"
+      }
+    },
+    {
+      "dominio": "entidade-c.example",
+      "host_testado": "www.entidade-c.example",
+      "entidade": "Entidade sem fins lucrativos C (exemplo)",
+      "nome_fantasia": null,
+      "cnpj": "99999937000100",
+      "setor": "terceiro_setor",
+      "categoria": "religiosa",
+      "cnae": "9491000",
+      "fontes": [
+        "osm"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "203.0.113.49"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS46606",
+        "org": "Unified Layer (HostGator)",
+        "pais": "US"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://entidade-c.example/",
+        "http_redireciona_https": true,
+        "hsts": null
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "cPanel, Inc. Certification Authority",
+          "chave": "RSA 2048",
+          "assinatura": "sha256WithRSAEncryption",
+          "hash_assinatura": "SHA256",
+          "valido_ate": "2027-02-05",
+          "dias_restantes": 63,
+          "verificacao": "ok"
+        },
+        "assinatura_handshake": "rsa_pss_rsae_sha256",
+        "pq": {
+          "suporta": false,
+          "grupo_negociado": "X25519",
+          "grupos_pq_aceitos": []
+        },
+        "versao": "TLSv1.3",
+        "versoes_aceitas": [
+          "TLSv1.2",
+          "TLSv1.3"
+        ],
+        "cifra": "TLS_AES_256_GCM_SHA384",
+        "cifra_simetrica": "AES-256-GCM",
+        "hash": "SHA384",
+        "cifra_tls12": "ECDHE-RSA-AES256-GCM-SHA384"
+      }
+    },
+    {
+      "dominio": "site-desconhecido.example",
+      "host_testado": "www.site-desconhecido.example",
+      "entidade": "(não identificada — exemplo)",
+      "nome_fantasia": null,
+      "cnpj": null,
+      "setor": "desconhecido",
+      "categoria": "desconhecido",
+      "cnae": null,
+      "fontes": [
+        "crtsh"
+      ],
+      "dns": {
+        "ok": true,
+        "ips": [
+          "192.0.2.138"
+        ]
+      },
+      "hospedagem": {
+        "asn": "AS47583",
+        "org": "Hostinger International Limited",
+        "pais": "LT"
+      },
+      "site": {
+        "ok": true,
+        "http_status": 200,
+        "url_final": "https://site-desconhecido.example/",
+        "http_redireciona_https": true,
+        "hsts": null
+      },
+      "tls": {
+        "status": "ok",
+        "erro": null,
+        "certificado": {
+          "emissor": "Let's Encrypt E7",
+          "chave": "EC P-256",
+          "assinatura": "ecdsa-with-SHA384",
+          "hash_assinatura": "SHA384",
+          "valido_ate": "2027-01-10",
+          "dias_restantes": 37,
+          "verificacao": "ok"
+        },
+        "assinatura_handshake": "ecdsa_secp256r1_sha256",
+        "pq": {
+          "suporta": true,
+          "grupo_negociado": "X25519MLKEM768",
+          "grupos_pq_aceitos": [
+            "X25519MLKEM768",
+            "SecP256r1MLKEM768",
+            "SecP384r1MLKEM1024"
+          ]
+        },
+        "versao": "TLSv1.3",
+        "versoes_aceitas": [
+          "TLSv1.2",
+          "TLSv1.3"
+        ],
+        "cifra": "TLS_AES_256_GCM_SHA384",
+        "cifra_simetrica": "AES-256-GCM",
+        "hash": "SHA384",
+        "cifra_tls12": "ECDHE-ECDSA-AES256-GCM-SHA384"
+      }
+    }
+  ]
+}

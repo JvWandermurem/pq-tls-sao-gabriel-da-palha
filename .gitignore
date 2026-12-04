@@ -1,0 +1,12 @@
+# dados brutos (CNPJ inclui e-mails e nomes de pessoas físicas/MEI: LGPD) e artefatos
+dados/
+dados_cnpj.log
+*.zip
+*.partes/
+pqscan/target/
+pqscan/target-linux/
+pqscan/netskope-ca.pem
+visualizacao/node_modules/
+visualizacao/dist/
+visualizacao/public/resultados.json
+__pycache__/

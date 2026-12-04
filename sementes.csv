@@ -1,0 +1,12 @@
+# Sementes: entidades públicas conhecidas de São Gabriel da Palha (editável à mão; linhas com # são ignoradas).
+# Mesmas colunas de dados/dominios.csv; a coluna fontes é ignorada (vira "semente").
+# Conferido em 2026-12-04 nos portais da Prefeitura e da Câmara:
+#   - SGP-PREV (instituto de previdência, autarquia) não tem domínio próprio: usa saogabrielprev@gmail.com e o
+#     portal de transparência iprevsaogabrieldapalha-es.portaltp.com.br (achado pela varredura do portal).
+#   - Não há SAAE/autarquia de água linkada nos portais (abastecimento não aparece como órgão municipal).
+#   - cimnoroeste.com.br (consórcio CIM Noroeste) é linkado mas não resolve no DNS.
+dominio,entidade,cnpj,setor,categoria,cnae,fontes
+saogabriel.es.gov.br,Prefeitura Municipal de São Gabriel da Palha,,publico,prefeitura,8411600,semente
+camarasgp.es.gov.br,Câmara Municipal de São Gabriel da Palha,,publico,camara,8411600,semente
+defesacivilsgp.com.br,Coordenadoria Municipal de Defesa Civil de São Gabriel da Palha,,publico,orgao_municipal,8425600,semente
+condoeste.es.gov.br,Consórcio Público para Tratamento e Destinação Final de Resíduos Sólidos (CONDOESTE),,publico,consorcio_publico,,semente
